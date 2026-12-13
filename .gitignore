@@ -1,0 +1,7 @@
+# Local working data excluded from the study archive
+/_downloads/
+/tmp/
+/__pycache__/
+/reports/tmp/
+*.crdownload
+*.part
