@@ -2,7 +2,7 @@
 
 `questions.json` is a partial, manually read dataset, not the complete collection. Do not treat missing courses, questions or paper pages as having no questions. The original `sem7/` files are unchanged. No Tesseract or generative upscaling was used for the current batch.
 
-Current records: CS4001 12, EL2003 7, CS3004 4, EE2003 6, CS2009 1, CS3002 0. Some papers are incomplete, including CS3004 M. Taimoor Khan 2022 Question 5 and the rest of the DAA 2022 paper. Some records are flagged `needs_review`; see `review.md`. The complete archive contains 263 JPG files, including duplicates. It has not all been visually transcribed.
+Current records: CS4001 12, EL2003 7, CS3004 5, EE2003 6, CS2009 1, CS3002 1. These 32 question records reference 11 distinct image files; that is not a count of completed papers. Many papers are incomplete, including the rest of the DAA 2022 paper and Information Security 2025 Questions 2–4. Some records are flagged `needs_review`; see `review.md`. The complete archive contains 263 JPG files, including duplicates. It has not all been visually transcribed.
 
 `pilot-01/old-vs-new.md` records the approved 10-question pilot. `pilot-01/prepared/` and `batch-02/prepared/` are non-generative resized copies. Prepared images can contain handwriting or identifying fields because they preserve source context; handwritten work is excluded from question text. See `perceptual-duplicate-candidates.json` for similarity candidates. Hash similarity is not proof of identity and no originals have been removed.
 

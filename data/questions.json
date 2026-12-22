@@ -478,5 +478,38 @@
     ],
     "has_prediction": false,
     "needs_review": true
+  },
+  {
+    "id": "CS3002-2025-Final-Sayyed-Amin-Q1",
+    "course": "CS3002",
+    "teacher": "Dr. Ali Sayyed & Dr. M. Amin",
+    "exam_type": "Final Exam",
+    "year": 2025,
+    "question_no": "1",
+    "text": "(a) Explain the difference between conditionally secure and computationally secure. [5 marks]\n(b) Explain the purpose and operation of cipher-block chaining (CBC). [5 marks]\n(c) NUCESCrypt is a block cipher optimized for use in exam questions. It has a block size of 4 bits and a key length of 64 bits. Each block is represented as a single hexadecimal digit. The NUCESCrypt encryption function for a particular key K is given in the following table.\n\nm: 0 1 2 3 4 5 6 7 8 9 a b c d e f\nE_K(m): c 8 2 7 d 0 6 1 a e f 4 b 9 5 3\n\nDecrypt the ciphertext provided below. Assume the message was encrypted using E_K under the ECB mode of operation. [5 marks]\n(a) Ciphertext: c994f88\n(d) You are responsible for designing, implementing and maintaining a user authentication service for a new e-commerce website. The website will include a marketplace for third party vendors, multiple methods of processing payments and is optimized for mobile and desktop computers. Describe and justify your design in detail. [5 marks]",
+    "marks": 20,
+    "topic": "Cryptography and encryption",
+    "source_images": [
+      "sem7/Information Security/Dr. Ali Sayyed & Dr. M. Amin/Finals/Final Dr. Ali Sayyed & Dr. M. Amin 2025 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2022-Final-Taimoor-Q5",
+    "course": "CS3004",
+    "teacher": "M. Taimoor Khan",
+    "exam_type": "Final",
+    "year": 2022,
+    "question_no": "5",
+    "marks": 30,
+    "topic": "UML and system modeling",
+    "source_images": [
+      "sem7/Software Design and Analysis/M. Taimoor Khan/Finals/Final M. Taimoor Khan 2022 Page 01.jpg",
+      "sem7/Software Design and Analysis/M. Taimoor Khan/Finals/Final M. Taimoor Khan 2022 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true,
+    "text": "Read the following description carefully and draw the following diagrams.\n(a) Use case diagrams (one or more as required)\n(b) System sequence diagrams (one or more as required)\n(c) domain model\n\nThe ATM will service one customer at a time. A customer will be required to insert an ATM card and enter a personal identification number (PIN) - both of which will be sent to the bank for validation as part of each transaction. The customer will then be able to perform one or more transactions. The card will be retained in the machine until the customer indicates that he/she desires no further transactions, at which point it will be returned.\n\nThe ATM must be able to provide the following services to the customer:\n1. A customer must be able to make a cash withdrawal from any suitable account linked to the card, in multiples of Rs500.00. Approval must be obtained from the bank before cash is dispensed.\n2. A customer must be able to make a deposit to any account linked to the card, consisting of cash and/or checks in an envelope. The customer will enter the amount of the deposit into the ATM, subject to manual verification when the envelope is removed from the machine by an operator. Approval must be obtained from the bank before physically accepting the envelope.\n3. A customer must be able to make a transfer of money between any two accounts linked to the card.\n4. A customer must be able to make a balance inquiry of any account linked to the card.\n\nA customer must be able to abort a transaction in progress by pressing the Cancel key instead of responding to a request from the machine. The ATM will communicate each transaction to the bank and obtain verification that it was allowed by the bank. Ordinarily, a transaction will be considered complete by the bank once it has been approved. In the case of a deposit, a second message will be sent to the bank indicating that the customer has deposited the envelope. (If the customer fails to deposit the envelope within the timeout period, or presses cancel instead, no second message will be sent to the bank and the deposit will not be credited to the customer.)\n\nIf the bank determines that the customer’s PIN is invalid, the customer will be required to re-enter the PIN before a transaction can proceed. If the customer is unable to successfully enter the PIN after three tries, the card will be permanently retained by the machine, and the customer will have to contact the bank to get it back.\n\nIf a transaction fails for any reason other than an invalid PIN, the ATM will display an explanation of the problem, and will then ask the customer whether he/she wants to do another transaction.\n\nThe ATM will provide the customer with a printed receipt for each successful transaction, showing the date, time, machine location, type of transaction, account(s), amount, and ending and available balance(s) of the affected account (\"to\" account for transfers).\n\nThe ATM will have a key-operated switch that will allow an operator to start and stop the servicing of customers. After turning the switch to the \"on\" position, the operator will be required to verify and enter the total cash on hand. The machine can only be turned off when it is not servicing a customer. When the switch is moved to the \"off\" position, the machine will shut down, so that the operator may remove deposit envelopes and reload the machine with cash, blank receipts, etc.\n\nThe ATM will also maintain an internal log of transactions to facilitate resolving ambiguities arising from a hardware failure in the middle of a transaction. Entries will be made in the log when the ATM is started up and shut down, for each message sent to the Bank (along with the response back, if one is expected), for the dispensing of cash, and for the receiving of an envelope. Log entries may contain card numbers and dollar amounts, but for security will never contain a PIN.\n\nNote: Bank is system actor for the ATM machine."
   }
 ]
