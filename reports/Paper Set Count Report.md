@@ -1,23 +1,19 @@
-# FAST Peshawar - Downloaded Paper-Set Count Report
+# Paper Set Count Report
 
-This provisional inventory counts distinct exams, including partial sets. Unresolved scans are excluded. Only CS4001 has been reconciled across all saved images in this pass.
+| Course | Finals | Other exams | Exams | Quizzes | Fragments | Records | Review |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| CS2009 | 5 | 10 | 15 | 3 | 2 | 137 | 68 |
+| CS3002 | 3 | 6 | 9 | 0 | 0 | 40 | 18 |
+| CS3004 | 4 | 10 | 14 | 0 | 0 | 60 | 11 |
+| CS4001 | 4 | 9 | 13 | 0 | 0 | 72 | 18 |
+| EE2003 | 7 | 13 | 20 | 1 | 0 | 87 | 30 |
+| EL2003 | 1 | 2 | 3 | 0 | 0 | 9 | 5 |
+| Total | 24 | 50 | 74 | 4 | 2 | 405 | 150 |
 
-| Course | Paper sets |
-|---|---:|
-| Design and Analysis of Algorithms (CS2009) | 10 |
-| Information Security (CS3002) | 9 |
-| Software Design and Analysis (CS3004) | 9 |
-| Professional Practices in IT (CS4001) | 13 |
-| Computer Organization and Assembly Language (EE2003) | 18 |
-| Computer Organization and Assembly Language - Lab (EL2003) | 3 |
-| **Total** | **62** |
-
-## Counting notes
-
-- The DAA total includes two newly retrieved Spring 2026 Qasim Jan sets: one Sessional I and one final. The final has two image pages but counts as one set.
-- Confirmed sets come from the teacher/type/year folders after same-paper Facebook and Dropbox copies were reconciled.
-- Some confirmed sets are partial because a source page was absent; partial sets still count once as one paper set.
-- The `Unknowns` scans do not always preserve paper boundaries. They are not counted as separate papers by image, because that would inflate the paper-set total.
-- Question/topic statistics exclude unresolved bundles for the same reason.
-- CS4001 includes the 2017 Professional Issues in IT paper: the user confirmed it is the same course as Professional Practices in IT. The 2017 scan has a partly unreadable Q2. The Shahzeb Khan S1 files labeled 2025 match the Spring 2024 scans and count once. The 2022 Facebook copy is not counted twice. The 2025 and 2026 PPIT finals were not found.
-- One EE2003 Sessional 1 (2026) Page 02 scan restarts at Question 1 and conflicts with Page 01; it is documented as a boundary uncertainty and is not counted as a second confirmed set or as Question 4.
+- Each dated exam counts once, including partial sets. Alternate photos and pages add no sets.
+- Other exams include sessionals, midterms and the 2018 lab exam. Quizzes are separate.
+- Two undated Algorithms groups lack reliable headers. They are excluded from exam totals.
+- Records include missing-question placeholders. Review covers uncertain wording or metadata.
+- CS3004 includes older OOAD theory. CS4001 includes Professional Issues in IT.
+- PPIT finals on file are Spring and Fall 2021, Spring 2022 and Fall 2023.
+- No verified 2025 or 2026 PPIT final appears in the saved archive.

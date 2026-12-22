@@ -5547,5 +5547,1081 @@
     "has_prediction": false,
     "needs_review": false,
     "figure": "data/figures/EE2003-2022-Fall-Final-Samin-Q7.png"
+  },
+  {
+    "id": "CS2009-Unknown-Final061-Q1",
+    "course": "CS2009",
+    "teacher": "Unknown",
+    "exam_type": "Final (folder only)",
+    "year": "Unknown",
+    "question_no": "1",
+    "text": "(a) Design a recursive algorithm to print a given array with n elements in reverse order. For example if the input is [3, 5, 1, 7, 9], then the output should be 9 7 1 5 3. No credit will be given if you use any kind of loop. [3+2+3]\n(b) Extract the recurrence relation from the recursive algorithm you wrote in part (a).\n(c) Solve the recurrence found in part(b).",
+    "marks": 8,
+    "topic": "Recurrence relations",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Final 061 Algo-Final-1.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-Unknown-Final061-Q2",
+    "course": "CS2009",
+    "teacher": "Unknown",
+    "exam_type": "Final (folder only)",
+    "year": "Unknown",
+    "question_no": "2",
+    "text": "If f(n) = ∑ₖ₌₁ⁿ(2k − 1) is found from any algorithm what would be its running time. Conclude in step by step fashion.",
+    "marks": 5,
+    "topic": "Time complexity",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Final 062 Algo-Final-2.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-Unknown-Final061-Q3",
+    "course": "CS2009",
+    "teacher": "Unknown",
+    "exam_type": "Final (folder only)",
+    "year": "Unknown",
+    "question_no": "3",
+    "text": "Differentiate between Optimization & Decision problem. Give an example, how one can map Optimization problem into Decision problem.",
+    "marks": 4,
+    "topic": "Optimization and decision problems",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Final 062 Algo-Final-2.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-Unknown-Final061-Q4",
+    "course": "CS2009",
+    "teacher": "Unknown",
+    "exam_type": "Final (folder only)",
+    "year": "Unknown",
+    "question_no": "4",
+    "text": "If T(n) = T(⌈n/2⌉) + 1. Find its running time using Substitution Method.",
+    "marks": 5,
+    "topic": "Recurrence relations",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Final 063 Algo-Final-3.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-Unknown-Final061-Q5",
+    "course": "CS2009",
+    "teacher": "Unknown",
+    "exam_type": "Final (folder only)",
+    "year": "Unknown",
+    "question_no": "5",
+    "text": "Suppose we want to sort n numbers stored in an array. Value stored at each location of array is either 7 or 9. Write names of two asymptotically efficient algorithms/techniques for this problem with running time.",
+    "marks": 4,
+    "topic": "Sorting",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Final 063 Algo-Final-3.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-Unknown-Final061-Q6",
+    "course": "CS2009",
+    "teacher": "Unknown",
+    "exam_type": "Final (folder only)",
+    "year": "Unknown",
+    "question_no": "6",
+    "text": "We have two input arrays, an array A with m elements and an array B with n elements, where m ≤ n. There may be duplicate elements. We want to decide if every element of B is an element of A. Describe an algorithm/Pseudo code etc. to solve this problem in O(n.logm) worst-case time.",
+    "marks": 9,
+    "topic": "Arrays",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Final 064 Algo-Final-4.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-Unknown-Final061-Q7",
+    "course": "CS2009",
+    "teacher": "Unknown",
+    "exam_type": "Final (folder only)",
+    "year": "Unknown",
+    "question_no": "7",
+    "text": "Indicate for each of the following statements if it is true or false. You must justify your answers to get credit. (a) The sub tree of the root of a red-black tree is always itself a red-black tree. (Use carefully the definition of red-black tree from literature) (b) The sibling (Brother/Sister) of a null child reference in a red-black tree is either another null child reference or a red node. [3+3]",
+    "marks": 6,
+    "topic": "Red-black trees",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Final 064 Algo-Final-4.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-Unknown-Final061-Q8",
+    "course": "CS2009",
+    "teacher": "Unknown",
+    "exam_type": "Final (folder only)",
+    "year": "Unknown",
+    "question_no": "8",
+    "text": "The change-making problem or Coin Change Problem addresses the following question: how can a given amount of money be made with the least number of coins/change of given denominations i.e. finding the number of ways of making least number of changes for a particular amount of cents/rupees, n, using a given set of denominations C = {c₁, c₂, ........ [[unreadable]]}. For example in Pakistani coin/rupee system: C = {1, 2, 5, 10, 20, 50, 100, 500, 1000, 5000} and ‘n’ can be any number whose change is required.\n• An Example: n = 4, C = {1, 2, 3}, Possible Solutions are: {1, 1, 1, 1}, {1, 1, 2}, {2, 2}, {1, 3}\nPropose a solution for this problem using any popular algorithmic strategies such as Divide & Conquer, Dynamic Programming, or Greedy Algorithm etc. Also provide the Complexity Analysis of your proposed solution.",
+    "marks": 9,
+    "topic": "Coin change",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Final 065 Algo-Final-5.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-Unknown-Final061-Q9",
+    "course": "CS2009",
+    "teacher": "Unknown",
+    "exam_type": "Final (folder only)",
+    "year": "Unknown",
+    "question_no": "9",
+    "text": "Kruskal’s Algorithm for finding MST is Greedy algorithm. Prim’s Algorithm uses what? Greedy, Dynamic Programming or any other algorithmic strategy. Justify your answer. Use Prim’s algorithm (starting from A) to find Minimum spanning Tree (MST) of attached graph. Show step by step diagram while finding MST.\nA–C 21, A–B [[unreadable]], A–D 5, A–F 7, B–F 2, B–C 15, B–G 19, C–G 3, C–E 4, D–F [[unreadable]], D–E 22, F–G 18, F–E 15, G–E 2.",
+    "marks": 7,
+    "topic": "Minimum spanning trees",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Final 066 Algo-Final-6.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-Unknown-Final061-Q10",
+    "course": "CS2009",
+    "teacher": "Unknown",
+    "exam_type": "Final (folder only)",
+    "year": "Unknown",
+    "question_no": "10",
+    "text": "Worst case of Insertion Sort & Quick Sort is same. Under what situations it will be faster to use Insertion Sort to sort an array over Quick Sort?",
+    "marks": 5,
+    "topic": "Sorting",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Final 066 Algo-Final-6.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-Unknown-Final061-Q11",
+    "course": "CS2009",
+    "teacher": "Unknown",
+    "exam_type": "Final (folder only)",
+    "year": "Unknown",
+    "question_no": "11",
+    "text": "We have an array ‘A’ that contains n integers. Another value is inputted in variable T. We need to find whether or not the array ‘A’ contains any two elements A[i] and A[j] such that A[i]+A[j]= T. Try to design a greedy algorithm in plain English/Pseudo code etc whose time should not exceed θ(n lg n).",
+    "marks": 9,
+    "topic": "Greedy algorithms",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Final 067 Algo-Final-7.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-Unknown-Final061-Q12",
+    "course": "CS2009",
+    "teacher": "Unknown",
+    "exam_type": "Final (folder only)",
+    "year": "Unknown",
+    "question_no": "12",
+    "text": "For Topological Sort why the graph must be Acyclic? Prove your argument.",
+    "marks": 5,
+    "topic": "Topological sort",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Final 067 Algo-Final-7.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-Unknown-Final061-Q13",
+    "course": "CS2009",
+    "teacher": "Unknown",
+    "exam_type": "Final (folder only)",
+    "year": "Unknown",
+    "question_no": "13",
+    "text": "In how much time one can determine that undirected graph G = (V, E) contains a cycle or not? Give an efficient solution in plain English or pseudo code.",
+    "marks": 9,
+    "topic": "Cycle detection",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Final 068 Algo-Final-8.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-Unknown-Final061-Q14",
+    "course": "CS2009",
+    "teacher": "Unknown",
+    "exam_type": "Final (folder only)",
+    "year": "Unknown",
+    "question_no": "14",
+    "text": "Prove mathematically that f(n) = n.logn -12n + 13 = Ω(n.logn)",
+    "marks": 4,
+    "topic": "Asymptotic notation",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Final 068 Algo-Final-8.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-Unknown-Final061-Q15",
+    "course": "CS2009",
+    "teacher": "Unknown",
+    "exam_type": "Final (folder only)",
+    "year": "Unknown",
+    "question_no": "15",
+    "text": "Mention following statements are True or False. Justify your answer by giving logical reason. [4+4+3]\n(i) Let T be a complete binary tree with n nodes. Finding a path from the root of T to a given vertex v ∈ T using breadth-first search takes O(lg n) time.\n(ii) Given an unsorted array A[1 . . n] of n integers, building a max-heap out of the elements of A can be performed asymptotically faster than building a red-black tree out of the elements of A.\n(iii) If a dynamic-programming problem satisfies the optimal-substructure property, then a locally optimal solution is globally optimal.",
+    "marks": 11,
+    "topic": "Trees and dynamic programming",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Final 069 Algo-Final-9.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-Unknown-Old005-Q[[unreadable]]",
+    "course": "CS2009",
+    "teacher": "Unknown",
+    "exam_type": "Unknown",
+    "year": "Unknown",
+    "question_no": "[[unreadable]]",
+    "text": "Suppose that you want to sort n numbers. Value of each number is either 0 or 1. [[unreadable]] asymptotically efficient algorithms/techniques for this problem with running time.",
+    "marks": null,
+    "topic": "Sorting",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 007 IMG-20190518-WA0001 (copy).jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-Unknown-Old005-Q3",
+    "course": "CS2009",
+    "teacher": "Unknown",
+    "exam_type": "Unknown",
+    "year": "Unknown",
+    "question_no": "3",
+    "text": "Assume that we are given as input n pairs of items, where the first item in each pair is a [[unreadable]] second item is one of three colors (red, blue, or yellow). Further, assume that the items are [[unreadable]] number. Give an O(n) algorithm (Pseudo code or in plain English) to sort the items by color ([[unreadable]] all blues before all yellows) such that the numbers for identical colors stay sorted.\nFor example: (1,blue), (3,red), (4,blue), (6,yellow), (9,red) should become\n(3,red), (9,red), (1,blue), (4,blue), (6,yellow).",
+    "marks": null,
+    "topic": "Sorting",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 007 IMG-20190518-WA0001 (copy).jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-Unknown-Old005-Q4",
+    "course": "CS2009",
+    "teacher": "Unknown",
+    "exam_type": "Unknown",
+    "year": "Unknown",
+    "question_no": "4",
+    "text": "The mode of a set of numbers is the number that occurs most frequently in the set. The set (4,6,2,4,3,1) has a mode of 4. Give an efficient and correct algorithm to compute the mode of a set of n numbers.",
+    "marks": 7,
+    "topic": "Mode",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 005 IMG-20190518-WA0000 (copy).jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-Unknown-Old005-Q5",
+    "course": "CS2009",
+    "teacher": "Unknown",
+    "exam_type": "Unknown",
+    "year": "Unknown",
+    "question_no": "5",
+    "text": "Suppose you must take ‘n’ specified courses to earn a college degree, and each course has a set of required prerequisite courses. Design an efficient greedy algorithm that determines the fewest number of semesters that would be needed to take all n courses, assuming that there is no limit to the number of courses you can take simultaneously.",
+    "marks": 8,
+    "topic": "Greedy algorithms",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 005 IMG-20190518-WA0000 (copy).jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-Unknown-Old005-Q6",
+    "course": "CS2009",
+    "teacher": "Unknown",
+    "exam_type": "Unknown",
+    "year": "Unknown",
+    "question_no": "6",
+    "text": "When does the worst-case running time of Quick sort happen? Suppose that the partitioning algorithm in Quicksort always produces two subarrays, one with size n-2 and other with size 1. Write down the recurrence that represents this case and solve it using iterative/substitution method. Also draw a recursion tree for this case. Assume n is always even.",
+    "marks": null,
+    "topic": "Quicksort",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 009 IMG-20190518-WA0002 (copy).jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-Unknown-Old005-Q7",
+    "course": "CS2009",
+    "teacher": "Unknown",
+    "exam_type": "Unknown",
+    "year": "Unknown",
+    "question_no": "7",
+    "text": "Under what circumstances will it be faster to use Insertion Sort to sort an array than to use [[predicted: Quicksort | high]]?",
+    "marks": 5,
+    "topic": "Sorting",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 013 IMG-20190518-WA0004 (copy).jpg"
+    ],
+    "has_prediction": true,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-Unknown-Old005-Q8",
+    "course": "CS2009",
+    "teacher": "Unknown",
+    "exam_type": "Unknown",
+    "year": "Unknown",
+    "question_no": "8",
+    "text": "Use the substitution method to prove a tight asymptotic lower bound (Ω - notation) on the solution [[unreadable]] recurrence :T(n) = 4T(n/2) + n²",
+    "marks": null,
+    "topic": "Recurrence relations",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 011 IMG-20190518-WA0003 (copy).jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-Unknown-Old005-Q9",
+    "course": "CS2009",
+    "teacher": "Unknown",
+    "exam_type": "Unknown",
+    "year": "Unknown",
+    "question_no": "9",
+    "text": "(a) Assign the keys 2, 3, 5, 7, 11, 13, 17, 19 to the nodes of the binary search tree attached so that they satisfy the binary-search-tree property. [2]\n[[unreadable]]\n(b) Explain why this binary search tree cannot be colored to form a legal red-black tree. [4]\n(c) The binary search tree can be transformed into a red-black tree by performing a single rotation. Draw the red-black tree that results after rotation, labeling each node with “red” or “black.” Include the keys from part (a). [2]",
+    "marks": 8,
+    "topic": "Red-black trees",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 011 IMG-20190518-WA0003 (copy).jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 015 IMG-20190518-WA0005 (copy).jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-Unknown-Old005-Q10",
+    "course": "CS2009",
+    "teacher": "Unknown",
+    "exam_type": "Unknown",
+    "year": "Unknown",
+    "question_no": "10",
+    "text": "NP Complete problems are hard to solve. How we can address them.",
+    "marks": 4,
+    "topic": "NP-completeness",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 015 IMG-20190518-WA0005 (copy).jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-Unknown-Old005-Q11",
+    "course": "CS2009",
+    "teacher": "Unknown",
+    "exam_type": "Unknown",
+    "year": "Unknown",
+    "question_no": "11",
+    "text": "Prim’s algorithm is a greedy algorithm just like Dijkstra’s algorithm for shortest path. Prim’s algorithm finds a minimum spanning tree for a connected weighted graph. What Data Structure could be used at the back end of Prim’s algorithm and how to achieve its greediness through that?",
+    "marks": 4,
+    "topic": "Minimum spanning trees",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 017 IMG-20190518-WA0006.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-Unknown-Old005-Q12",
+    "course": "CS2009",
+    "teacher": "Unknown",
+    "exam_type": "Unknown",
+    "year": "Unknown",
+    "question_no": "12",
+    "text": "Use Kruskal’s Algorithm for finding Minimum Spanning Tree (MST) of attached graph, starting from ‘A’. Also show the order of edges you selected for finding MST. Generate and show the final MST out of that.\nA–C 21, A–B 14, A–D 5, A–F 7, B–F 2, B–C 15, B–G 19, C–G 3, C–E 4, D–F 13, D–E 22, F–G 18, F–E 15, G–E 2.",
+    "marks": 4,
+    "topic": "Minimum spanning trees",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 017 IMG-20190518-WA0006.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-Unknown-Old005-Q13",
+    "course": "CS2009",
+    "teacher": "Unknown",
+    "exam_type": "Unknown",
+    "year": "Unknown",
+    "question_no": "13",
+    "text": "Mention the following statements are True or False. Give brief reason of your choice.\n1. A sorted array is the best possible input for the Quicksort algorithm covered in class.\n2. The worst case running time of Quick sort is asymptotically the same as its average case running time.\n[[unreadable]]",
+    "marks": 11,
+    "topic": "Sorting",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 017 IMG-20190518-WA0006.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-2019-Apr-S2-Basit-Q1",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 2",
+    "year": 2019,
+    "question_no": "1",
+    "text": "Name at least three recursive algorithms whose recurrence can be expressed as attached. Compute the running time extracted from given recurrence. (Max. Time = 8 Minutes) [3+2]\nT(n) = { Θ(1)              n ≤ 2\n       { T(n/2) + Θ(1)     n > 2",
+    "marks": 5,
+    "topic": "Recurrence relations",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/S2 079 Algo-S2-1.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-2019-Apr-S2-Basit-Q2",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 2",
+    "year": 2019,
+    "question_no": "2",
+    "text": "In Tree representation of an ‘n’ element heap, the height is more precisely Θ(lg n) or O(lg n). Only choose one of the mentioned bound and justify your answer. [1+3]",
+    "marks": 4,
+    "topic": "Heaps",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/S2 080 Algo-S2-2.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2019-Apr-S2-Basit-Q3",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 2",
+    "year": 2019,
+    "question_no": "3",
+    "text": "what is the largest possible number of internal nodes in a Red-Black Tree with black height ‘K’? What is the smallest possible number of internal nodes? Give reasoning of your answer. [3+2]",
+    "marks": 5,
+    "topic": "Red-black trees",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/S2 080 Algo-S2-2.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2019-Apr-S2-Basit-Q[[unreadable]]",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 2",
+    "year": 2019,
+    "question_no": "[[unreadable]]",
+    "text": "Dynamic programming algorithmic strategy is applied on which kind of real life problems? How it provides the solution to these problems?",
+    "marks": 4,
+    "topic": "Dynamic programming",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/S2 081 Algo-S2-3.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-2019-Apr-S2-Basit-Q5",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 2",
+    "year": 2019,
+    "question_no": "5",
+    "text": "An array is filled with integers, representing priority values of processes in memory. How one can figure out that whether it is representing priority queue or not? Find f(n) or T(n) of your solution and find time complexity of your solution.",
+    "marks": 4,
+    "topic": "Priority queues",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/S2 081 Algo-S2-3.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2019-Apr-S2-Basit-Q6",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 2",
+    "year": 2019,
+    "question_no": "6",
+    "text": "When does the worst-case running time of Quick sort happen? Suppose that the partitioning algorithm in Quicksort always produces two subarrays, one with size n-2 and other with size 1. Write down the recurrence that represents this case and solve it using iterative/substitution method. Also draw a recursion tree for this case. Assume n is always even.",
+    "marks": 8,
+    "topic": "Quicksort",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/S2 082 Algo-S2-4.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2018-Spring-Quiz1-QUnnumbered",
+    "course": "CS2009",
+    "teacher": "Unknown",
+    "exam_type": "Quiz 1",
+    "year": 2018,
+    "question_no": "Unnumbered",
+    "text": "Prove mathematically the time complexity of given f(n) found from some algorithm: 7n²+100n+210",
+    "marks": 10,
+    "topic": "Time complexity",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Quizes 070 quiz.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-2018-Spring-Final-Basit-Q1",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final",
+    "year": 2018,
+    "question_no": "1",
+    "text": "You are asked to implement a Database for a new Telephone company. The database will contain the names and phone numbers of all its clients. For the following operations the company wants the average running time to be as small as possible: (i) Insert a new entry (ii) Search for a person’s phone number and (iii) Removing an entry from a database. What Algorithm/Data Structure will you use? Suggest efficient most solution with running time of above mentioned three functions. [3+3]",
+    "marks": 6,
+    "topic": "Data structures",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 033 IMG-20190519-WA0008 (copy).jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2018-Spring-Final-Basit-Q2",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final",
+    "year": 2018,
+    "question_no": "2",
+    "text": "Consider the code for BuildHeap, which operates on a heap stored in an array A[1...n]:\nBuildHeap(A)\n1 heap-size[A] ← length[A]\n2 for i ← ⌊length[A]/2⌋ downto 1\n3     do HEAPIFY(A, i)\na) Show how this procedure can be implemented as a recursive divide-and-conquer procedure BuildHeap(A, i), where A[i] is the root of the subheap to be build. To build the entire heap, we would call BuildHeap(A, 1).\nb) Give a recurrence that describe the worst-case running time of your procedure.\nc) Solve the recurrence using the Master Theorem. [4+2+2]",
+    "marks": 8,
+    "topic": "Heaps",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 021 IMG-20190519-WA0000 (copy).jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2018-Spring-Final-Basit-Q3",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final",
+    "year": 2018,
+    "question_no": "3",
+    "text": "Insertion sort can be expressed as a recursive procedure as follows. In order to sort A[1 ... n], we recursively sort A[1 ... n-1] and then insert A[n] into the sorted array A[1 ... n-1].\nWrite a recurrence of this recursive version of insertion sort & solve that recurrence. [1+4]",
+    "marks": 5,
+    "topic": "Recurrence relations",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 041 IMG-20190519-WA0012 (copy).jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2018-Spring-Final-Basit-Q4",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final",
+    "year": 2018,
+    "question_no": "4",
+    "text": "Use the definition of Big-Oh notation (O) to prove that: 0.01* n.lg(n) - 2000n + 6 is O(n.lg(n)) [2+4]",
+    "marks": 6,
+    "topic": "Asymptotic notation",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 041 IMG-20190519-WA0012 (copy).jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2018-Spring-Final-Basit-Q5",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final",
+    "year": 2018,
+    "question_no": "5",
+    "text": "Give asymptotic upper and lower bounds for the recurrence T(n) = 2T(n − 1) + Θ(1). Assume that T(n) is constant for n ≤ 1. Make your bounds as tight as possible, and justify your answers. [2.5 + 2.5]",
+    "marks": 5,
+    "topic": "Recurrence relations",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 048 IMG-20190519-WA0017 (copy).jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2018-Spring-Final-Basit-Q6",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final",
+    "year": 2018,
+    "question_no": "6",
+    "text": "Prove Mathematically (Not Theoretically) that what is the height of Heap in any one of the asymptotic notations. [1+3]",
+    "marks": 4,
+    "topic": "Heaps",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 048 IMG-20190519-WA0017 (copy).jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2018-Spring-Final-Basit-Q9",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final",
+    "year": 2018,
+    "question_no": "9",
+    "text": "Write down an Algorithm (Pseudo code/C++ Syntax) for finding the k-th even number starting from 0. Provide the following: [5+5+2+4+4]\n1. Iterative Solution\n2. Recursive Solution\n3. Exact number of operations required to reach to the iterative solution.\n4. Recurrence relation for recursive version of solution.\n5. Exact running time of Iterative & Recursive solutions",
+    "marks": 20,
+    "topic": "Recursion and iteration",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 039 IMG-20190519-WA0011 (copy).jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2018-Spring-Final-Basit-Q10",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final",
+    "year": 2018,
+    "question_no": "10",
+    "text": "Name at least three recursive algorithms whose recurrence can be expressed as attached. Compute the running time extracted from given recurrence. [3+2]\nT(n) = { Θ(1)              n ≤ 2\n       { T(n/2) + Θ(1)     n > 2",
+    "marks": 5,
+    "topic": "Recurrence relations",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 026 IMG-20190519-WA0004 (copy).jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2018-Spring-Final-Basit-Q11",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final",
+    "year": 2018,
+    "question_no": "11",
+    "text": "An array is filled with integers, representing priority values of processes in memory. In how much time, one can figure out that whether it is representing priority queue or not? Give complexity analysis of your solution.",
+    "marks": 5,
+    "topic": "Priority queues",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 026 IMG-20190519-WA0004 (copy).jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2018-Spring-Final-Basit-Q12",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final",
+    "year": 2018,
+    "question_no": "12",
+    "text": "Kruskal’s Algorithm can be used for finding Maximum Spanning Tree (MST) of attached graph or not. If yes how? If no why?",
+    "marks": 5,
+    "topic": "Maximum spanning trees",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 020 IMG-20190519-WA0002 (copy).jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false,
+    "figure": "data/figures/CS2009-2018-Spring-Final-Basit-Q12.png"
+  },
+  {
+    "id": "CS2009-2018-Spring-Final-Basit-Q13",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final",
+    "year": 2018,
+    "question_no": "13",
+    "text": "Mention the following statements are True or False. Give brief explanation of your choice.\n1. Given a connected graph G=(V, E), if a vertex v ∈ V is visited during level k of a breadth-first search from source vertex s ∈ V, then every path from s to v has length at most k.\n2. Depth-first search will take Θ(V²) time on a graph G=(V, E) represented as an adjacency matrix.\n3. Given an adjacency-list representation of a directed graph G=(V, E), it takes O(V) time to compute the in-degree of every vertex.\n4. For a dynamic programming algorithm, computing all values of sub-problems in a bottom-up fashion is asymptotically faster than using recursion and memoization.\n5. A sorted array is the best case input for the Quicksort algorithm covered in class.\n6. BFS is a linear time algorithm.\n7. Every undirected connected graph on n vertices has exactly n − 1 edges.\n8. Given n numbers a₁, . . . ,aₙ, the median of the smallest ten numbers and the largest ten numbers among them can be computed in O(n) time.\n9. Given n numbers a₁, . . . ,aₙ, where for every 1 ≤ i ≤ n, aᵢ ∈ {-5, 9, 100}; their sorted order can be output in O(n) time.",
+    "marks": 9,
+    "topic": "Algorithm analysis",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 020 IMG-20190519-WA0002 (copy).jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 028 IMG-20190519-WA0005 (copy).jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2016-Spring-S1-Basit-Q1",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 1",
+    "year": 2016,
+    "question_no": "1",
+    "text": "Give asymptotic upper and lower bounds for the recurrence T(n) = 2T(n − 1) + Θ(1). Assume that T(n) is constant for n ≤ 1. Make your bounds as tight as possible, and justify your answers. [2.5 + 2.5]",
+    "marks": 5,
+    "topic": "Recurrence relations",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 018 IMG-20190519-WA0001 (copy).jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 057 IMG-20190519-WA0022.jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 105 13254025_1224239044253549_2160326946629690122_n.jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 119 15621644_723930114430684_5735407890865749746_n.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2016-Spring-S1-Basit-Q2",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 1",
+    "year": 2016,
+    "question_no": "2",
+    "text": "What is the running time of the following code? Justify your argument.\nfor [[unreadable]] to n do\n  begin\n    [[unreadable]]\n    while [[unreadable]] do\n      [[unreadable]]\n  end",
+    "marks": null,
+    "topic": "Running time",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 031 IMG-20190519-WA0007 (copy).jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 104 13245421_1224239067586880_4210958014384151021_n.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-2016-Spring-S1-Basit-Q3",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 1",
+    "year": 2016,
+    "question_no": "3",
+    "text": "Prove or Disprove the following statements using a formal argument based on the mathematical definitions of notations used.\n(i) (n + 1)! ∈ O(n!)\n(ii) f(n) = O([[unreadable]])",
+    "marks": null,
+    "topic": "Asymptotic notation",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 031 IMG-20190519-WA0007 (copy).jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 104 13245421_1224239067586880_4210958014384151021_n.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-2016-Spring-S1-Basit-Q4",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 1",
+    "year": 2016,
+    "question_no": "4",
+    "text": "Give an analysis of following program segment in Big-Oh notation (O).\nsum = 0;\nfor (i=1; i < n; i++)\n    for (j=1; j < i * i; j++)\n        for (k=1; k < j; k++)\n            if (j % i == 0)\n                sum++;",
+    "marks": 6,
+    "topic": "Running time",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 111 13315498_1224239084253545_1797602489572779067_n.jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 117 15578572_723930171097345_8163766449304035164_n.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-2016-Spring-S1-Basit-Q5",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 1",
+    "year": 2016,
+    "question_no": "5",
+    "text": "Given n integers a₁, . . . , aₙ, (Not Sorted). Can the first four smallest numbers among a₁, . . . , aₙ be computed in O(n) time without sorting the list. If yes how? If no why? [1+4]",
+    "marks": 5,
+    "topic": "Selection",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 030 IMG-20190519-WA0006.jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 110 13260285_1224239104253543_4685614610240671753_n.jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 116 15542338_723930124430683_7454916637969324444_n.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2016-Spring-S1-Basit-Q6",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 1",
+    "year": 2016,
+    "question_no": "6",
+    "text": "Use the substitution method to prove a tight asymptotic lower bound (Ω-notation) on the solution to the recurrence: T(n) = 4T(9n/18) + n²",
+    "marks": 4,
+    "topic": "Recurrence relations",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 030 IMG-20190519-WA0006.jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 110 13260285_1224239104253543_4685614610240671753_n.jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 116 15542338_723930124430683_7454916637969324444_n.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2016-Quiz1-Q1",
+    "course": "CS2009",
+    "teacher": "Unknown",
+    "exam_type": "Quiz 1",
+    "year": 2016,
+    "question_no": "1",
+    "text": "Assume an array of any size, filled with integers. We want to write an algorithm for finding fifth minimum number from that array. What would be the running time of such algorithm? Give Reasons.",
+    "marks": 10,
+    "topic": "Selection",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 115 15542002_723929991097363_5751916373015426043_n.jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 118 15590432_723929224430773_111371056955185486_n.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-Unknown-Quiz2-Q1",
+    "course": "CS2009",
+    "teacher": "Unknown",
+    "exam_type": "Quiz 2",
+    "year": "Unknown",
+    "question_no": "1",
+    "text": "Assume that you want to sort an array of n numbers, each of which is a member of the set {0, 1, 2, 3, 4}. A sample input for n = 6 is (3, 1, 0, 3, 4, 3). Describe an optimal algorithm to solve this problem and prove that your solution is optimal in comparison with any other possible solution.",
+    "marks": 10,
+    "topic": "Sorting",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 052 IMG-20190519-WA0019 (copy).jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 113 15421044_723929097764119_6506534574365126222_n.jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 114 15492311_723929977764031_5455487872535194467_n.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-2015-Spring-S2-Basit-Q1",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 2",
+    "year": 2015,
+    "question_no": "1",
+    "text": "Name at least three recursive algorithms whose recurrence can be expressed as attached. Compute the running time extracted from given recurrence. [3+2]\nT(n) = { Θ(1)    n ≤ 2\n         T(n/2) + Θ(1)    n > 2 }",
+    "marks": 5,
+    "topic": "Recurrence relations",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 100 12898392_606278306189435_8630214254321046590_o.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2015-Spring-S2-Basit-Q2",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 2",
+    "year": 2015,
+    "question_no": "2",
+    "text": "Assume that you want to sort an array of n numbers, each of which is a member of the set {0, 1, 2, 3, 4}. A sample input for n = 6 is (3, 1, 0, 3, 4, 3). Describe an optimal algorithm to solve this problem and prove that it is optimal in comparison with any other possible solution.",
+    "marks": 5,
+    "topic": "Sorting",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 098 12671751_606278302856102_7802294721121507745_o.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2015-Spring-S2-Basit-Q3",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 2",
+    "year": 2015,
+    "question_no": "3",
+    "text": "Assume an array or tree based representation of Max-Heap filled with ‘n’ integers. A real number ‘x’ is input at runtime. Propose an algorithm in plain English or in the form of pseudo code to determine whether the kᵗʰ largest element in the heap is less than or equal to x. [Hint: Notice that you are not asked to find the kᵗʰ largest element in the heap itself]. Running time of your algorithm should be at most O(k). Applying heap sort kind of algorithm in O(k. log[[unreadable]]k) is not required.",
+    "marks": 6,
+    "topic": "Heaps",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 024 IMG-20190519-WA0003 (copy).jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 101 12916764_606278386189427_6758549872247175469_o.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-2015-Spring-S2-Basit-Q4",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 2",
+    "year": 2015,
+    "question_no": "4",
+    "text": "If a Red-Black (RB) Tree has height ‘h’, what we can conclude about the black-height of (RB) Tree. Give reasoning.",
+    "marks": 3,
+    "topic": "Red-black trees",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 099 12671751_606278406189425_4902979194402093827_o.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2015-Spring-S2-Basit-Q5",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 2",
+    "year": 2015,
+    "question_no": "5",
+    "text": "Show that the longest path from a node x in a red-black tree to a descendant leaf has length at most twice that of the shortest path from node x to any other descendant leaf.",
+    "marks": 4,
+    "topic": "Red-black trees",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 099 12671751_606278406189425_4902979194402093827_o.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2015-Spring-S2-Basit-Q6",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 2",
+    "year": 2015,
+    "question_no": "6",
+    "text": "When does the worst-case running time of quick sort happen? Suppose that the partitioning algorithm in Quicksort always produces two subarrays, one with size n-2 and other with size 1. Write down the recurrence that represents this case and solve it using iterative/substitution method. Also draw a recursion tree for this case. Assume n is always even.",
+    "marks": 7,
+    "topic": "Quicksort",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 044 IMG-20190519-WA0015 (copy).jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 102 12916820_606278422856090_6980789938709759084_o.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2016-Spring-S2-Basit-Q1",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 2",
+    "year": 2016,
+    "question_no": "1",
+    "text": "What is the largest possible number of internal nodes in a Red-Black Tree with black-height ‘K’? What is the smallest possible number of internal nodes? Give reasoning of your answer. [3+2]",
+    "marks": 5,
+    "topic": "Red-black trees",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 106 13254500_1224239130920207_5190025444062829787_n.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-2016-Spring-S2-Basit-Q2",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 2",
+    "year": 2016,
+    "question_no": "2",
+    "text": "What are the drawbacks/problems of Counting Sort?",
+    "marks": 2,
+    "topic": "Counting sort",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 106 13254500_1224239130920207_5190025444062829787_n.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-2016-Spring-S2-Basit-Q3",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 2",
+    "year": 2016,
+    "question_no": "3",
+    "text": "In Tree representation of an ‘n’ element heap, the height is more precisely Θ(lg n) or O(lg n). Only choose one of the mentioned bound and justify your answer. [1+3]",
+    "marks": 4,
+    "topic": "Heaps",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 056 IMG-20190519-WA0021.jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 058 IMG-20190519-WA0023.jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 059 IMG-20190519-WA0024 (copy).jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 109 13260133_1224239184253535_8221542201642512810_n.jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 112 13315505_1224239294253524_3402460346125301203_n.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-2016-Spring-S2-Basit-Q4",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 2",
+    "year": 2016,
+    "question_no": "4",
+    "text": "keeping in mind the Array & Tree based representations of an ‘n’ element heap, the running time of Max-Heapify() on a node of height ‘h’ will be O(lg n) or O(h). Can it be Θ(lg n)? If yes how? If no why? [1+3]",
+    "marks": 4,
+    "topic": "Heaps",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 056 IMG-20190519-WA0021.jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 058 IMG-20190519-WA0023.jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 059 IMG-20190519-WA0024 (copy).jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 109 13260133_1224239184253535_8221542201642512810_n.jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 112 13315505_1224239294253524_3402460346125301203_n.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-2016-Spring-S2-Basit-Q5",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 2",
+    "year": 2016,
+    "question_no": "5",
+    "text": "Differentiate between Divide & Conquer and Dynamic Programming - algorithmic strategies. [2+2]",
+    "marks": 4,
+    "topic": "Dynamic programming",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 037 IMG-20190519-WA0010 (copy).jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 050 IMG-20190519-WA0018 (copy).jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 054 IMG-20190519-WA0020 (copy).jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 103 13238933_1224239370920183_8306459956336165767_n.jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 107 13256020_1224239330920187_6262783863816028905_n.jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 108 13256543_1224239390920181_260322634851866987_n.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2016-Spring-S2-Basit-Q6",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 2",
+    "year": 2016,
+    "question_no": "6",
+    "text": "When does the worst-case running time of Quick sort happen? Suppose that the partitioning algorithm in Quicksort always produces two subarrays, one with size n-2 and other with size 1. Write down the recurrence that represents this case and solve it using iterative/substitution method. Also draw a recursion tree for this case. Assume n is always even.",
+    "marks": 11,
+    "topic": "Quicksort",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 037 IMG-20190519-WA0010 (copy).jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 050 IMG-20190519-WA0018 (copy).jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 054 IMG-20190519-WA0020 (copy).jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 103 13238933_1224239370920183_8306459956336165767_n.jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 107 13256020_1224239330920187_6262783863816028905_n.jpg",
+      "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 108 13256543_1224239390920181_260322634851866987_n.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
   }
 ]
