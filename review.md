@@ -210,3 +210,44 @@ for i ← 1 to n
 ```
 
 ![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Qasim%20Jan/Sessional1/Sessional%201%20Qasim%20Jan%20Spring%202026.jpg)
+
+## CS4001-2022-Final-MuhammadAmin-Q7
+
+Directors must act in good faith for the benefit of the company. With this notion, solve the following case study:
+
+You are a director of a company who is about to make a contract with a supplier. The supplier is related to you or is your friend. The supplier has already been shortlisted to be amongst the best and most reasonable of other suppliers.
+Option A: You tell the company that the supplier is your friend/relative and hence cannot be selected.
+Option B: You keep quiet because the supplier is qualified to get the contract and it will not be fair to deny them the contract because they are related to you.
+Option C: ... any ideas...?
+
+You are a director of a company that writes software. Someone approaches you to have some very small software written.
+Option A: You realize you can write software in your spare time so your employees can do other important stuff for the company.
+Option B: You put the small software in the pipeline for your employees to complete just like any other project.
+Option C: ... any ideas...?
+
+![Original source scan](sem7/Professional%20Practices%20in%20IT/Muhammad%20Amin/Finals/Final%20Muhammad%20Amin%20Spring%202022%20Page%2002.jpg)
+
+## CS4001-2023-Final-ShahzebKhan-Q8
+
+Hint: This question pertains to laws in Pakistan.
+(A) What is the process of passing a bill in Pakistan?
+(B) Discuss why the National Cyber Security Act of 2014, and the Protection of Pakistan Ordinance of 2014 has raised concerns from some quarters who believe that privacy and freedoms guaranteed by the 1973 constitution will be compromised.
+
+![Original source scan](sem7/Professional%20Practices%20in%20IT/Shahzeb%20Khan/Finals/Final%20Shahzeb%20Khan%202023%20Page%2002.jpg)
+
+## CS2009-2026-Fall-Sessional1-QasimJanBilalKhan-Q2
+
+Briefly write the Time Complexity of following f(n) and give brief reason.
+(a) n2 + ....................... + 9 + 4 + 1
+(b) 1000 n² + 30(3ⁿ) + 30n(2ⁿ)
+(c) 2¹⁰ + 3⁵
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Qasim%20Jan%20%26%20Bilal%20Khan/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Qasim%20Jan%20%26%20Bilal%20Khan%202026%20Page%2001.jpg)
+
+## CS2009-2026-Fall-Sessional1-QasimJanBilalKhan-Q5
+
+Write down the recursive Pseudo Code for finding the Xᴺ. Assuming the value of X and N is specified as an argument to a recursive function. Write down its recurrence and finally find its time complexity.
+
+[The source labels this question 4 a second time; the header says there are five questions.]
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Qasim%20Jan%20%26%20Bilal%20Khan/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Qasim%20Jan%20%26%20Bilal%20Khan%202026%20Page%2001.jpg)

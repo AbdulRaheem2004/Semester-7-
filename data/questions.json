@@ -704,5 +704,357 @@
     ],
     "has_prediction": false,
     "needs_review": false
+  },
+  {
+    "id": "CS4001-2022-Final-MuhammadAmin-Q2",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2022,
+    "question_no": "2",
+    "text": "(a) State the 1% Rule.\n(b) Distinguish in detail between soft loans and grants.",
+    "marks": null,
+    "topic": "Finance and organizational practice",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Finals/Final Muhammad Amin Spring 2022 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2022-Final-MuhammadAmin-Q3",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2022,
+    "question_no": "3",
+    "text": "What are Information Agents? Define and explain their types?",
+    "marks": null,
+    "topic": "Information agents",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Finals/Final Muhammad Amin Spring 2022 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2022-Final-MuhammadAmin-Q4",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2022,
+    "question_no": "4",
+    "text": "(a) Can Pareto’s Principle be applied to IT? If yes or no elaborate with an example.\n(b) Broad classify the laws and state working examples of each (plaintiff etc.).",
+    "marks": null,
+    "topic": "Law and professional practice",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Finals/Final Muhammad Amin Spring 2022 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2022-Final-MuhammadAmin-Q5",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2022,
+    "question_no": "5",
+    "text": "Social stratification occurs in society; you need to elaborate on this. How these can be handled with proper professions? Attribute the properties, which makes a person professional.",
+    "marks": null,
+    "topic": "Society and professionalism",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Finals/Final Muhammad Amin Spring 2022 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2022-Final-MuhammadAmin-Q6",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2022,
+    "question_no": "6",
+    "text": "Compare the organization types. If you are to have a startup business, which type will you prefer, justify with logical reasoning? Moreover, how would you prepare your business plan?",
+    "marks": null,
+    "topic": "Organizations and business planning",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Finals/Final Muhammad Amin Spring 2022 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2022-Final-MuhammadAmin-Q7",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2022,
+    "question_no": "7",
+    "text": "Directors must act in good faith for the benefit of the company. With this notion, solve the following case study:\n\nYou are a director of a company who is about to make a contract with a supplier. The supplier is related to you or is your friend. The supplier has already been shortlisted to be amongst the best and most reasonable of other suppliers.\nOption A: You tell the company that the supplier is your friend/relative and hence cannot be selected.\nOption B: You keep quiet because the supplier is qualified to get the contract and it will not be fair to deny them the contract because they are related to you.\nOption C: ... any ideas...?\n\nYou are a director of a company that writes software. Someone approaches you to have some very small software written.\nOption A: You realize you can write software in your spare time so your employees can do other important stuff for the company.\nOption B: You put the small software in the pipeline for your employees to complete just like any other project.\nOption C: ... any ideas...?",
+    "marks": null,
+    "topic": "Professional ethics and conflicts of interest",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Finals/Final Muhammad Amin Spring 2022 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS4001-2022-Final-MuhammadAmin-Q8",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2022,
+    "question_no": "8",
+    "text": "Give a brief overview of Ghazalian Ethics?",
+    "marks": null,
+    "topic": "Ethical philosophies",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Finals/Final Muhammad Amin Spring 2022 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2022-Final-MuhammadAmin-Q9",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2022,
+    "question_no": "9",
+    "text": "Elaborate the nomenclature of STuxnet Bot. State ethical issue related to it?",
+    "marks": null,
+    "topic": "Computing ethics",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Finals/Final Muhammad Amin Spring 2022 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2023-Final-ShahzebKhan-Q1",
+    "course": "CS4001",
+    "teacher": "Shahzeb Khan",
+    "exam_type": "Final",
+    "year": 2023,
+    "question_no": "1",
+    "text": "Hint: This question pertains to professional bodies.\n(A) Give four examples of how professional bodies can contribute to professional practice in IT organizations.\n(B) Professional bodies restrict some functions from the general public such that only members who are awarded professional membership can perform those functions. Give two examples of such functions.",
+    "marks": null,
+    "topic": "Professional bodies",
+    "source_images": [
+      "sem7/Professional Practices in IT/Shahzeb Khan/Finals/Final Shahzeb Khan 2023 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2023-Final-ShahzebKhan-Q2",
+    "course": "CS4001",
+    "teacher": "Shahzeb Khan",
+    "exam_type": "Final",
+    "year": 2023,
+    "question_no": "2",
+    "text": "An employee working in a public organization does not like his boss. He files a claim using “Right to Information Commission” and asks for the TA/DA allowances claimed by his boss in the past 6 months. When the information is provided to him, he publishes all contents on his blog, putting tremendous public pressure on his boss. Explain the ethical dimension(s) to this incident. Was it right to provide the information to the employee? What line of action(s) can the boss take?",
+    "marks": null,
+    "topic": "Privacy and information access",
+    "source_images": [
+      "sem7/Professional Practices in IT/Shahzeb Khan/Finals/Final Shahzeb Khan 2023 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2023-Final-ShahzebKhan-Q3",
+    "course": "CS4001",
+    "teacher": "Shahzeb Khan",
+    "exam_type": "Final",
+    "year": 2023,
+    "question_no": "3",
+    "text": "You are a Flutter app developer.\n(A) Explain how patents, copyrights, domain names, and trademarks can be used to protect the apps you develop.\n(B) A rival app developer has complained that you have copied ideas from him and are infringing upon his intellectual property rights. What are the grounds on which he can take legal action against you and how can you safeguard yourself against those grounds?",
+    "marks": null,
+    "topic": "Intellectual property",
+    "source_images": [
+      "sem7/Professional Practices in IT/Shahzeb Khan/Finals/Final Shahzeb Khan 2023 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2023-Final-ShahzebKhan-Q4",
+    "course": "CS4001",
+    "teacher": "Shahzeb Khan",
+    "exam_type": "Final",
+    "year": 2023,
+    "question_no": "4",
+    "text": "Identify and briefly discuss four reasons why computer security incidents have become more prevalent?",
+    "marks": null,
+    "topic": "Computer security and society",
+    "source_images": [
+      "sem7/Professional Practices in IT/Shahzeb Khan/Finals/Final Shahzeb Khan 2023 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2023-Final-ShahzebKhan-Q5",
+    "course": "CS4001",
+    "teacher": "Shahzeb Khan",
+    "exam_type": "Final",
+    "year": 2023,
+    "question_no": "5",
+    "text": "Discuss salient features of the DMCA and the reasons why it has created some controversy in the United States. Can the same controversy be observed in the amendment made in 2000 to Pakistan’s copyright ordinance? If so, how?",
+    "marks": null,
+    "topic": "Copyright law",
+    "source_images": [
+      "sem7/Professional Practices in IT/Shahzeb Khan/Finals/Final Shahzeb Khan 2023 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2023-Final-ShahzebKhan-Q6",
+    "course": "CS4001",
+    "teacher": "Shahzeb Khan",
+    "exam_type": "Final",
+    "year": 2023,
+    "question_no": "6",
+    "text": "Hint: This question pertains to DRM.\n(A) What is DRM and the controversy surrounding it?\n(B) Give examples of how it can be applied to software, documents, and multimedia.\n(C) Discuss how DRM can be applied through license-servers.\n(D) Discuss how DRM can be applied through trusted computing.",
+    "marks": null,
+    "topic": "Digital rights management",
+    "source_images": [
+      "sem7/Professional Practices in IT/Shahzeb Khan/Finals/Final Shahzeb Khan 2023 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2023-Final-ShahzebKhan-Q7",
+    "course": "CS4001",
+    "teacher": "Shahzeb Khan",
+    "exam_type": "Final",
+    "year": 2023,
+    "question_no": "7",
+    "text": "Hint: This question pertains to Free and Open Source Software.\n(A) What is Free Software as defined by the Free Software Foundation?\n(B) Conceptualize all types of free software using a diagram and give a brief description of these types.\n(C) Why is the majority of open source software launched using GPL based licenses rather than creative commons and public domain licenses?\n(D) Why is there a need for different versions of GPL based licenses? Discuss with the help of specific scenarios.",
+    "marks": null,
+    "topic": "Free and open source licensing",
+    "source_images": [
+      "sem7/Professional Practices in IT/Shahzeb Khan/Finals/Final Shahzeb Khan 2023 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2023-Final-ShahzebKhan-Q8",
+    "course": "CS4001",
+    "teacher": "Shahzeb Khan",
+    "exam_type": "Final",
+    "year": 2023,
+    "question_no": "8",
+    "text": "Hint: This question pertains to laws in Pakistan.\n(A) What is the process of passing a bill in Pakistan?\n(B) Discuss why the National Cyber Security Act of 2014, and the Protection of Pakistan Ordinance of 2014 has raised concerns from some quarters who believe that privacy and freedoms guaranteed by the 1973 constitution will be compromised.",
+    "marks": null,
+    "topic": "Pakistan law and privacy",
+    "source_images": [
+      "sem7/Professional Practices in IT/Shahzeb Khan/Finals/Final Shahzeb Khan 2023 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS4001-2023-Final-ShahzebKhan-Q9",
+    "course": "CS4001",
+    "teacher": "Shahzeb Khan",
+    "exam_type": "Final",
+    "year": 2023,
+    "question_no": "9",
+    "text": "Hint: This question pertains to ethics and moral philosophies.\n(A) What are moral philosophies? Explain its different branches and how they may be applied to professional ethics?",
+    "marks": null,
+    "topic": "Ethical philosophies",
+    "source_images": [
+      "sem7/Professional Practices in IT/Shahzeb Khan/Finals/Final Shahzeb Khan 2023 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2026-Fall-Sessional1-QasimJanBilalKhan-Q1",
+    "course": "CS2009",
+    "teacher": "Qasim Jan and Bilal Khan",
+    "exam_type": "Sessional 1",
+    "year": 2026,
+    "question_no": "1",
+    "text": "(i) Mathematically prove: 2ⁿ⁺¹ = O(2ⁿ)?\n(ii) Disprove: 2²ⁿ = O(2ⁿ)?",
+    "marks": 6,
+    "topic": "Asymptotic notation",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Qasim Jan & Bilal Khan/Sessional 1 (S1)/Sessional 1 (S1) Qasim Jan & Bilal Khan 2026 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2026-Fall-Sessional1-QasimJanBilalKhan-Q2",
+    "course": "CS2009",
+    "teacher": "Qasim Jan and Bilal Khan",
+    "exam_type": "Sessional 1",
+    "year": 2026,
+    "question_no": "2",
+    "text": "Briefly write the Time Complexity of following f(n) and give brief reason.\n(a) n2 + ....................... + 9 + 4 + 1\n(b) 1000 n² + 30(3ⁿ) + 30n(2ⁿ)\n(c) 2¹⁰ + 3⁵",
+    "marks": 6,
+    "topic": "Asymptotic notation",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Qasim Jan & Bilal Khan/Sessional 1 (S1)/Sessional 1 (S1) Qasim Jan & Bilal Khan 2026 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-2026-Fall-Sessional1-QasimJanBilalKhan-Q3",
+    "course": "CS2009",
+    "teacher": "Qasim Jan and Bilal Khan",
+    "exam_type": "Sessional 1",
+    "year": 2026,
+    "question_no": "3",
+    "text": "Give an analysis of following program segment in Asymptotic Notation.\n```cpp\na = 0;\nfor (i=1; i < n; i++)\n  for (j=1; j < i * i; j++)\n    for (k=1; k < j; k++)\n    {\n      cin>>a;\n      if (a % 2 == 0)\n        break;\n    }\n```",
+    "marks": 6,
+    "topic": "Loop complexity analysis",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Qasim Jan & Bilal Khan/Sessional 1 (S1)/Sessional 1 (S1) Qasim Jan & Bilal Khan 2026 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2026-Fall-Sessional1-QasimJanBilalKhan-Q4",
+    "course": "CS2009",
+    "teacher": "Qasim Jan and Bilal Khan",
+    "exam_type": "Sessional 1",
+    "year": 2026,
+    "question_no": "4",
+    "text": "Use the substitution or recursion tree method to prove a tight asymptotic Big bound (O-notation) on the solution to the recurrence:\nT(n) = 7T(3n/22.5) + n²",
+    "marks": 6,
+    "topic": "Recurrence relations",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Qasim Jan & Bilal Khan/Sessional 1 (S1)/Sessional 1 (S1) Qasim Jan & Bilal Khan 2026 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2026-Fall-Sessional1-QasimJanBilalKhan-Q5",
+    "course": "CS2009",
+    "teacher": "Qasim Jan and Bilal Khan",
+    "exam_type": "Sessional 1",
+    "year": 2026,
+    "question_no": "4 (second occurrence)",
+    "text": "Write down the recursive Pseudo Code for finding the Xᴺ. Assuming the value of X and N is specified as an argument to a recursive function. Write down its recurrence and finally find its time complexity.\n\n[The source labels this question 4 a second time; the header says there are five questions.]",
+    "marks": 6,
+    "topic": "Recursion",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Qasim Jan & Bilal Khan/Sessional 1 (S1)/Sessional 1 (S1) Qasim Jan & Bilal Khan 2026 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
   }
 ]

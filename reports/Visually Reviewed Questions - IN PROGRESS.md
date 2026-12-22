@@ -150,6 +150,74 @@ Topic: Recurrence relations | Needs review: no
 
 [Original scan](../sem7/Design%20and%20Analysis%20of%20Algorithms/Qasim%20Jan/Sessional1/Sessional%201%20Qasim%20Jan%20Spring%202026.jpg)
 
+## CS2009-2026-Fall-Sessional1-QasimJanBilalKhan-Q1
+
+CS2009 | Qasim Jan and Bilal Khan | Sessional 1 | 2026 | Question 1 | Marks: 6
+
+(i) Mathematically prove: 2ⁿ⁺¹ = O(2ⁿ)?
+(ii) Disprove: 2²ⁿ = O(2ⁿ)?
+
+Topic: Asymptotic notation | Needs review: no
+
+[Original scan](../sem7/Design%20and%20Analysis%20of%20Algorithms/Qasim%20Jan%20%26%20Bilal%20Khan/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Qasim%20Jan%20%26%20Bilal%20Khan%202026%20Page%2001.jpg)
+
+## CS2009-2026-Fall-Sessional1-QasimJanBilalKhan-Q2
+
+CS2009 | Qasim Jan and Bilal Khan | Sessional 1 | 2026 | Question 2 | Marks: 6
+
+Briefly write the Time Complexity of following f(n) and give brief reason.
+(a) n2 + ....................... + 9 + 4 + 1
+(b) 1000 n² + 30(3ⁿ) + 30n(2ⁿ)
+(c) 2¹⁰ + 3⁵
+
+Topic: Asymptotic notation | Needs review: yes
+
+[Original scan](../sem7/Design%20and%20Analysis%20of%20Algorithms/Qasim%20Jan%20%26%20Bilal%20Khan/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Qasim%20Jan%20%26%20Bilal%20Khan%202026%20Page%2001.jpg)
+
+## CS2009-2026-Fall-Sessional1-QasimJanBilalKhan-Q3
+
+CS2009 | Qasim Jan and Bilal Khan | Sessional 1 | 2026 | Question 3 | Marks: 6
+
+Give an analysis of following program segment in Asymptotic Notation.
+```cpp
+a = 0;
+for (i=1; i < n; i++)
+  for (j=1; j < i * i; j++)
+    for (k=1; k < j; k++)
+    {
+      cin>>a;
+      if (a % 2 == 0)
+        break;
+    }
+```
+
+Topic: Loop complexity analysis | Needs review: no
+
+[Original scan](../sem7/Design%20and%20Analysis%20of%20Algorithms/Qasim%20Jan%20%26%20Bilal%20Khan/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Qasim%20Jan%20%26%20Bilal%20Khan%202026%20Page%2001.jpg)
+
+## CS2009-2026-Fall-Sessional1-QasimJanBilalKhan-Q4
+
+CS2009 | Qasim Jan and Bilal Khan | Sessional 1 | 2026 | Question 4 | Marks: 6
+
+Use the substitution or recursion tree method to prove a tight asymptotic Big bound (O-notation) on the solution to the recurrence:
+T(n) = 7T(3n/22.5) + n²
+
+Topic: Recurrence relations | Needs review: no
+
+[Original scan](../sem7/Design%20and%20Analysis%20of%20Algorithms/Qasim%20Jan%20%26%20Bilal%20Khan/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Qasim%20Jan%20%26%20Bilal%20Khan%202026%20Page%2001.jpg)
+
+## CS2009-2026-Fall-Sessional1-QasimJanBilalKhan-Q5
+
+CS2009 | Qasim Jan and Bilal Khan | Sessional 1 | 2026 | Question 4 (second occurrence) | Marks: 6
+
+Write down the recursive Pseudo Code for finding the Xᴺ. Assuming the value of X and N is specified as an argument to a recursive function. Write down its recurrence and finally find its time complexity.
+
+[The source labels this question 4 a second time; the header says there are five questions.]
+
+Topic: Recursion | Needs review: yes
+
+[Original scan](../sem7/Design%20and%20Analysis%20of%20Algorithms/Qasim%20Jan%20%26%20Bilal%20Khan/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Qasim%20Jan%20%26%20Bilal%20Khan%202026%20Page%2001.jpg)
+
 ## CS3002-2025-Final-Sayyed-Amin-Q1
 
 CS3002 | Dr. Ali Sayyed & Dr. M. Amin | Final Exam | 2025 | Question 1 | Marks: 20
@@ -264,6 +332,203 @@ Topic: UML and system modeling | Needs review: yes
 [Original scan](../sem7/Software%20Design%20and%20Analysis/M.%20Taimoor%20Khan/Finals/Final%20M.%20Taimoor%20Khan%202022%20Page%2001.jpg)
 
 [Original scan](../sem7/Software%20Design%20and%20Analysis/M.%20Taimoor%20Khan/Finals/Final%20M.%20Taimoor%20Khan%202022%20Page%2002.jpg)
+
+## CS4001-2022-Final-MuhammadAmin-Q2
+
+CS4001 | Muhammad Amin | Final | 2022 | Question 2 | Marks: not legible or not stated
+
+(a) State the 1% Rule.
+(b) Distinguish in detail between soft loans and grants.
+
+Topic: Finance and organizational practice | Needs review: no
+
+[Original scan](../sem7/Professional%20Practices%20in%20IT/Muhammad%20Amin/Finals/Final%20Muhammad%20Amin%20Spring%202022%20Page%2002.jpg)
+
+## CS4001-2022-Final-MuhammadAmin-Q3
+
+CS4001 | Muhammad Amin | Final | 2022 | Question 3 | Marks: not legible or not stated
+
+What are Information Agents? Define and explain their types?
+
+Topic: Information agents | Needs review: no
+
+[Original scan](../sem7/Professional%20Practices%20in%20IT/Muhammad%20Amin/Finals/Final%20Muhammad%20Amin%20Spring%202022%20Page%2002.jpg)
+
+## CS4001-2022-Final-MuhammadAmin-Q4
+
+CS4001 | Muhammad Amin | Final | 2022 | Question 4 | Marks: not legible or not stated
+
+(a) Can Pareto’s Principle be applied to IT? If yes or no elaborate with an example.
+(b) Broad classify the laws and state working examples of each (plaintiff etc.).
+
+Topic: Law and professional practice | Needs review: no
+
+[Original scan](../sem7/Professional%20Practices%20in%20IT/Muhammad%20Amin/Finals/Final%20Muhammad%20Amin%20Spring%202022%20Page%2002.jpg)
+
+## CS4001-2022-Final-MuhammadAmin-Q5
+
+CS4001 | Muhammad Amin | Final | 2022 | Question 5 | Marks: not legible or not stated
+
+Social stratification occurs in society; you need to elaborate on this. How these can be handled with proper professions? Attribute the properties, which makes a person professional.
+
+Topic: Society and professionalism | Needs review: no
+
+[Original scan](../sem7/Professional%20Practices%20in%20IT/Muhammad%20Amin/Finals/Final%20Muhammad%20Amin%20Spring%202022%20Page%2002.jpg)
+
+## CS4001-2022-Final-MuhammadAmin-Q6
+
+CS4001 | Muhammad Amin | Final | 2022 | Question 6 | Marks: not legible or not stated
+
+Compare the organization types. If you are to have a startup business, which type will you prefer, justify with logical reasoning? Moreover, how would you prepare your business plan?
+
+Topic: Organizations and business planning | Needs review: no
+
+[Original scan](../sem7/Professional%20Practices%20in%20IT/Muhammad%20Amin/Finals/Final%20Muhammad%20Amin%20Spring%202022%20Page%2002.jpg)
+
+## CS4001-2022-Final-MuhammadAmin-Q7
+
+CS4001 | Muhammad Amin | Final | 2022 | Question 7 | Marks: not legible or not stated
+
+Directors must act in good faith for the benefit of the company. With this notion, solve the following case study:
+
+You are a director of a company who is about to make a contract with a supplier. The supplier is related to you or is your friend. The supplier has already been shortlisted to be amongst the best and most reasonable of other suppliers.
+Option A: You tell the company that the supplier is your friend/relative and hence cannot be selected.
+Option B: You keep quiet because the supplier is qualified to get the contract and it will not be fair to deny them the contract because they are related to you.
+Option C: ... any ideas...?
+
+You are a director of a company that writes software. Someone approaches you to have some very small software written.
+Option A: You realize you can write software in your spare time so your employees can do other important stuff for the company.
+Option B: You put the small software in the pipeline for your employees to complete just like any other project.
+Option C: ... any ideas...?
+
+Topic: Professional ethics and conflicts of interest | Needs review: yes
+
+[Original scan](../sem7/Professional%20Practices%20in%20IT/Muhammad%20Amin/Finals/Final%20Muhammad%20Amin%20Spring%202022%20Page%2002.jpg)
+
+## CS4001-2022-Final-MuhammadAmin-Q8
+
+CS4001 | Muhammad Amin | Final | 2022 | Question 8 | Marks: not legible or not stated
+
+Give a brief overview of Ghazalian Ethics?
+
+Topic: Ethical philosophies | Needs review: no
+
+[Original scan](../sem7/Professional%20Practices%20in%20IT/Muhammad%20Amin/Finals/Final%20Muhammad%20Amin%20Spring%202022%20Page%2002.jpg)
+
+## CS4001-2022-Final-MuhammadAmin-Q9
+
+CS4001 | Muhammad Amin | Final | 2022 | Question 9 | Marks: not legible or not stated
+
+Elaborate the nomenclature of STuxnet Bot. State ethical issue related to it?
+
+Topic: Computing ethics | Needs review: no
+
+[Original scan](../sem7/Professional%20Practices%20in%20IT/Muhammad%20Amin/Finals/Final%20Muhammad%20Amin%20Spring%202022%20Page%2002.jpg)
+
+## CS4001-2023-Final-ShahzebKhan-Q1
+
+CS4001 | Shahzeb Khan | Final | 2023 | Question 1 | Marks: not legible or not stated
+
+Hint: This question pertains to professional bodies.
+(A) Give four examples of how professional bodies can contribute to professional practice in IT organizations.
+(B) Professional bodies restrict some functions from the general public such that only members who are awarded professional membership can perform those functions. Give two examples of such functions.
+
+Topic: Professional bodies | Needs review: no
+
+[Original scan](../sem7/Professional%20Practices%20in%20IT/Shahzeb%20Khan/Finals/Final%20Shahzeb%20Khan%202023%20Page%2001.jpg)
+
+## CS4001-2023-Final-ShahzebKhan-Q2
+
+CS4001 | Shahzeb Khan | Final | 2023 | Question 2 | Marks: not legible or not stated
+
+An employee working in a public organization does not like his boss. He files a claim using “Right to Information Commission” and asks for the TA/DA allowances claimed by his boss in the past 6 months. When the information is provided to him, he publishes all contents on his blog, putting tremendous public pressure on his boss. Explain the ethical dimension(s) to this incident. Was it right to provide the information to the employee? What line of action(s) can the boss take?
+
+Topic: Privacy and information access | Needs review: no
+
+[Original scan](../sem7/Professional%20Practices%20in%20IT/Shahzeb%20Khan/Finals/Final%20Shahzeb%20Khan%202023%20Page%2001.jpg)
+
+## CS4001-2023-Final-ShahzebKhan-Q3
+
+CS4001 | Shahzeb Khan | Final | 2023 | Question 3 | Marks: not legible or not stated
+
+You are a Flutter app developer.
+(A) Explain how patents, copyrights, domain names, and trademarks can be used to protect the apps you develop.
+(B) A rival app developer has complained that you have copied ideas from him and are infringing upon his intellectual property rights. What are the grounds on which he can take legal action against you and how can you safeguard yourself against those grounds?
+
+Topic: Intellectual property | Needs review: no
+
+[Original scan](../sem7/Professional%20Practices%20in%20IT/Shahzeb%20Khan/Finals/Final%20Shahzeb%20Khan%202023%20Page%2001.jpg)
+
+## CS4001-2023-Final-ShahzebKhan-Q4
+
+CS4001 | Shahzeb Khan | Final | 2023 | Question 4 | Marks: not legible or not stated
+
+Identify and briefly discuss four reasons why computer security incidents have become more prevalent?
+
+Topic: Computer security and society | Needs review: no
+
+[Original scan](../sem7/Professional%20Practices%20in%20IT/Shahzeb%20Khan/Finals/Final%20Shahzeb%20Khan%202023%20Page%2001.jpg)
+
+## CS4001-2023-Final-ShahzebKhan-Q5
+
+CS4001 | Shahzeb Khan | Final | 2023 | Question 5 | Marks: not legible or not stated
+
+Discuss salient features of the DMCA and the reasons why it has created some controversy in the United States. Can the same controversy be observed in the amendment made in 2000 to Pakistan’s copyright ordinance? If so, how?
+
+Topic: Copyright law | Needs review: no
+
+[Original scan](../sem7/Professional%20Practices%20in%20IT/Shahzeb%20Khan/Finals/Final%20Shahzeb%20Khan%202023%20Page%2001.jpg)
+
+## CS4001-2023-Final-ShahzebKhan-Q6
+
+CS4001 | Shahzeb Khan | Final | 2023 | Question 6 | Marks: not legible or not stated
+
+Hint: This question pertains to DRM.
+(A) What is DRM and the controversy surrounding it?
+(B) Give examples of how it can be applied to software, documents, and multimedia.
+(C) Discuss how DRM can be applied through license-servers.
+(D) Discuss how DRM can be applied through trusted computing.
+
+Topic: Digital rights management | Needs review: no
+
+[Original scan](../sem7/Professional%20Practices%20in%20IT/Shahzeb%20Khan/Finals/Final%20Shahzeb%20Khan%202023%20Page%2001.jpg)
+
+## CS4001-2023-Final-ShahzebKhan-Q7
+
+CS4001 | Shahzeb Khan | Final | 2023 | Question 7 | Marks: not legible or not stated
+
+Hint: This question pertains to Free and Open Source Software.
+(A) What is Free Software as defined by the Free Software Foundation?
+(B) Conceptualize all types of free software using a diagram and give a brief description of these types.
+(C) Why is the majority of open source software launched using GPL based licenses rather than creative commons and public domain licenses?
+(D) Why is there a need for different versions of GPL based licenses? Discuss with the help of specific scenarios.
+
+Topic: Free and open source licensing | Needs review: no
+
+[Original scan](../sem7/Professional%20Practices%20in%20IT/Shahzeb%20Khan/Finals/Final%20Shahzeb%20Khan%202023%20Page%2001.jpg)
+
+## CS4001-2023-Final-ShahzebKhan-Q8
+
+CS4001 | Shahzeb Khan | Final | 2023 | Question 8 | Marks: not legible or not stated
+
+Hint: This question pertains to laws in Pakistan.
+(A) What is the process of passing a bill in Pakistan?
+(B) Discuss why the National Cyber Security Act of 2014, and the Protection of Pakistan Ordinance of 2014 has raised concerns from some quarters who believe that privacy and freedoms guaranteed by the 1973 constitution will be compromised.
+
+Topic: Pakistan law and privacy | Needs review: yes
+
+[Original scan](../sem7/Professional%20Practices%20in%20IT/Shahzeb%20Khan/Finals/Final%20Shahzeb%20Khan%202023%20Page%2002.jpg)
+
+## CS4001-2023-Final-ShahzebKhan-Q9
+
+CS4001 | Shahzeb Khan | Final | 2023 | Question 9 | Marks: not legible or not stated
+
+Hint: This question pertains to ethics and moral philosophies.
+(A) What are moral philosophies? Explain its different branches and how they may be applied to professional ethics?
+
+Topic: Ethical philosophies | Needs review: no
+
+[Original scan](../sem7/Professional%20Practices%20in%20IT/Shahzeb%20Khan/Finals/Final%20Shahzeb%20Khan%202023%20Page%2002.jpg)
 
 ## CS4001-2024-Sessional2-Amin-Q1
 
