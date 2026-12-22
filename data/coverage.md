@@ -1,6 +1,6 @@
 # Scan coverage
 
-126 records reference 49 of 266 images. A reference can cover only part of a page. Alternate copies are included.
+163 records reference 66 of 266 images. A reference can cover only part of a page. Alternate copies are included.
 
 ## Images without a question reference
 
@@ -177,23 +177,6 @@
 - [sem7/Design and Analysis of Algorithms/Unknowns/S2 080 Algo-S2-2.jpg](../sem7/Design%20and%20Analysis%20of%20Algorithms/Unknowns/S2%20080%20Algo-S2-2.jpg)
 - [sem7/Design and Analysis of Algorithms/Unknowns/S2 081 Algo-S2-3.jpg](../sem7/Design%20and%20Analysis%20of%20Algorithms/Unknowns/S2%20081%20Algo-S2-3.jpg)
 - [sem7/Design and Analysis of Algorithms/Unknowns/S2 082 Algo-S2-4.jpg](../sem7/Design%20and%20Analysis%20of%20Algorithms/Unknowns/S2%20082%20Algo-S2-4.jpg)
-- [sem7/Information Security/Ali Sayyed and Muhammad Amin/Sessional2/Facebook Sessional2 Ali Sayyed and Muhammad Amin 2025 Page 01.jpg](../sem7/Information%20Security/Ali%20Sayyed%20and%20Muhammad%20Amin/Sessional2/Facebook%20Sessional2%20Ali%20Sayyed%20and%20Muhammad%20Amin%202025%20Page%2001.jpg)
-- [sem7/Information Security/Ali Sayyed and Muhammad Amin/Sessional2/Facebook Sessional2 Ali Sayyed and Muhammad Amin 2025 Page 02.jpg](../sem7/Information%20Security/Ali%20Sayyed%20and%20Muhammad%20Amin/Sessional2/Facebook%20Sessional2%20Ali%20Sayyed%20and%20Muhammad%20Amin%202025%20Page%2002.jpg)
-- [sem7/Information Security/Ali Sayyed/Sessional2/Facebook Sessional 2 Ali Sayyed 2024 Page 01.jpg](../sem7/Information%20Security/Ali%20Sayyed/Sessional2/Facebook%20Sessional%202%20Ali%20Sayyed%202024%20Page%2001.jpg)
-- [sem7/Information Security/Ali Sayyed/Sessional2/Facebook Sessional 2 Ali Sayyed 2024 Page 02.jpg](../sem7/Information%20Security/Ali%20Sayyed/Sessional2/Facebook%20Sessional%202%20Ali%20Sayyed%202024%20Page%2002.jpg)
-- [sem7/Information Security/Dr. Ali Sayyed & Dr. M. Amin/Finals/Final Dr. Ali Sayyed & Dr. M. Amin 2025 Page 02.jpg](../sem7/Information%20Security/Dr.%20Ali%20Sayyed%20%26%20Dr.%20M.%20Amin/Finals/Final%20Dr.%20Ali%20Sayyed%20%26%20Dr.%20M.%20Amin%202025%20Page%2002.jpg)
-- [sem7/Information Security/Dr. Ali Sayyed & Dr. M. Amin/Finals/Final Dr. Ali Sayyed & Dr. M. Amin 2025 Page 03.jpg](../sem7/Information%20Security/Dr.%20Ali%20Sayyed%20%26%20Dr.%20M.%20Amin/Finals/Final%20Dr.%20Ali%20Sayyed%20%26%20Dr.%20M.%20Amin%202025%20Page%2003.jpg)
-- [sem7/Information Security/Dr. Ali Sayyed & Dr. M. Amin/Sessional2/Sessional 2 Dr. Ali Sayyed & Dr. M. Amin 2025 Page 01.jpg](../sem7/Information%20Security/Dr.%20Ali%20Sayyed%20%26%20Dr.%20M.%20Amin/Sessional2/Sessional%202%20Dr.%20Ali%20Sayyed%20%26%20Dr.%20M.%20Amin%202025%20Page%2001.jpg)
-- [sem7/Information Security/Dr. Ali Sayyed & Dr. M. Amin/Sessional2/Sessional 2 Dr. Ali Sayyed & Dr. M. Amin 2025 Page 02.jpg](../sem7/Information%20Security/Dr.%20Ali%20Sayyed%20%26%20Dr.%20M.%20Amin/Sessional2/Sessional%202%20Dr.%20Ali%20Sayyed%20%26%20Dr.%20M.%20Amin%202025%20Page%2002.jpg)
-- [sem7/Information Security/Dr. Ali Sayyed/Sessional 1 (S1)/Sessional 1 (S1) Dr. Ali Sayyed 2024 Page 01.jpg](../sem7/Information%20Security/Dr.%20Ali%20Sayyed/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Dr.%20Ali%20Sayyed%202024%20Page%2001.jpg)
-- [sem7/Information Security/Dr. Ali Sayyed/Sessional 1 (S1)/Sessional 1 (S1) Dr. Ali Sayyed 2024 Page 02.jpg](../sem7/Information%20Security/Dr.%20Ali%20Sayyed/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Dr.%20Ali%20Sayyed%202024%20Page%2002.jpg)
-- [sem7/Information Security/Dr. Muhammad Amin & Ms. Sanaa Jeehan/Sessional2/Sessional 2 Dr. Muhammad Amin & Ms. Sanaa Jeehan 2026 Page 01.jpg](../sem7/Information%20Security/Dr.%20Muhammad%20Amin%20%26%20Ms.%20Sanaa%20Jeehan/Sessional2/Sessional%202%20Dr.%20Muhammad%20Amin%20%26%20Ms.%20Sanaa%20Jeehan%202026%20Page%2001.jpg)
-- [sem7/Information Security/Dr. Muhammad Amin & Ms. Sanaa Jeehan/Sessional2/Sessional 2 Dr. Muhammad Amin & Ms. Sanaa Jeehan 2026 Page 02.jpg](../sem7/Information%20Security/Dr.%20Muhammad%20Amin%20%26%20Ms.%20Sanaa%20Jeehan/Sessional2/Sessional%202%20Dr.%20Muhammad%20Amin%20%26%20Ms.%20Sanaa%20Jeehan%202026%20Page%2002.jpg)
-- [sem7/Information Security/Muhammad Amin/Finals/Final Muhammad Amin 2023 Page 01.jpg](../sem7/Information%20Security/Muhammad%20Amin/Finals/Final%20Muhammad%20Amin%202023%20Page%2001.jpg)
-- [sem7/Information Security/Muhammad Amin/Finals/Final Muhammad Amin 2023 Page 02.jpg](../sem7/Information%20Security/Muhammad%20Amin/Finals/Final%20Muhammad%20Amin%202023%20Page%2002.jpg)
-- [sem7/Information Security/Waqas Ali/Finals/Final Waqas Ali 2022 Page 01.jpg](../sem7/Information%20Security/Waqas%20Ali/Finals/Final%20Waqas%20Ali%202022%20Page%2001.jpg)
-- [sem7/Information Security/Waqas Ali/Finals/Final Waqas Ali 2022 Page 02.jpg](../sem7/Information%20Security/Waqas%20Ali/Finals/Final%20Waqas%20Ali%202022%20Page%2002.jpg)
-- [sem7/Information Security/Waqas Ali/Sessional 1 (S1)/Sessional 1 (S1) Waqas Ali 2022 Page 01.jpg](../sem7/Information%20Security/Waqas%20Ali/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Waqas%20Ali%202022%20Page%2001.jpg)
 - [sem7/Software Design and Analysis/Sameed Ur Rehman/Sessional 1 (S1)/Facebook Sessional 1 Sameed Ur Rehman 2026 Page 01.jpg](../sem7/Software%20Design%20and%20Analysis/Sameed%20Ur%20Rehman/Sessional%201%20%28S1%29/Facebook%20Sessional%201%20Sameed%20Ur%20Rehman%202026%20Page%2001.jpg)
 - [sem7/Software Design and Analysis/Sameed Ur Rehman/Sessional 1 (S1)/Facebook Sessional 1 Sameed Ur Rehman 2026 Page 02.jpg](../sem7/Software%20Design%20and%20Analysis/Sameed%20Ur%20Rehman/Sessional%201%20%28S1%29/Facebook%20Sessional%201%20Sameed%20Ur%20Rehman%202026%20Page%2002.jpg)
 - [sem7/Software Design and Analysis/Sameed Ur Rehman/Sessional 1 (S1)/Sessional 1 (S1) Sameed Ur Rehman 2026 Page 01.jpg](../sem7/Software%20Design%20and%20Analysis/Sameed%20Ur%20Rehman/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Sameed%20Ur%20Rehman%202026%20Page%2001.jpg)

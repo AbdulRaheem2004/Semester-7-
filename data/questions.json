@@ -2035,5 +2035,613 @@
     ],
     "has_prediction": false,
     "needs_review": false
+  },
+  {
+    "id": "CS3002-2025-Fall-S2-SayyedAmin-Q1",
+    "course": "CS3002",
+    "teacher": "Dr. Ali Sayyed, Dr. M Amin",
+    "exam_type": "Sessional 2",
+    "year": 2025,
+    "question_no": "1",
+    "text": "You (A) and another user (B) have agreed to use the public values q = 11 and α = 2.\nYou just received a message from B containing his public value, Yb = 9. You choose a private value Xa = 8.\n(a) What public value will you send to B? Show calculations.\n(b) What secret will you share with B? Show calculations.\n(c) Show the steps a user takes to determine B's private value",
+    "marks": 9,
+    "topic": "Key exchange",
+    "source_images": [
+      "sem7/Information Security/Dr. Ali Sayyed & Dr. M. Amin/Sessional2/Sessional 2 Dr. Ali Sayyed & Dr. M. Amin 2025 Page 01.jpg",
+      "sem7/Information Security/Ali Sayyed and Muhammad Amin/Sessional2/Facebook Sessional2 Ali Sayyed and Muhammad Amin 2025 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3002-2025-Fall-S2-SayyedAmin-Q2",
+    "course": "CS3002",
+    "teacher": "Dr. Ali Sayyed, Dr. M Amin",
+    "exam_type": "Sessional 2",
+    "year": 2025,
+    "question_no": "2",
+    "text": "Consider the key distribution protocol illustrated in Figure 3.\nThere are four missing values (black boxes labelled (a), (b), (c) and (d)) in the figure. What are the missing values?\n(e) What are the keys known by KDC before the protocol starts?\n(f) What are the keys known by B after the protocol finishes?\nAssume there are 200 users in a network using the key distribution protocol of Figure 3.\n(g) Define the role of Nonce (N) in the above scheme. What can it deter and what can it guarantee?",
+    "marks": 21,
+    "topic": "Key distribution",
+    "source_images": [
+      "sem7/Information Security/Dr. Ali Sayyed & Dr. M. Amin/Sessional2/Sessional 2 Dr. Ali Sayyed & Dr. M. Amin 2025 Page 01.jpg",
+      "sem7/Information Security/Dr. Ali Sayyed & Dr. M. Amin/Sessional2/Sessional 2 Dr. Ali Sayyed & Dr. M. Amin 2025 Page 02.jpg",
+      "sem7/Information Security/Ali Sayyed and Muhammad Amin/Sessional2/Facebook Sessional2 Ali Sayyed and Muhammad Amin 2025 Page 01.jpg",
+      "sem7/Information Security/Ali Sayyed and Muhammad Amin/Sessional2/Facebook Sessional2 Ali Sayyed and Muhammad Amin 2025 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true,
+    "figure": "data/figures/CS3002-2025-S2-Q2.png"
+  },
+  {
+    "id": "CS3002-2025-Fall-S2-SayyedAmin-Q3",
+    "course": "CS3002",
+    "teacher": "Dr. Ali Sayyed, Dr. M Amin",
+    "exam_type": "Sessional 2",
+    "year": 2025,
+    "question_no": "3",
+    "text": "How does Linear Congruential Generator (LCG) works? Give an example where it fails.",
+    "marks": 10,
+    "topic": "Random number generation",
+    "source_images": [
+      "sem7/Information Security/Dr. Ali Sayyed & Dr. M. Amin/Sessional2/Sessional 2 Dr. Ali Sayyed & Dr. M. Amin 2025 Page 02.jpg",
+      "sem7/Information Security/Ali Sayyed and Muhammad Amin/Sessional2/Facebook Sessional2 Ali Sayyed and Muhammad Amin 2025 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3002-2024-Fall-S1-Sayyed-Q1",
+    "course": "CS3002",
+    "teacher": "Dr. Ali Sayyed",
+    "exam_type": "Sessional 1",
+    "year": 2024,
+    "question_no": "1",
+    "text": "a) Provide a real-world scenario where each of the following access control mechanisms—Access Control List (ACL), and Role-Based Access Control (RBAC)—would be the most suitable choice. Explain why that particular model is more effective in each scenario. [5]\nb) Match the following security attacks to one or more of these security threats (Interruption, Interception, Modification, and Fabrication). Provide a brief explanation for each match. Note that Some security attacks can be matched to multiple security threats. [5]\na. Replay Attack\nb. Eavesdropping\nc. Masquerade\nd. SQL Injection\ne. Phishing Attack",
+    "marks": 10,
+    "topic": "Access control and security threats",
+    "source_images": [
+      "sem7/Information Security/Dr. Ali Sayyed/Sessional 1 (S1)/Sessional 1 (S1) Dr. Ali Sayyed 2024 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3002-2024-Fall-S1-Sayyed-Q2",
+    "course": "CS3002",
+    "teacher": "Dr. Ali Sayyed",
+    "exam_type": "Sessional 1",
+    "year": 2024,
+    "question_no": "2",
+    "text": "a) Explain how substitution and transposition operations in a cipher contribute to confusion and diffusion. Provide simple examples of how substitution and transposition affect confusion and diffusion. [5]\nb) Given the plaintext \"substitution and transposition\" and the key YOUR FIRST NAME (ie: ALI) describe the steps to encrypt this plaintext using the Playfair cipher. Also provide the encrypted ciphertext. [5]",
+    "marks": 10,
+    "topic": "Classical ciphers",
+    "source_images": [
+      "sem7/Information Security/Dr. Ali Sayyed/Sessional 1 (S1)/Sessional 1 (S1) Dr. Ali Sayyed 2024 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3002-2024-Fall-S1-Sayyed-Q3",
+    "course": "CS3002",
+    "teacher": "Dr. Ali Sayyed",
+    "exam_type": "Sessional 1",
+    "year": 2024,
+    "question_no": "3",
+    "text": "a) Consider two ciphers designed for securing messages:\nCipher A: Encrypts pairs of letters from the plaintext using a substitution mechanism.\nCipher B: Encrypts triplets of letters from the plaintext using a substitution mechanism.\nWhich cipher—Cipher A or Cipher B—provides better security, and why? In your answer, consider factors such as the complexity of breaking the encryption, the impact on confusion/diffusion, and the possibility of language analysis. [6]\nb) Describe the structure and functioning of a Feistel network in the context of cryptographic algorithms. [4]",
+    "marks": 10,
+    "topic": "Cipher structure",
+    "source_images": [
+      "sem7/Information Security/Dr. Ali Sayyed/Sessional 1 (S1)/Sessional 1 (S1) Dr. Ali Sayyed 2024 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3002-2022-Fall-S1-Ali-Q1",
+    "course": "CS3002",
+    "teacher": "Waqas Ali",
+    "exam_type": "Sessional 1",
+    "year": 2022,
+    "question_no": "1",
+    "text": "Give a brief description of each of the following security properties, and explain, whenever it makes sense, the role of the sender Alice, the receiver Bob and the attackers Simon (eavesdropper) and Darth (active attacker). Also give an example of violation for each of the properties.\na. Confidentiality    b. Integrity    c. Availability    d. Authentication    e. Accountability",
+    "marks": 5,
+    "topic": "Security properties",
+    "source_images": [
+      "sem7/Information Security/Waqas Ali/Sessional 1 (S1)/Sessional 1 (S1) Waqas Ali 2022 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3002-2022-Fall-S1-Ali-Q2",
+    "course": "CS3002",
+    "teacher": "Waqas Ali",
+    "exam_type": "Sessional 1",
+    "year": 2022,
+    "question_no": "2",
+    "text": "Explain why a one-time pad is considered impractical, even though the system is thought to be unbreakable.",
+    "marks": 2,
+    "topic": "One-time pad",
+    "source_images": [
+      "sem7/Information Security/Waqas Ali/Sessional 1 (S1)/Sessional 1 (S1) Waqas Ali 2022 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3002-2022-Fall-S1-Ali-Q3",
+    "course": "CS3002",
+    "teacher": "Waqas Ali",
+    "exam_type": "Sessional 1",
+    "year": 2022,
+    "question_no": "3",
+    "text": "Consider the following plaintext:\n“Security should be built in, not bolt on.”\nAnd the key: 3 5 1 7 2 6 4 8\nUsing the row transposition cipher encrypt the plaintext and then decrypt the resultant ciphertext.",
+    "marks": 4,
+    "topic": "Classical ciphers",
+    "source_images": [
+      "sem7/Information Security/Waqas Ali/Sessional 1 (S1)/Sessional 1 (S1) Waqas Ali 2022 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3002-2022-Fall-S1-Ali-Q4",
+    "course": "CS3002",
+    "teacher": "Waqas Ali",
+    "exam_type": "Sessional 1",
+    "year": 2022,
+    "question_no": "4",
+    "text": "For the ideal block cipher which allows all possible reversible mappings with a block size of n bits: [2 + 2 + 1 = 5]\na. What is the size of the key? Justify your answer.\nb. How is the ideal block cipher effected if the block size is increased? Are larger block sizes feasible from a performance point of view? Explain.\nc. What is the key size for a 64-bit block.",
+    "marks": 5,
+    "topic": "Block ciphers",
+    "source_images": [
+      "sem7/Information Security/Waqas Ali/Sessional 1 (S1)/Sessional 1 (S1) Waqas Ali 2022 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3002-2022-Fall-S1-Ali-Q5",
+    "course": "CS3002",
+    "teacher": "Waqas Ali",
+    "exam_type": "Sessional 1",
+    "year": 2022,
+    "question_no": "5",
+    "text": "State the significance of an sbox in Data Encryption Standard (DES) algorithm. Also state whether it contributes towards diffusion or confusion. You may give an example to aid your argument.",
+    "marks": null,
+    "topic": "DES",
+    "source_images": [
+      "sem7/Information Security/Waqas Ali/Sessional 1 (S1)/Sessional 1 (S1) Waqas Ali 2022 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS3002-2022-Fall-S1-Ali-Q6",
+    "course": "CS3002",
+    "teacher": "Waqas Ali",
+    "exam_type": "Sessional 1",
+    "year": 2022,
+    "question_no": "6",
+    "text": "Consider the following 48-bit input to the sbox, calculate the output of the sbox.\n[[unreadable]] 001011 000101 001011 110110 000100 110110 000101\nThe sbox lookup table is given below:\n    0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15\n0  14  4 13  1  2 15 11  8  3 10  6 12  5  9  0  7\n1   0 15  7  4 14  2 13  1 10  6 12 11  9  5  3  8\n2   4  1 14  8 13  6  2 11 15 12  9  7  3 10  5  0\n3  15 12  8  2  4  9  1  7  5 11  3 14 10  0  6 13",
+    "marks": null,
+    "topic": "DES",
+    "source_images": [
+      "sem7/Information Security/Waqas Ali/Sessional 1 (S1)/Sessional 1 (S1) Waqas Ali 2022 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS3002-2025-Final-Sayyed-Amin-Q2",
+    "course": "CS3002",
+    "teacher": "Dr. Ali Sayyed, Dr. M. Amin",
+    "exam_type": "Final",
+    "year": 2025,
+    "question_no": "2",
+    "text": "a) Is it possible to use a hash function to construct a block cipher with a structure like DES. Because a hash function is one way and a block cipher must be reversible (to decrypt), how is it possible? [10 marks]\nb) To protect his sources, a journalist needs to ensure that what he records with his digital camera cannot be viewed by anyone until he returns to his home country. You were asked to design a security feature for this camera that encrypts recordings immediately before they are stored on the memory card. The challenge lies in how to handle the encryption key. If the key is stored in the camera, it could be extracted if the hardware were confiscated and analyzed. If the key is memorized by the user, the user could be forced to reveal it, so this is not a suitable solution either.\nSuggest two alternative, convenient approaches for implementing encryption in the camera such that decryption is possible only on the journalist’s home computer. [10 marks]",
+    "marks": 20,
+    "topic": "Encryption and key management",
+    "source_images": [
+      "sem7/Information Security/Dr. Ali Sayyed & Dr. M. Amin/Finals/Final Dr. Ali Sayyed & Dr. M. Amin 2025 Page 01.jpg",
+      "sem7/Information Security/Dr. Ali Sayyed & Dr. M. Amin/Finals/Final Dr. Ali Sayyed & Dr. M. Amin 2025 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3002-2025-Final-Sayyed-Amin-Q3",
+    "course": "CS3002",
+    "teacher": "Dr. Ali Sayyed, Dr. M. Amin",
+    "exam_type": "Final",
+    "year": 2025,
+    "question_no": "3",
+    "text": "a) You are using RSA with the two prime numbers p=17 and q=7. Compute the following: [10 marks]\ni. Euler’s totient φ(n)\nii. a public exponent e.\niii. the private exponent d.\niv. Finally encrypt the message M = 11. Show your work?\nb) The original IEEE 802.11 wireless LAN protocol used Wired Equivalent Privacy (WEP) for data confidentiality. WEP requires a b-bit secret key K, shared by sender and receiver (e.g. laptop and access point). For every packet containing n Bytes of data to be sent, WEP concatenates a 24-bit initialization vector, IV, with the key K, and uses the resulting value as the input to the stream cipher RC4. A n Byte keystream s is generated by RC4, which is then used to encrypt the packet. For each new packet, RC4 is applied again, using the same K but different IV (it is incremented by 1 for each packet) to generate a new keystream. The keystream generation can be written as: s = RC4(K||IV, n). The IV is not secret; it is sent, unencrypted, to the header of the corresponding packet. The operation RC4(input, n) can be summarized as:\n• Initialize state and temporary vectors based upon input\n• Perform initial permutation on state vector\n• Loop n times: in each loop permutate the state vector and generate a byte of the keystream.\nWrite an equation for the WEP encryption. That is, given plaintext P (the packet data) as input, how is ciphertext C calculated? Use the variables/notation from the above description. Hint: your answer may include s. [10 marks]",
+    "marks": 20,
+    "topic": "RSA and WEP",
+    "source_images": [
+      "sem7/Information Security/Dr. Ali Sayyed & Dr. M. Amin/Finals/Final Dr. Ali Sayyed & Dr. M. Amin 2025 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS3002-2025-Final-Sayyed-Amin-Q4",
+    "course": "CS3002",
+    "teacher": "Dr. Ali Sayyed, Dr. M. Amin",
+    "exam_type": "Final",
+    "year": 2025,
+    "question_no": "4",
+    "text": "a) In a DSA scenario if the prime number P = 31 and Hash H is 5, Find the following: [5 marks]\ni. The values of prime devisor q\nii. The base g\niii. The private and public key x and y\niv. The digital signature (r, s).\nb) Describe the step-by-step operational flow of the Merkle-Damgård construction. Draw and label a detailed diagram showing how a message M is processed to produce the final hash digest and compare it to specifically the Absorbing phase and the Squeezing phase in Sponge construction. [7 marks]\nc) Consider the X.509 certificate in Listing 1 and answer the following questions [8 marks]\ni. Whose certificate is this?\nii. Whose RSA key is included in the certificate?\niii. What are the last two hexadecimal digits of e in the users RSA key?\niv. What are the last two hexadecimal digits of n in the users RSA key?",
+    "marks": 20,
+    "topic": "Digital signatures, hashing and certificates",
+    "source_images": [
+      "sem7/Information Security/Dr. Ali Sayyed & Dr. M. Amin/Finals/Final Dr. Ali Sayyed & Dr. M. Amin 2025 Page 02.jpg",
+      "sem7/Information Security/Dr. Ali Sayyed & Dr. M. Amin/Finals/Final Dr. Ali Sayyed & Dr. M. Amin 2025 Page 03.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true,
+    "figure": "data/figures/CS3002-2025-Final-Listing1.png"
+  },
+  {
+    "id": "CS3002-2023-Fall-Final-Amin-Q1",
+    "course": "CS3002",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2023,
+    "question_no": "1",
+    "text": "Your colleague wants to use a secure one-way hash function h in order to store h(password) as password-verification information in a user database for which confidentiality might become compromised. For h, he suggests using an existing CBC-MAC routine based on AES with all bits of the initial vector and the 128-bit AES key set to zero. Is this construct a suitable one-way hash function for this application? Explain why. In this context tell What does it mean for a hash function to be collision-resistant, and to be preimage-resistant? [CLO1]",
+    "marks": null,
+    "topic": "Hash functions",
+    "source_images": [
+      "sem7/Information Security/Muhammad Amin/Finals/Final Muhammad Amin 2023 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3002-2023-Fall-Final-Amin-Q2",
+    "course": "CS3002",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2023,
+    "question_no": "2",
+    "text": "Suppose Alice wants her friends to encrypt email messages before sending them to her. Computers represent text as long numbers (01 for “A”, 02 for “B” and so on), so an email message is just a very big number. The RSA Encryption Scheme is often used to encrypt and then decrypt electronic communications. Callie wants to send the message M = 13 to Alice. Using Alice’s public and private keys, calculate the ciphertext C, and the value for R when Alice recovers the message (RSA computations are required), where d = 7, e = 3, p = 11 and q = 3. [CLO4]",
+    "marks": null,
+    "topic": "RSA",
+    "source_images": [
+      "sem7/Information Security/Muhammad Amin/Finals/Final Muhammad Amin 2023 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3002-2023-Fall-Final-Amin-Q3",
+    "course": "CS3002",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2023,
+    "question_no": "3",
+    "text": "Kerberos involves three two-message exchanges, one between the client and the Key Distribution Center (KDC), one between the client and the Ticket Granting Service (TGS), and one between the client and the server (S) chosen by the client. In Kerberos v4, the initial communication between the client C and the KDC D goes like this:\n1. C sends a ticket request containing C’s name and a TGS’s name T.\n2. The KDC checks that both C and T are known to the system.\n3. The KDC creates a ticket containing C’s and T’s names, C’s network address, the current time, the lifetime of the ticket, and a session key KCT. This ticket is encrypted with T’s secret key KDT known to both the key-distribution center D and the ticket-granting service T.\n4. The reply to C consists of the ticket just described, T’s name, the current time, the lifetime of the ticket, and the session key, all encrypted with C’s secret key KC. To keep messages that are intended for one purpose from being mistakenly used for another, the plaintext of the encrypted reply contains a constant string “krbtgt” identifying this as a ticket-granting ticket.\n5. The client decrypts the reply and saves the ticket for use.\na. Explain briefly, in general terms, the purpose of the each of the three exchanges (between the client and KDC, client and TGS, and client and S).\n[[unreadable]] Explain briefly, in general terms, the purpose of the each of the three exchanges (between the client and KDC, client and TGS, and client and S). [CLO3]",
+    "marks": null,
+    "topic": "Kerberos",
+    "source_images": [
+      "sem7/Information Security/Muhammad Amin/Finals/Final Muhammad Amin 2023 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS3002-2023-Fall-Final-Amin-Q4",
+    "course": "CS3002",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2023,
+    "question_no": "4",
+    "text": "What is birthday paradox.? Give an example and compare it in terms of MD5 and SHA-1. [CLO4]",
+    "marks": null,
+    "topic": "Hash functions",
+    "source_images": [
+      "sem7/Information Security/Muhammad Amin/Finals/Final Muhammad Amin 2023 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS3002-2023-Fall-Final-Amin-Q5",
+    "course": "CS3002",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2023,
+    "question_no": "5",
+    "text": "a. As a “security analyst”, on a mission deep inside an enemy installation, you have gained brief temporary access to a secret chip, which contains a hardware implementation of the DES encryption algorithm, along with a single secret key. You connect the chip to your bullet-proof laptop and quickly manage to encrypt a few thousand 64-bit plaintext blocks of your choice, and record the resulting 64-bit ciphertext blocks. You are unable to directly read out the DES key K used in the chip to perform these encryptions and you will not be able to leave the site without knowing K. But you know that all S-boxes in the last DES round are supplied in this chip via a separate power-supply pin. When you create a short-circuit on that pin, the encryption progresses as normal, except that the output of all S-boxes in the last round changes to zero. Explain briefly the role of an S-box and the structure of a single round in DES particularly in the scenario discussed. [CLO2]\nb. Generate S-DES keys (k1 and k2) using the following information:\nKey = 1 0 1 0 0 0 0 0 1 0\nP10 Permutation is: (k3, k5, k2, k7, k4, k10, k1, k9, k8, k6)\nP8 permutation is: (k6, k3, k7, k4, k8, k5, k10, k9)",
+    "marks": null,
+    "topic": "DES",
+    "source_images": [
+      "sem7/Information Security/Muhammad Amin/Finals/Final Muhammad Amin 2023 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false,
+    "figure": "data/figures/CS3002-2023-Fall-Final-Amin-Q5.png"
+  },
+  {
+    "id": "CS3002-2022-Fall-Final-Ali-Q1",
+    "course": "CS3002",
+    "teacher": "Waqas Ali",
+    "exam_type": "Final",
+    "year": 2022,
+    "question_no": "1",
+    "text": "[[predicted: Decrypt | medium]] the following ciphertext that was generated by using a rail fence cipher with a depth of 2. [CLO 1]\n[[unreadable]]",
+    "marks": 8,
+    "topic": "Classical ciphers",
+    "source_images": [
+      "sem7/Information Security/Waqas Ali/Finals/Final Waqas Ali 2022 Page 01.jpg"
+    ],
+    "has_prediction": true,
+    "needs_review": true,
+    "figure": "data/figures/CS3002-2022-Fall-Final-Ali-Q1.png"
+  },
+  {
+    "id": "CS3002-2022-Fall-Final-Ali-Q2",
+    "course": "CS3002",
+    "teacher": "Waqas Ali",
+    "exam_type": "Final",
+    "year": 2022,
+    "question_no": "2",
+    "text": "Consider that the feistal cipher accepts a 64-bit plain text and produces a 64-bit cipher text. The output of the decryption round 13 is equal to the 32-bit swap of the input to which encryption round? First identify the encryption round and then prove the equivalence mathematically, also draw the figure of the corresponding encryption and decryption rounds considered. [CLO 1]",
+    "marks": 10,
+    "topic": "Cipher structure",
+    "source_images": [
+      "sem7/Information Security/Waqas Ali/Finals/Final Waqas Ali 2022 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS3002-2022-Fall-Final-Ali-Q3",
+    "course": "CS3002",
+    "teacher": "Waqas Ali",
+    "exam_type": "Final",
+    "year": 2022,
+    "question_no": "3",
+    "text": "Describe the steps taken to execute a known-plaintext attack on triple DES with two keys. Explain each step clearly and avoid ambiguous statements. [CLO 2]",
+    "marks": 10,
+    "topic": "Triple DES",
+    "source_images": [
+      "sem7/Information Security/Waqas Ali/Finals/Final Waqas Ali 2022 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3002-2022-Fall-Final-Ali-Q4",
+    "course": "CS3002",
+    "teacher": "Waqas Ali",
+    "exam_type": "Final",
+    "year": 2022,
+    "question_no": "4",
+    "text": "In AES, the shift row transformation moves an individual byte from one column to another, which is a linear distance of a multiple of 4 bytes. [CLO 3] [5 + 5 = 10]\na. Discuss briefly with the help of an example.\nb. State the benefits of this transformation?",
+    "marks": 10,
+    "topic": "AES",
+    "source_images": [
+      "sem7/Information Security/Waqas Ali/Finals/Final Waqas Ali 2022 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS3002-2022-Fall-Final-Ali-Q5",
+    "course": "CS3002",
+    "teacher": "Waqas Ali",
+    "exam_type": "Final",
+    "year": 2022,
+    "question_no": "5",
+    "text": "Consider the RSA Algorithm with p = 11 and q = 3. Consider e = 6 and e = 7, which of these values of e would be an appropriate choice and why? After choosing the appropriate value of e, compute the public key and the corresponding private key. [CLO 3]",
+    "marks": 10,
+    "topic": "RSA",
+    "source_images": [
+      "sem7/Information Security/Waqas Ali/Finals/Final Waqas Ali 2022 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS3002-2022-Fall-Final-Ali-Q6",
+    "course": "CS3002",
+    "teacher": "Waqas Ali",
+    "exam_type": "Final",
+    "year": 2022,
+    "question_no": "6",
+    "text": "[[predicted: State | medium]] why chaining is an important part of the Data Authentication Algorithm. How is the Data Authentication Code (DAC) affected if chaining is not present? [CLO 3]",
+    "marks": 7,
+    "topic": "Message authentication",
+    "source_images": [
+      "sem7/Information Security/Waqas Ali/Finals/Final Waqas Ali 2022 Page 01.jpg"
+    ],
+    "has_prediction": true,
+    "needs_review": true
+  },
+  {
+    "id": "CS3002-2022-Fall-Final-Ali-Q7",
+    "course": "CS3002",
+    "teacher": "Waqas Ali",
+    "exam_type": "Final",
+    "year": 2022,
+    "question_no": "7",
+    "text": "This question is regarding the block cipher modes of operation. [CLO 4] [5 + 5 = 10]\na. Discuss the effect of diffusion in Electronic Code Block (ECB) and Cipher Block Chaining (CBC) modes. Indicate which of these modes will have the greatest diffusion.\nb. Which mode, Output Feedback (OFB) or Counter (CTR), is more practical to use if performance is required, and why? Justify.",
+    "marks": 10,
+    "topic": "Block cipher modes",
+    "source_images": [
+      "sem7/Information Security/Waqas Ali/Finals/Final Waqas Ali 2022 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3002-2022-Fall-Final-Ali-Q8",
+    "course": "CS3002",
+    "teacher": "Waqas Ali",
+    "exam_type": "Final",
+    "year": 2022,
+    "question_no": "8",
+    "text": "Consider a Diffie-Hellman key exchange between Alice and Bob with α = 2, q = 11, Alice’s private key, X_A = 9 and Bob’s private key, X_B = 3. Show how an attacker Darth can use the man-in-the-middle attack to obtain the secret key(s) in this exchange. Show each calculation required for the attacker to obtain the secret key(s) (Use the same values given in the question). [CLO 4]",
+    "marks": 10,
+    "topic": "Key exchange",
+    "source_images": [
+      "sem7/Information Security/Waqas Ali/Finals/Final Waqas Ali 2022 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS3002-2022-Fall-Final-Ali-Q9",
+    "course": "CS3002",
+    "teacher": "Waqas Ali",
+    "exam_type": "Final",
+    "year": 2022,
+    "question_no": "9",
+    "text": "Consider the following two schemes in a two-way communication at the sender’s end:\nScheme 1: y = E(K₁, [M || H(K₂ || M)])\nwhere M is the message to be sent, K₁ is the key used in the symmetric encryption function E. H is a hash function, || is used for concatenation and K₂ is a secret key shared by the sender and receiver.\nScheme 2: y = E₁(K, [M || E₂(PRₐ, H(M))])\nwhere K is the key used in the symmetric encryption function E₁, PRₐ is the sender’s private key. H is a hash function, M is the message and || is used for concatenation. [CLO 4] [10 + 10 = 20]\na. Give a step by step process of what the receiver does after receiving y (separately for scheme 1 and scheme 2).\nb. State whether the security services: Confidentiality, non-repudiation and integrity are present in the two schemes given in this question. Also state how they are implemented in each of the schemes.",
+    "marks": 20,
+    "topic": "Message authentication",
+    "source_images": [
+      "sem7/Information Security/Waqas Ali/Finals/Final Waqas Ali 2022 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS3002-2022-Fall-Final-Ali-Q10",
+    "course": "CS3002",
+    "teacher": "Waqas Ali",
+    "exam_type": "Final",
+    "year": 2022,
+    "question_no": "10",
+    "text": "This question is regarding key distribution in symmetric encryption. [CLO 4]\na. State why the key distribution problem only exists in symmetric encryption and not asymmetric encryption. You may draw a diagram to aid your argument.\nb. List the steps of key distribution? Use a diagram to demonstrate. State the roles of key distribution center, session and master keys.\nc. Show diagrammatically, how a session key is shared with two entities in different domains if they want to communicate with each other. Also list the steps involved in the process.",
+    "marks": 15,
+    "topic": "Key distribution",
+    "source_images": [
+      "sem7/Information Security/Waqas Ali/Finals/Final Waqas Ali 2022 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS3002-2024-Fall-S2-Sayyed-Q1",
+    "course": "CS3002",
+    "teacher": "Dr. Ali Sayyed",
+    "exam_type": "Sessional 2",
+    "year": 2024,
+    "question_no": "1",
+    "text": "a) If the 64-bit main key for a DES algorithm is 00010011 00110100 01010111 01111001 10011011 10111100 11011111 11110001, Calculate the first 5 subkeys (K1, K2, K3, K4 and K5).",
+    "marks": 8,
+    "topic": "DES",
+    "source_images": [
+      "sem7/Information Security/Ali Sayyed/Sessional2/Facebook Sessional 2 Ali Sayyed 2024 Page 01.jpg",
+      "sem7/Information Security/Ali Sayyed/Sessional2/Facebook Sessional 2 Ali Sayyed 2024 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true,
+    "figure": "data/figures/CS3002-2024-Fall-S2-Sayyed-Q1.png"
+  },
+  {
+    "id": "CS3002-2024-Fall-S2-Sayyed-Q2",
+    "course": "CS3002",
+    "teacher": "Dr. Ali Sayyed",
+    "exam_type": "Sessional 2",
+    "year": 2024,
+    "question_no": "2",
+    "text": "[6+6 Marks]\na) Given the following state matrix find (and explain) the new state matrix after applying the Substitution Bytes and then the Shift Row step of the AES algorithm.\n00 3C [[unreadable]] 47\n1F 4E 22 74\n[[unreadable]] 08 1B 31\n54 39 0B 1A\nb) The RC5 algorithm uses a key expansion process to generate a series of round keys from an initial secret key. The first step in this process is to initialize an array L from the secret key. Consider the following parameters and initialize and generate the L array and show its contents in hexadecimal format.\na. Word size w=32\nb. K=[[unreadable]] 00110010 00110100 00110101 01100110 01111000 01110010 01100001",
+    "marks": 12,
+    "topic": "AES and RC5",
+    "source_images": [
+      "sem7/Information Security/Ali Sayyed/Sessional2/Facebook Sessional 2 Ali Sayyed 2024 Page 01.jpg",
+      "sem7/Information Security/Ali Sayyed/Sessional2/Facebook Sessional 2 Ali Sayyed 2024 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true,
+    "figure": "data/figures/CS3002-2024-Fall-S2-Sayyed-Q2.png"
+  },
+  {
+    "id": "CS3002-2024-Fall-S2-Sayyed-Q3",
+    "course": "CS3002",
+    "teacher": "Dr. Ali Sayyed",
+    "exam_type": "Sessional 2",
+    "year": 2024,
+    "question_no": "3",
+    "text": "[5+5 Marks]\nSuppose you and your partner suggests the following algorithm to confirm that the two of you are both in possession of the same secret key without actually sending the key over the channel. The Algorithm is\na. You create a random sequence of bits equal to the length of the key.\nb. You XOR it with the key and send the result to your partner.\nc. Your partner receives this XORed result, XORs it again with the key (which should be the same as yours), and sends the result back to you.\nd. You check what you receive from your partner. If it matches your original random bit string, you conclude that your partner must have the same key as you, since neither of you has actually sent the key.\ne. Is there a flaw in this scheme? Describe how a “man-in-the-middle” attack could be used in this scenario to compromise the security of the Algorithm.\na) Consider you have a series of plaintext blocks which you want to encrypt using a block cipher E. For each of the following cases, suggest the most suitable mode of operation of Block Cipher and explain why it is appropriate.\na. There are repeated plaintext blocks.\nb. Decryption needs to be fully parallelized for efficiency.\nc. If a ciphertext block is corrupted, the corresponding blocks and all subsequent blocks should not be corrupted.\nd. You want to use the block cipher as a stream cipher to encrypt individual bits or bytes.\ne. Both (b) and (c) apply.",
+    "marks": 10,
+    "topic": "Key confirmation and block cipher modes",
+    "source_images": [
+      "sem7/Information Security/Ali Sayyed/Sessional2/Facebook Sessional 2 Ali Sayyed 2024 Page 01.jpg",
+      "sem7/Information Security/Ali Sayyed/Sessional2/Facebook Sessional 2 Ali Sayyed 2024 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS3002-2026-Fall-S2-AminJeehan-Q1",
+    "course": "CS3002",
+    "teacher": "Dr. Muhammad Amin, Ms. Sanaa Jeehan",
+    "exam_type": "Sessional 2",
+    "year": 2026,
+    "question_no": "1",
+    "text": "A student proposes RSA parameters: p = 13, q = 19, e = 12.\na. Determine the public and private keys generated using these parameters. Show all necessary mathematical calculations.\nb. Evaluate the suitability of the proposed parameters. If any modification is necessary, justify it mathematically and determine the resulting key pair.\n[Time: 12 Mins, Marks: 5 + 5]",
+    "marks": 10,
+    "topic": "RSA",
+    "source_images": [
+      "sem7/Information Security/Dr. Muhammad Amin & Ms. Sanaa Jeehan/Sessional2/Sessional 2 Dr. Muhammad Amin & Ms. Sanaa Jeehan 2026 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3002-2026-Fall-S2-AminJeehan-Q2",
+    "course": "CS3002",
+    "teacher": "Dr. Muhammad Amin, Ms. Sanaa Jeehan",
+    "exam_type": "Sessional 2",
+    "year": 2026,
+    "question_no": "2",
+    "text": "Alice and Bob agree on p = 23 and g = 5. Alice selects private key a = 6; Bob selects b = 7. Eve intercepts their communication and selects e₁ = 3 and e₂ = 4. Eve sends gᵉ¹ mod p to Bob pretending it came from Alice, and gᵉ² mod p to Alice pretending it came from Bob.\na. Calculate Alice’s and Bob’s original public keys.\nb. Calculate the legitimate shared secret without Eve.\nc. Calculate the two shared secrets established in the presence of Eve.\nd. Explain why the attack succeeds even though Eve does not know Alice’s or Bob’s private keys.\n[Time: 15 Mins, Marks: 4 + 3 + 4 + 4]",
+    "marks": 15,
+    "topic": "Key exchange",
+    "source_images": [
+      "sem7/Information Security/Dr. Muhammad Amin & Ms. Sanaa Jeehan/Sessional2/Sessional 2 Dr. Muhammad Amin & Ms. Sanaa Jeehan 2026 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3002-2026-Fall-S2-AminJeehan-Q3",
+    "course": "CS3002",
+    "teacher": "Dr. Muhammad Amin, Ms. Sanaa Jeehan",
+    "exam_type": "Sessional 2",
+    "year": 2026,
+    "question_no": "3",
+    "text": "Alice generates two DSA signatures for different messages but mistakenly reuses the same nonce k. The signatures are (r, s₁) and (r, s₂), and message hashes are h₁ and h₂. DSA signing uses s = k⁻¹(h + xr) mod q.\na. Explain why r is identical in both signatures.\nb. Derive an expression for recovering nonce k using the two signatures.\nc. Explain how knowledge of k can expose Alice’s private key.\n[Time: 8 Mins, Marks: 2 + 4 + 4]",
+    "marks": 10,
+    "topic": "Digital signatures",
+    "source_images": [
+      "sem7/Information Security/Dr. Muhammad Amin & Ms. Sanaa Jeehan/Sessional2/Sessional 2 Dr. Muhammad Amin & Ms. Sanaa Jeehan 2026 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3002-2026-Fall-S2-AminJeehan-Q4",
+    "course": "CS3002",
+    "teacher": "Dr. Muhammad Amin, Ms. Sanaa Jeehan",
+    "exam_type": "Sessional 2",
+    "year": 2026,
+    "question_no": "4",
+    "text": "A company uses a cryptographic hash function that generates a 64-bit message digest. Before signing a document, the company computes its hash and digitally signs the resulting digest. An attacker prepares two documents:\n• Document A: An authorization to transfer Rs.10,000.\n• Document B: An authorization to transfer Rs.1,000,000.\nThe attacker wants the company to sign Document A but later present Document B with the same digital signature.\na. A security analyst claims that because the hash function is collision-resistant, two different documents cannot produce the same hash. Evaluate this claim mathematically.\nb. Assuming the hash function behaves like an ideal 64-bit hash function, estimate the number of hash computations required to find a collision using a birthday attack. Explain why the effort is significantly less than 2⁶⁴.\nc. Suppose the attacker successfully constructs two documents with identical hash values. Explain how the attacker could exploit this situation to obtain a valid digital signature on Document B without the company’s private key.\nd. Would increasing the hash output from 64 bits to 256 bits eliminate the mathematical possibility of collisions? Justify your answer.\n[Time: 8 Mins, Marks: 2 + 3 + 3 + 2]",
+    "marks": 10,
+    "topic": "Hash functions",
+    "source_images": [
+      "sem7/Information Security/Dr. Muhammad Amin & Ms. Sanaa Jeehan/Sessional2/Sessional 2 Dr. Muhammad Amin & Ms. Sanaa Jeehan 2026 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
   }
 ]

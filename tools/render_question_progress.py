@@ -16,16 +16,22 @@ repeats=Counter((q['course'],' '.join(q['text'].lower().split())) for q in items
 out=['# Visually reviewed questions — work in progress','','This is a partial dataset, not a complete compendium. Generated only from `data/questions.json`. Original papers remain in `sem7/`; uncertain wording is marked and flagged for review.','']
 for q in sorted(items,key=lambda q:(q['course'],q['topic'],q['year'],q['exam_type'],q['teacher'],int(q['question_no'].split()[0]) if q['question_no'].split()[0].isdigit() else 999)):
     out += [f"## {q['id']}",'',f"{q['course']} | {q['teacher']} | {q['exam_type']} | {q['year']} | Question {q['question_no']} | Marks: {q['marks'] if q['marks'] is not None else 'not legible or not stated'}",'',q['text'],'',f"Topic: {q['topic']} | Needs review: {'yes' if q['needs_review'] else 'no'}",'']
+    if q.get('figure'):
+        if not (root/q['figure']).is_file(): raise ValueError(q['figure'])
+        out += [f"![Printed figure](../{quote(q['figure'])})",'']
     times=repeats[q['course'],' '.join(q['text'].lower().split())]
     if times>1 and len(q['text'])>30:
         out.extend([f'Identical wording across {times} records.', ''])
     for source in q['source_images']:
         out += [f"[Original scan](../{'/'.join(quote(part) for part in source.split('/'))})",'']
 (root/'reports/Visually Reviewed Questions - IN PROGRESS.md').write_text('\n'.join(out),encoding='utf-8')
+(root/'reports/Question Compendium.md').write_text('\n'.join(out),encoding='utf-8')
 review=['# Questions needing review','','This list covers only the current partial dataset. Images may include handwritten annotations in the original scan; the extracted question text excludes them.','']
 for q in items:
     if not q['needs_review']: continue
     review += [f"## {q['id']}",'',q['text'],'']
+    if q.get('figure'):
+        review += [f"![Printed figure]({quote(q['figure'])})",'']
     for source in q['source_images']:
         rel='/'.join(quote(part) for part in source.split('/'))
         review += [f'![Original source scan]({rel})','']
