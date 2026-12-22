@@ -124,3 +124,89 @@ Note: Bank is system actor for the ATM machine.
 ![Original source scan](sem7/Software%20Design%20and%20Analysis/M.%20Taimoor%20Khan/Finals/Final%20M.%20Taimoor%20Khan%202022%20Page%2001.jpg)
 
 ![Original source scan](sem7/Software%20Design%20and%20Analysis/M.%20Taimoor%20Khan/Finals/Final%20M.%20Taimoor%20Khan%202022%20Page%2002.jpg)
+
+## EL2003-2026-MidTerm-Saad-Q1
+
+The Data Wallet [8 marks, 50 mins]
+
+[Student] has 500 MB of mobile data left. He buys two bundles of 200 MB and 150 MB, then uses 320 MB watching lectures. Write a program that works out how much data he has left, and keeps a backup copy of the bundles.
+
+Part A: Data Setup [1 mark]
+Declare these word variables:
+balance: dw 500
+bundles: dw 200, 150
+used: dw 320
+final: dw 0
+backup: dw 0, 0
+
+Part B: [[unreadable]]
+• [[unreadable]]
+• Access both bundles through the single label bundles plus an offset (e.g. [bundles + 2]).
+
+Part C: Backup [2 marks]
+• Copy both bundle values into the backup array. The bundles array must stay unchanged.
+
+Part D: Short Answers (as comments) [2 marks]
+(i) Why is the second bundle at bundles + 2 and not bundles + 1?
+(ii) Why can’t you copy with mov [backup], [bundles]?
+
+[Printed expected results and handwritten workings omitted as answers.]
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language%20-%20Lab/Saad%20Ahmad/Sessional%201%20%28S1%29/Facebook%20Midterm%20Saad%20Ahmad%202026%20Page%2001.jpg)
+
+## EL2003-2026-MidTerm-Saad-Q2
+
+The Naan Price Board [12 marks, 70 mins]
+
+[[unreadable]] runs a tandoor in Qissa Khwani Bazaar. One naan costs 15 rupees. He wants a price board showing the price of 1 to 8 naans, and every Friday he gives 5 rupees off each price on the board.
+
+Both parts must use a loop with a counter in CX, sub cx, 1 and jnz (as in ADD.ASM), and access the array only through BX as a pointer ([bx]).
+
+Part A: Data Setup [2 marks]
+Declare the following (prices is a word array of 8 items):
+rate: dw 15
+off: dw 5
+prices: dw [[unreadable]]
+
+Part B: Build the Price Board [5 marks]
+• Fill prices so that slot 1 holds the price of 1 naan, slot 2 the price of 2 naans, and so on up to 8.
+• Do not use mul. Hint: each price is the previous price plus rate.
+• Read the rate from memory ([rate]), not as the constant 15.
+
+Part C: Friday Discount [3 marks]
+• In a second loop, subtract off from every price and store it back in the same array.
+
+Part D: Short Answers (as comments) [2 marks]
+(i) Which flag does jnz check, and how does sub cx, 1 make the loop stop?
+(ii) Why do you add 2 to BX and not 1 after each element?
+
+[Printed expected results and handwritten workings omitted as answers.]
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language%20-%20Lab/Saad%20Ahmad/Sessional%201%20%28S1%29/Facebook%20Midterm%20Saad%20Ahmad%202026%20Page%2002.jpg)
+
+## CS2009-2026-Final-QasimJan-Q7
+
+A telecommunications company is tasked with laying fiber-optic cables to connect 8 rural towns. The towns are connected by a set of potential roads with the following costs. Vertices (towns): {1, 2, 3, 4, 5, 6, 7, 8}.
+
+Undirected weighted edges (u, v, cost): (1,2,11), (1,3,13), (1,5,2), (2,3,15), (2,4,8), (2,5,12), (2,7,6), (4,5,14), (4,7,10), (4,8,17), (5,8,[[unreadable]]), (6,7,21), (6,8,7), (7,8,11). The original diagram contains handwriting; the weight on edge (5,8) cannot be verified as printed.
+
+1. Identify and justify the most suitable greedy strategy for solving this problem.
+2. Find a minimum spanning tree that connects all the towns.
+3. Highlight edges that are included.
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Qasim%20Jan/Finals/Final%20Qasim%20Jan%20Spring%202026%20Page%2002.jpg)
+
+## CS2009-2026-Sessional1-QasimJan-Q2
+
+Compute the f(n) for the following algorithm using summation series.
+```
+NESTED-LOOPS()
+for i ← 1 to n
+  do
+    for j ← 1 to 2i
+      do k = j [[unreadable]]
+        while (k ≥ 0)
+          do k = k − 1 [[unreadable]]
+```
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Qasim%20Jan/Sessional1/Sessional%201%20Qasim%20Jan%20Spring%202026.jpg)

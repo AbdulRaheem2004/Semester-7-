@@ -1,6 +1,6 @@
 # Professional Practices in IT — paper summary
 
-The existing inventory lists 14 PPIT-related paper sets. This is provisional: it includes a 2017 **Professional Issues in IT** paper as related older evidence, whose exact equivalence to CS4001 is unverified. A Facebook copy of the 2022 Sessional I was reconciled with the existing Dropbox paper and is not a second set. Some sets are partial or have low-resolution screenshots.
+The existing inventory lists 14 PPIT paper sets. The user confirmed that **Professional Issues in IT** and **Professional Practices in IT** are the same course, so the 2017 paper is included. The count remains provisional because some sets are partial or have low-resolution screenshots. A Facebook copy of the 2022 Sessional I was reconciled with the existing Dropbox paper and is not a second set.
 
 Four previously cataloged finals are attributed to Muhammad Amin (Spring 2021, Fall 2021 and Spring 2022) and Shahzeb Khan (2023). No 2025 or 2026 PPIT final has been identified in the available Dropbox PPIT folder or the Facebook searches so far. The group was not exhaustively checked, so this does not prove those finals do not exist.
 

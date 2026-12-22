@@ -14,6 +14,142 @@ Topic: Recurrences and recurrence solving | Needs review: yes
 
 [Original scan](../sem7/Design%20and%20Analysis%20of%20Algorithms/Fazl-e-Basit/Finals/Facebook%20Final%20Exam%20Fazl-e-Basit%202022%20Page%2001.jpg)
 
+## CS2009-2026-Final-QasimJan-Q1
+
+CS2009 | Qasim Jan | Final | 2026 | Question 1 | Marks: 6
+
+Answer the following questions:
+(a) Explain Big O, Big Omega and Theta notations. [3 marks]
+(b) What are the features of an efficient algorithm? Explain with an example. [3 marks]
+
+Topic: Asymptotic notation and algorithm efficiency | Needs review: no
+
+[Original scan](../sem7/Design%20and%20Analysis%20of%20Algorithms/Qasim%20Jan/Finals/Final%20Qasim%20Jan%20Spring%202026%20Page%2001.jpg)
+
+## CS2009-2026-Final-QasimJan-Q2
+
+CS2009 | Qasim Jan | Final | 2026 | Question 2 | Marks: 4
+
+Solve the following recurrence using the Master Theorem:
+(a) T(n) = 3T(n/3) + 5. [4 marks]
+
+Topic: Recurrence relations | Needs review: no
+
+[Original scan](../sem7/Design%20and%20Analysis%20of%20Algorithms/Qasim%20Jan/Finals/Final%20Qasim%20Jan%20Spring%202026%20Page%2001.jpg)
+
+## CS2009-2026-Final-QasimJan-Q3
+
+CS2009 | Qasim Jan | Final | 2026 | Question 3 | Marks: 5
+
+Derive the recurrence relation for the running time of Quick Sort and solve it for the worst case.
+
+Topic: Sorting and recurrence relations | Needs review: no
+
+[Original scan](../sem7/Design%20and%20Analysis%20of%20Algorithms/Qasim%20Jan/Finals/Final%20Qasim%20Jan%20Spring%202026%20Page%2001.jpg)
+
+## CS2009-2026-Final-QasimJan-Q4
+
+CS2009 | Qasim Jan | Final | 2026 | Question 4 | Marks: 10
+
+Consider A₁ = 5 × 4, A₂ = 4 × 6, A₃ = 6 × 2, A₄ = 2 × 7. Use the Matrix Chain Order Algorithm to:
+1. Fill the DP table m[i][j] (minimum number of scalar multiplications).
+2. Print the optimal parenthesization using the s[i][j] table.
+3. Draw the tree structure for the optimal parenthesization.
+
+Topic: Dynamic programming and matrix chain multiplication | Needs review: no
+
+[Original scan](../sem7/Design%20and%20Analysis%20of%20Algorithms/Qasim%20Jan/Finals/Final%20Qasim%20Jan%20Spring%202026%20Page%2001.jpg)
+
+## CS2009-2026-Final-QasimJan-Q5
+
+CS2009 | Qasim Jan | Final | 2026 | Question 5 | Marks: 10
+
+There are 40 students in a course and the teacher wants them to set alphabetical order of their name in the exam hall. Write an algorithm which takes minimum time to sort them. Also, give justification why your algorithm is efficient.
+
+Topic: Sorting algorithms | Needs review: no
+
+[Original scan](../sem7/Design%20and%20Analysis%20of%20Algorithms/Qasim%20Jan/Finals/Final%20Qasim%20Jan%20Spring%202026%20Page%2001.jpg)
+
+## CS2009-2026-Final-QasimJan-Q6
+
+CS2009 | Qasim Jan | Final | 2026 | Question 6 | Marks: 10
+
+An organization has 6 different tasks to complete. Each task i requires tᵢ hours to finish, has a deadline dᵢ hours from now, and yields a profit pᵢ if completed before or on its deadline. You can only work on one task at a time. Either to start a task or leave. No other option.
+
+| Task | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---:|---:|---:|---:|---:|---:|
+| Hour (tᵢ) | 2 | 1 | 3 | 2 | 1 | 2 |
+| Deadline (dᵢ) | 4 | 1 | 2 | 5 | 3 | 6 |
+| Profit (pᵢ) | 50 | 20 | 100 | 70 | 30 | 40 |
+
+1. Identify suitable algorithmic strategies, solve this problem and find the optimal task schedule.
+2. Clearly list selected tasks, their start/end time, total hours, total profit.
+
+Topic: Scheduling and algorithmic strategies | Needs review: no
+
+[Original scan](../sem7/Design%20and%20Analysis%20of%20Algorithms/Qasim%20Jan/Finals/Final%20Qasim%20Jan%20Spring%202026%20Page%2001.jpg)
+
+[Original scan](../sem7/Design%20and%20Analysis%20of%20Algorithms/Qasim%20Jan/Finals/Final%20Qasim%20Jan%20Spring%202026%20Page%2002.jpg)
+
+## CS2009-2026-Final-QasimJan-Q7
+
+CS2009 | Qasim Jan | Final | 2026 | Question 7 | Marks: 15
+
+A telecommunications company is tasked with laying fiber-optic cables to connect 8 rural towns. The towns are connected by a set of potential roads with the following costs. Vertices (towns): {1, 2, 3, 4, 5, 6, 7, 8}.
+
+Undirected weighted edges (u, v, cost): (1,2,11), (1,3,13), (1,5,2), (2,3,15), (2,4,8), (2,5,12), (2,7,6), (4,5,14), (4,7,10), (4,8,17), (5,8,[[unreadable]]), (6,7,21), (6,8,7), (7,8,11). The original diagram contains handwriting; the weight on edge (5,8) cannot be verified as printed.
+
+1. Identify and justify the most suitable greedy strategy for solving this problem.
+2. Find a minimum spanning tree that connects all the towns.
+3. Highlight edges that are included.
+
+Topic: Greedy algorithms and minimum spanning trees | Needs review: yes
+
+[Original scan](../sem7/Design%20and%20Analysis%20of%20Algorithms/Qasim%20Jan/Finals/Final%20Qasim%20Jan%20Spring%202026%20Page%2002.jpg)
+
+## CS2009-2026-Sessional1-QasimJan-Q1
+
+CS2009 | Qasim Jan | Sessional 1 | 2026 | Question 1 | Marks: 14
+
+For each of the functions below, determine its Θ(g(n)) class using the tightest possible g(n) in your answer. Provide proof for your answer and draw asymptotic graph.
+(a) 2(n³/8 − 3n² + 3n)
+(b) √(8n² + 2n − 3)
+
+Topic: Asymptotic notation | Needs review: no
+
+[Original scan](../sem7/Design%20and%20Analysis%20of%20Algorithms/Qasim%20Jan/Sessional1/Sessional%201%20Qasim%20Jan%20Spring%202026.jpg)
+
+## CS2009-2026-Sessional1-QasimJan-Q2
+
+CS2009 | Qasim Jan | Sessional 1 | 2026 | Question 2 | Marks: 6
+
+Compute the f(n) for the following algorithm using summation series.
+```
+NESTED-LOOPS()
+for i ← 1 to n
+  do
+    for j ← 1 to 2i
+      do k = j [[unreadable]]
+        while (k ≥ 0)
+          do k = k − 1 [[unreadable]]
+```
+
+Topic: Loop analysis and summations | Needs review: yes
+
+[Original scan](../sem7/Design%20and%20Analysis%20of%20Algorithms/Qasim%20Jan/Sessional1/Sessional%201%20Qasim%20Jan%20Spring%202026.jpg)
+
+## CS2009-2026-Sessional1-QasimJan-Q3
+
+CS2009 | Qasim Jan | Sessional 1 | 2026 | Question 3 | Marks: 10
+
+Solve the following recurrence relations.
+(a) T(n) = 4T(n/2) + n²√n
+(b) T(n) = T(n − 1) + n²
+
+Topic: Recurrence relations | Needs review: no
+
+[Original scan](../sem7/Design%20and%20Analysis%20of%20Algorithms/Qasim%20Jan/Sessional1/Sessional%201%20Qasim%20Jan%20Spring%202026.jpg)
+
 ## CS3002-2025-Final-Sayyed-Amin-Q1
 
 CS3002 | Dr. Ali Sayyed & Dr. M. Amin | Final Exam | 2025 | Question 1 | Marks: 20
@@ -430,3 +566,70 @@ Write an assembly language program to input an integer number and check whether 
 Topic: Assembly programming | Needs review: no
 
 [Original scan](../sem7/Computer%20Organization%20and%20Assembly%20Language%20-%20Lab/Muhammad%20Yousaf/Finals/Final%20Muhammad%20Yousaf%202018%20Page%2001.jpg)
+
+## EL2003-2026-MidTerm-Saad-Q1
+
+EL2003 | Saad Ahmad | Mid Term | 2026 | Question 1 | Marks: 8
+
+The Data Wallet [8 marks, 50 mins]
+
+[Student] has 500 MB of mobile data left. He buys two bundles of 200 MB and 150 MB, then uses 320 MB watching lectures. Write a program that works out how much data he has left, and keeps a backup copy of the bundles.
+
+Part A: Data Setup [1 mark]
+Declare these word variables:
+balance: dw 500
+bundles: dw 200, 150
+used: dw 320
+final: dw 0
+backup: dw 0, 0
+
+Part B: [[unreadable]]
+• [[unreadable]]
+• Access both bundles through the single label bundles plus an offset (e.g. [bundles + 2]).
+
+Part C: Backup [2 marks]
+• Copy both bundle values into the backup array. The bundles array must stay unchanged.
+
+Part D: Short Answers (as comments) [2 marks]
+(i) Why is the second bundle at bundles + 2 and not bundles + 1?
+(ii) Why can’t you copy with mov [backup], [bundles]?
+
+[Printed expected results and handwritten workings omitted as answers.]
+
+Topic: Assembly programming | Needs review: yes
+
+[Original scan](../sem7/Computer%20Organization%20and%20Assembly%20Language%20-%20Lab/Saad%20Ahmad/Sessional%201%20%28S1%29/Facebook%20Midterm%20Saad%20Ahmad%202026%20Page%2001.jpg)
+
+## EL2003-2026-MidTerm-Saad-Q2
+
+EL2003 | Saad Ahmad | Mid Term | 2026 | Question 2 | Marks: 12
+
+The Naan Price Board [12 marks, 70 mins]
+
+[[unreadable]] runs a tandoor in Qissa Khwani Bazaar. One naan costs 15 rupees. He wants a price board showing the price of 1 to 8 naans, and every Friday he gives 5 rupees off each price on the board.
+
+Both parts must use a loop with a counter in CX, sub cx, 1 and jnz (as in ADD.ASM), and access the array only through BX as a pointer ([bx]).
+
+Part A: Data Setup [2 marks]
+Declare the following (prices is a word array of 8 items):
+rate: dw 15
+off: dw 5
+prices: dw [[unreadable]]
+
+Part B: Build the Price Board [5 marks]
+• Fill prices so that slot 1 holds the price of 1 naan, slot 2 the price of 2 naans, and so on up to 8.
+• Do not use mul. Hint: each price is the previous price plus rate.
+• Read the rate from memory ([rate]), not as the constant 15.
+
+Part C: Friday Discount [3 marks]
+• In a second loop, subtract off from every price and store it back in the same array.
+
+Part D: Short Answers (as comments) [2 marks]
+(i) Which flag does jnz check, and how does sub cx, 1 make the loop stop?
+(ii) Why do you add 2 to BX and not 1 after each element?
+
+[Printed expected results and handwritten workings omitted as answers.]
+
+Topic: Assembly programming | Needs review: yes
+
+[Original scan](../sem7/Computer%20Organization%20and%20Assembly%20Language%20-%20Lab/Saad%20Ahmad/Sessional%201%20%28S1%29/Facebook%20Midterm%20Saad%20Ahmad%202026%20Page%2002.jpg)
