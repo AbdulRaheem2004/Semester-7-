@@ -1,0 +1,132 @@
+{
+  "method": "64-bit DCT perceptual hash; distance <=4 is a candidate only, not proof of a duplicate. Rotations and screenshots may be missed. No originals changed.",
+  "image_count": 263,
+  "candidate_pairs": [
+    {
+      "image_a": "sem7/Computer Organization and Assembly Language/Unknowns/Computer Architecture 230 S1-Spring_15-1.jpg",
+      "image_b": "sem7/Computer Organization and Assembly Language/Unknowns/Computer Architecture 257 15492169_1408797145797737_3567259206961055037_n.jpg",
+      "phash_distance": 0
+    },
+    {
+      "image_a": "sem7/Computer Organization and Assembly Language/Unknowns/Computer Architecture 231 S1-Spring_15-2.jpg",
+      "image_b": "sem7/Computer Organization and Assembly Language/Unknowns/Computer Architecture 259 15542389_1408797209131064_6151575509070114136_n.jpg",
+      "phash_distance": 2
+    },
+    {
+      "image_a": "sem7/Computer Organization and Assembly Language/Unknowns/Computer Architecture 233 S2-Fall_2015-1.jpg",
+      "image_b": "sem7/Computer Organization and Assembly Language/Unknowns/Computer Architecture 256 15492099_1408797102464408_5297261460107802507_n.jpg",
+      "phash_distance": 0
+    },
+    {
+      "image_a": "sem7/Computer Organization and Assembly Language/Unknowns/Computer Architecture 234 S2-Fall_2015-2.jpg",
+      "image_b": "sem7/Computer Organization and Assembly Language/Unknowns/Computer Architecture 255 15442153_1408797099131075_2792610447273301313_n.jpg",
+      "phash_distance": 0
+    },
+    {
+      "image_a": "sem7/Computer Organization and Assembly Language/Unknowns/Computer Architecture 235 S2-Fall_2015.jpg",
+      "image_b": "sem7/Computer Organization and Assembly Language/Unknowns/Computer Architecture 258 15542274_1408797062464412_8444574569592701219_n.jpg",
+      "phash_distance": 0
+    },
+    {
+      "image_a": "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Finals/Final Mr. Fazl-e-Basit 2022 Page 02.jpg",
+      "image_b": "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Finals/Final Mr. Fazl-e-Basit 2022 Page 04.jpg",
+      "phash_distance": 4
+    },
+    {
+      "image_a": "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Finals/Final Mr. Fazl-e-Basit 2022 Page 02.jpg",
+      "image_b": "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Finals/Final Mr. Fazl-e-Basit 2022 Page 06.jpg",
+      "phash_distance": 4
+    },
+    {
+      "image_a": "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Finals/Final Mr. Fazl-e-Basit 2022 Page 02.jpg",
+      "image_b": "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Sessional2/Sessional 2 Mr. Fazl-e-Basit 2022 Page 02.jpg",
+      "phash_distance": 4
+    },
+    {
+      "image_a": "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Finals/Final Mr. Fazl-e-Basit 2022 Page 04.jpg",
+      "image_b": "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Finals/Final Mr. Fazl-e-Basit 2022 Page 08.jpg",
+      "phash_distance": 4
+    },
+    {
+      "image_a": "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Finals/Final Mr. Fazl-e-Basit 2022 Page 04.jpg",
+      "image_b": "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Sessional2/Sessional 2 Mr. Fazl-e-Basit 2022 Page 02.jpg",
+      "phash_distance": 4
+    },
+    {
+      "image_a": "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Finals/Final Mr. Fazl-e-Basit 2022 Page 04.jpg",
+      "image_b": "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Sessional2/Sessional 2 Mr. Fazl-e-Basit 2022 Page 04.jpg",
+      "phash_distance": 4
+    },
+    {
+      "image_a": "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Finals/Final Mr. Fazl-e-Basit 2022 Page 06.jpg",
+      "image_b": "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Finals/Final Mr. Fazl-e-Basit 2022 Page 08.jpg",
+      "phash_distance": 4
+    },
+    {
+      "image_a": "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Finals/Final Mr. Fazl-e-Basit 2022 Page 08.jpg",
+      "image_b": "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Sessional2/Sessional 2 Mr. Fazl-e-Basit 2022 Page 02.jpg",
+      "phash_distance": 4
+    },
+    {
+      "image_a": "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Finals/Final Mr. Fazl-e-Basit 2022 Page 08.jpg",
+      "image_b": "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Sessional2/Sessional 2 Mr. Fazl-e-Basit 2022 Page 04.jpg",
+      "phash_distance": 2
+    },
+    {
+      "image_a": "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Sessional2/Sessional 2 Mr. Fazl-e-Basit 2022 Page 02.jpg",
+      "image_b": "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Sessional2/Sessional 2 Mr. Fazl-e-Basit 2022 Page 04.jpg",
+      "phash_distance": 4
+    },
+    {
+      "image_a": "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 018 IMG-20190519-WA0001 (copy).jpg",
+      "image_b": "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 119 15621644_723930114430684_5735407890865749746_n.jpg",
+      "phash_distance": 0
+    },
+    {
+      "image_a": "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 030 IMG-20190519-WA0006.jpg",
+      "image_b": "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 116 15542338_723930124430683_7454916637969324444_n.jpg",
+      "phash_distance": 0
+    },
+    {
+      "image_a": "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 037 IMG-20190519-WA0010 (copy).jpg",
+      "image_b": "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 054 IMG-20190519-WA0020 (copy).jpg",
+      "phash_distance": 0
+    },
+    {
+      "image_a": "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 044 IMG-20190519-WA0015 (copy).jpg",
+      "image_b": "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 102 12916820_606278422856090_6980789938709759084_o.jpg",
+      "phash_distance": 0
+    },
+    {
+      "image_a": "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 050 IMG-20190519-WA0018 (copy).jpg",
+      "image_b": "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 108 13256543_1224239390920181_260322634851866987_n.jpg",
+      "phash_distance": 0
+    },
+    {
+      "image_a": "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 052 IMG-20190519-WA0019 (copy).jpg",
+      "image_b": "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 113 15421044_723929097764119_6506534574365126222_n.jpg",
+      "phash_distance": 0
+    },
+    {
+      "image_a": "sem7/Design and Analysis of Algorithms/Unknowns/Algo-Old 052 IMG-20190519-WA0019 (copy).jpg",
+      "image_b": "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 114 15492311_723929977764031_5455487872535194467_n.jpg",
+      "phash_distance": 0
+    },
+    {
+      "image_a": "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 113 15421044_723929097764119_6506534574365126222_n.jpg",
+      "image_b": "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 114 15492311_723929977764031_5455487872535194467_n.jpg",
+      "phash_distance": 0
+    },
+    {
+      "image_a": "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 115 15542002_723929991097363_5751916373015426043_n.jpg",
+      "image_b": "sem7/Design and Analysis of Algorithms/Unknowns/Algorithms 118 15590432_723929224430773_111371056955185486_n.jpg",
+      "phash_distance": 0
+    },
+    {
+      "image_a": "sem7/Software Design and Analysis/Taimoor Khan/Sessional 1 (S1)/Sessional 1 (S1) Taimoor Khan 2019 Page 01.jpg",
+      "image_b": "sem7/Software Design and Analysis/Unknowns/OOAD( SDA ) 145 OOSD-S1.jpg",
+      "phash_distance": 0
+    }
+  ],
+  "errors": []
+}

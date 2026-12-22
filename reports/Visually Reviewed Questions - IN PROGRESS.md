@@ -1,0 +1,376 @@
+# Visually reviewed questions — work in progress
+
+This is a partial dataset, not a complete compendium. Generated only from `data/questions.json`. Original papers remain in `sem7/`; uncertain wording is marked and flagged for review.
+
+## CS2009-2022-Final-Basit-Q1
+
+CS2009 | Fazl-e-Basit | Final Exam | 2022 | Question 1 | Marks: 8
+
+(a) Design a recursive algorithm in C++ to print all the elements of Singly Link List. On every recursive call, only one node value must be printed. No credit will be given if you use any kind of loop. [3+2+3]
+(b) Extract the recurrence relation from the recursive algorithm you wrote in part (a).
+(c) Solve the recurrence found in part (b).
+
+Topic: Recurrences and recurrence solving | Needs review: yes
+
+[Original scan](../sem7/Design%20and%20Analysis%20of%20Algorithms/Fazl-e-Basit/Finals/Facebook%20Final%20Exam%20Fazl-e-Basit%202022%20Page%2001.jpg)
+
+## CS3004-2022-Final-Taimoor-Q1
+
+CS3004 | M. Taimoor Khan | Final | 2022 | Question 1 | Marks: 30
+
+Explain the following in no more than three sentences.
+(a) Agile manifesto.
+(b) Role of UML in OOAD.
+(c) Differentiate between integration testing and acceptance testing.
+(d) Differentiate between milestone and artifact.
+(e) What information is captured by operation contracts.
+(f) Differentiate between strict and relaxed layered architecture.
+
+Topic: Requirements and software process | Needs review: no
+
+[Original scan](../sem7/Software%20Design%20and%20Analysis/M.%20Taimoor%20Khan/Finals/Final%20M.%20Taimoor%20Khan%202022%20Page%2001.jpg)
+
+## CS3004-2022-Final-Taimoor-Q2
+
+CS3004 | M. Taimoor Khan | Final | 2022 | Question 2 | Marks: 20
+
+Answer the following about software process models.
+(a) Between an iterative and an incremental process model, which one is better and why.
+(b) What specific type of applications suit the build and fix model better.
+(c) What is different in Rational Unified Process model as compared to other agile process models.
+(d) Mention at least two advantages of maintaining a traceability matrix during software development process.
+
+Topic: Requirements and software process | Needs review: no
+
+[Original scan](../sem7/Software%20Design%20and%20Analysis/M.%20Taimoor%20Khan/Finals/Final%20M.%20Taimoor%20Khan%202022%20Page%2001.jpg)
+
+## CS3004-2022-Final-Taimoor-Q3
+
+CS3004 | M. Taimoor Khan | Final | 2022 | Question 3 | Marks: 20
+
+Answer the following about GRASP patterns.
+(a) What would be the impact of creator patterns on cohesion and coupling.
+(b) What is information expert in assigning responsibilities.
+(c) Differentiate between centralized and decentralized controller.
+(d) What is the role of Utility or technical layer classes.
+
+Topic: Architecture and design patterns | Needs review: no
+
+[Original scan](../sem7/Software%20Design%20and%20Analysis/M.%20Taimoor%20Khan/Finals/Final%20M.%20Taimoor%20Khan%202022%20Page%2001.jpg)
+
+## CS3004-2022-Final-Taimoor-Q4
+
+CS3004 | M. Taimoor Khan | Final | 2022 | Question 4 | Marks: 10
+
+Identify sections of the detailed use case to which each of the following statement belongs.
+(a) The price cannot be calculated in rupees
+(b) Users from Pakistan are considered
+(c) If price not mentioned email operator
+(d) Total price
+(e) Operator
+
+Topic: UML and system modeling | Needs review: no
+
+[Original scan](../sem7/Software%20Design%20and%20Analysis/M.%20Taimoor%20Khan/Finals/Final%20M.%20Taimoor%20Khan%202022%20Page%2001.jpg)
+
+## CS4001-2024-Sessional2-Amin-Q1
+
+CS4001 | Muhammad Amin | Sessional 2 | 2024 | Question 1 | Marks: 10
+
+Describe “conflict of interest” in the context of a board director and provide a solution for that.
+
+Topic: Professional ethics and conduct | Needs review: no
+
+[Original scan](../sem7/Professional%20Practices%20in%20IT/Muhammad%20Amin/Sessional2/Sessional%202%20Muhammad%20Amin%20Fall%202024%20Page%2001%20screenshot.jpg)
+
+## CS4001-2024-Sessional2-Amin-Q2
+
+CS4001 | Muhammad Amin | Sessional 2 | 2024 | Question 2 | Marks: 10
+
+Explain:
+(a) Imagine you are a director in a tech company, and a close relative’s company has been shortlisted as a supplier. Discuss the steps you will take to handle this situation ethically. Outline the potential consequences if you choose not to declare this conflict of interest.
+(b) As a director, you are approached by a third party interested in purchasing proprietary software solutions from your company. They offer an incentive for your personal involvement. Describe how you would respond to this offer, considering ethical obligations and possible repercussions on your reputation and the company’s integrity.
+
+Topic: Professional ethics and conduct | Needs review: no
+
+[Original scan](../sem7/Professional%20Practices%20in%20IT/Muhammad%20Amin/Sessional2/Sessional%202%20Muhammad%20Amin%20Fall%202024%20Page%2001%20screenshot.jpg)
+
+## CS4001-2024-Sessional2-Amin-Q3
+
+CS4001 | Muhammad Amin | Sessional 2 | 2024 | Question 3 | Marks: 10
+
+A startup, TechWave, sells custom software to clients across different sectors. Individual clients pay within a week, but corporate clients take up to two months, and government contracts delay payments for six months.
+Problem: TechWave faces severe cash flow issues due to delayed payments from corporate and government clients. Their expenses, salaries, office rent, and equipment are depleting their reserves.
+(a) How could TechWave better manage cash flow?
+(b) What financial instruments (e.g., short-term loans, factoring) could help smooth their operations?
+(c) How should they prioritize client engagement based on payment terms?
+
+Topic: Project and team practice | Needs review: yes
+
+[Original scan](../sem7/Professional%20Practices%20in%20IT/Muhammad%20Amin/Sessional2/Sessional%202%20Muhammad%20Amin%20Fall%202024%20Page%2001%20screenshot.jpg)
+
+## CS4001-2024-Sessional2-Amin-Q4
+
+CS4001 | Muhammad Amin | Sessional 2 | 2024 | Question 4 | Marks: 10
+
+Scenario: A pharmaceutical company’s sales reps offer medical professionals branded gifts to encourage product prescriptions.
+Question: Analyze where the line is drawn between gifts and bribes in this context. Develop guidelines for ethically permissible promotional activities.
+
+Topic: Professional ethics and conduct | Needs review: no
+
+[Original scan](../sem7/Professional%20Practices%20in%20IT/Muhammad%20Amin/Sessional2/Sessional%202%20Muhammad%20Amin%20Fall%202024%20Page%2001%20screenshot.jpg)
+
+## CS4001-2025-Sessional1-Amin-Q1
+
+CS4001 | Muhammad Amin | Sessional 1 | 2025 | Question 1 | Marks: 10
+
+Explain how social stratification affects career opportunities and professional choices. Provide examples to support your answer.
+
+Topic: Professionalism, society and career | Needs review: no
+
+[Original scan](../sem7/Professional%20Practices%20in%20IT/Muhammad%20Amin/Sessional%201%20%28S1%29/Sessional%201%20Amin%20Fall%202025%20screenshot.jpg)
+
+## CS4001-2025-Sessional1-Amin-Q2
+
+CS4001 | Muhammad Amin | Sessional 1 | 2025 | Question 2 | Marks: 10
+
+Answer the following:
+(a) Define Pareto’s Principle and illustrate it with a real-world example.
+(b) Differentiate between passive consumption (lurking) on social media and actively creating original content. Provide an example for each.
+
+Topic: Digital conduct and communication | Needs review: yes
+
+[Original scan](../sem7/Professional%20Practices%20in%20IT/Muhammad%20Amin/Sessional%201%20%28S1%29/Sessional%201%20Amin%20Fall%202025%20screenshot.jpg)
+
+## CS4001-2025-Sessional1-Amin-Q3
+
+CS4001 | Muhammad Amin | Sessional 1 | 2025 | Question 3 | Marks: 10
+
+Solve the case study:
+Case Study: Ethical Dilemma in Academic Cybersecurity Research
+[student], a final-year Computer Science student specializing in cybersecurity, decides to explore the security of IoT devices as part of his research project. To demonstrate practical skills, [student] develops a scanning tool to identify common vulnerabilities in smart home devices. During testing, the tool detects unpatched firmware issues in several commercially available devices. [student] includes these findings in his academic report. However, one IoT company detects unusual scanning activity and traces it to [student]’s university network. Concerned about the potential risk to users, the company files a formal complaint with the university.
+Roles:
+1. Company: Argues that [student]’s scanning activity violated security protocols and posed potential harm to their customers.
+2. [student]: Claims the research was purely academic, no harm was done, and the vulnerabilities were reported responsibly in a project report.
+3. Professor: Appreciates [student]’s technical skill but acknowledges that ethical guidance on responsible disclosure was insufficient.
+4. University Administration: Emphasizes that permission should be obtained and that ethical hacking guidelines should have been followed; recommends disciplinary action to educate students on legal and ethical research practices.
+Questions:
+(a) Identify the ethical issues [student] encountered. How could these have been mitigated?
+(b) Analyze the perspectives of the company, [student], the professor, and the university administration. How do their viewpoints differ and why?
+(c) Explain the importance of obtaining prior authorization before testing the security of commercial devices.
+(d) Should the university impose disciplinary action? If yes, what form would be appropriate and educational?
+
+Topic: Professional ethics and conduct | Needs review: yes
+
+[Original scan](../sem7/Professional%20Practices%20in%20IT/Muhammad%20Amin/Sessional%201%20%28S1%29/Sessional%201%20Amin%20Fall%202025%20screenshot.jpg)
+
+## CS4001-2026-Sessional2-Tahir-Q1
+
+CS4001 | Muhammad Tahir | Sessional 2 | 2026 | Question 1 | Marks: 10
+
+A software company is preparing to release a new mobile banking application. During the final testing phase, the QA testing team discovers a critical security vulnerability that could allow attackers to access customer account information.
+The development manager realizes that fixing the issue will delay the release by two weeks, which may cause the company to lose an important contract with a major bank. The manager considers two options:
+(a) Release the product immediately and fix the issue in a later update.
+(b) Delay the release, fix the vulnerability, and risk losing the contract.
+After evaluating the situation, the manager decides to delay the release and fix the security vulnerability, even though the company may suffer financial loss.
+Using Act Utilitarianism, evaluate whether the manager’s decision is morally right or wrong. Justify your answer by identifying the benefits and harms. [4 + 4 + 2 = 10 marks]
+
+Topic: Professional ethics and conduct | Needs review: yes
+
+[Original scan](../sem7/Professional%20Practices%20in%20IT/Muhammad%20Tahir/Sessional2/Sessional%202%20Tahir%20Spring%202026%20Page%2001%20screenshot.jpg)
+
+## CS4001-2026-Sessional2-Tahir-Q2
+
+CS4001 | Muhammad Tahir | Sessional 2 | 2026 | Question 2 | Marks: 10
+
+A software developer discovers a security vulnerability in a company’s application that may expose user data. The manager tells the developer to ignore the issue because fixing it will delay the product release.
+Using Kantian ethics, evaluate whether the developer should report the vulnerability. [2 + 4 + 4 = 10 marks]
+
+Topic: Professional ethics and conduct | Needs review: no
+
+[Original scan](../sem7/Professional%20Practices%20in%20IT/Muhammad%20Tahir/Sessional2/Sessional%202%20Tahir%20Spring%202026%20Page%2001%20screenshot.jpg)
+
+## CS4001-2026-Sessional2-Tahir-Q3
+
+CS4001 | Muhammad Tahir | Sessional 2 | 2026 | Question 3 | Marks: 10
+
+A system administrator releases a worm that removes malware from infected computers but also accesses users’ systems without permission.
+Evaluate this action using Rule Utilitarianism. [2 + 4 + 4 = 10 marks]
+
+Topic: Professional ethics and conduct | Needs review: no
+
+[Original scan](../sem7/Professional%20Practices%20in%20IT/Muhammad%20Tahir/Sessional2/Sessional%202%20Tahir%20Spring%202026%20Page%2001%20screenshot.jpg)
+
+## CS4001-2026-Sessional2-Tahir-Q4
+
+CS4001 | Muhammad Tahir | Sessional 2 | 2026 | Question 4 | Marks: 3
+
+A developer writes a program that secretly collects user behavior data without their knowledge. Identify which moral rights are being violated. [3 marks]
+
+Topic: Privacy, data and security duties | Needs review: no
+
+[Original scan](../sem7/Professional%20Practices%20in%20IT/Muhammad%20Tahir/Sessional2/Sessional%202%20Tahir%20Spring%202026%20Page%2002%20screenshot.jpg)
+
+## CS4001-2026-Sessional2-Tahir-Q5
+
+CS4001 | Muhammad Tahir | Sessional 2 | 2026 | Question 5 | Marks: 7
+
+A tech company wrongly fires an employee due to a false accusation. After two years, the error is discovered. The employee lost income and reputation.
+How should the company respond under the following:
+(a) Retributive Justice [2 marks]
+(b) Compensatory Justice [2 marks]
+In case the company must choose any one of these but not both, which one is more important and why? [3 marks]
+
+Topic: Professional ethics and conduct | Needs review: no
+
+[Original scan](../sem7/Professional%20Practices%20in%20IT/Muhammad%20Tahir/Sessional2/Sessional%202%20Tahir%20Spring%202026%20Page%2002%20screenshot.jpg)
+
+## EE2003-2023-Final-Abbasi-Q1
+
+EE2003 | Dr. Usman Abbasi | Final | 2023 | Question 1 | Marks: 5
+
+Consider the following three segment-offset pairs. From the table, tick mark the box to which the physical addresses of these pairs point. Just place arrows.
+Segment-Offset Pair: 1DDD:0100; 1DED:0000; 1DCD:0200.
+Physical Memory: 1DED0; 1EED2; 1FED4.
+
+Topic: Memory and data representation | Needs review: no
+
+[Original scan](../sem7/Computer%20Organization%20and%20Assembly%20Language/Dr.%20Usman%20Abbasi/Finals/Final%20Dr.%20Usman%20Abbasi%202023%20Page%2001.jpg)
+
+## EE2003-2023-Final-Abbasi-Q2
+
+EE2003 | Dr. Usman Abbasi | Final | 2023 | Question 2 | Marks: 10
+
+Develop a code to clear the screen that has a dimension of 80*50. The Starting physical address of the video memory is 0xb8000.
+
+Topic: Input, output and interrupts | Needs review: no
+
+[Original scan](../sem7/Computer%20Organization%20and%20Assembly%20Language/Dr.%20Usman%20Abbasi/Finals/Final%20Dr.%20Usman%20Abbasi%202023%20Page%2001.jpg)
+
+## EE2003-2023-Final-Abbasi-Q3
+
+EE2003 | Dr. Usman Abbasi | Final | 2023 | Question 3 | Marks: 20
+
+Create a code to print your roll number right in the middle of the screen that has a dimension of 80*25. The starting physical address of the video memory is 0xb8000. For example, as given in the picture. For blinking in white with a grey background, you may use 0x07FF as an attribute.
+[The sample output image is omitted; it shows a roll number.]
+
+Topic: Input, output and interrupts | Needs review: yes
+
+[Original scan](../sem7/Computer%20Organization%20and%20Assembly%20Language/Dr.%20Usman%20Abbasi/Finals/Final%20Dr.%20Usman%20Abbasi%202023%20Page%2001.jpg)
+
+## EE2003-2023-Final-Abbasi-Q4
+
+EE2003 | Dr. Usman Abbasi | Final | 2023 | Question 4 | Marks: 15
+
+Write a program to multiply two 32-bit numbers and store the answer in a 64-bit location. You must get your two 32-bit numbers from the stack.
+
+Topic: Assembly programming and procedures | Needs review: no
+
+[Original scan](../sem7/Computer%20Organization%20and%20Assembly%20Language/Dr.%20Usman%20Abbasi/Finals/Final%20Dr.%20Usman%20Abbasi%202023%20Page%2001.jpg)
+
+## EE2003-2023-Final-Abbasi-Q5
+
+EE2003 | Dr. Usman Abbasi | Final | 2023 | Question 5 | Marks: 10
+
+Write a program to swap the nibbles in each byte of the AX register.
+
+Topic: Assembly programming and procedures | Needs review: no
+
+[Original scan](../sem7/Computer%20Organization%20and%20Assembly%20Language/Dr.%20Usman%20Abbasi/Finals/Final%20Dr.%20Usman%20Abbasi%202023%20Page%2001.jpg)
+
+## EE2003-2023-Final-Abbasi-Q6
+
+EE2003 | Dr. Usman Abbasi | Final | 2023 | Question 6 | Marks: 10
+
+Write a program to find the maximum and minimum numbers from an array of ten numbers.
+
+Topic: Assembly programming and procedures | Needs review: no
+
+[Original scan](../sem7/Computer%20Organization%20and%20Assembly%20Language/Dr.%20Usman%20Abbasi/Finals/Final%20Dr.%20Usman%20Abbasi%202023%20Page%2001.jpg)
+
+## EL2003-2015-Final-Zohra-Task2
+
+EL2003 | Ahsina Zohra | Final Lab Exam | 2015 | Question Task 2 | Marks: not legible or not stated
+
+Write a program that:
+• Take string as an input from the user (write procedure)
+• Find the frequency of each character in string (write recursive procedure)
+• Store its frequency in array (write procedure)
+• At the end, display the character and its frequency (write procedure).
+
+Topic: Procedures, stack and calling conventions | Needs review: no
+
+[Original scan](../sem7/Computer%20Organization%20and%20Assembly%20Language%20-%20Lab/Ahsina%20Zohra/Finals/Final%20Ahsina%20Zohra%202015%20Page%2001.jpg)
+
+## EL2003-2015-Final-Zohra-Task3
+
+EL2003 | Ahsina Zohra | Final Lab Exam | 2015 | Question Task 3 | Marks: not legible or not stated
+
+Write a program that (write procedure for each step):
+• Create a Struct of employee with attributes: {name, education, experience, salary history (contains last four salary information), expected salary}
+• Create an array of three employees
+• Initialize the values
+• Based on salary history, education and experience calculate the expected salary of each employee and store in expected salary attribute.
+Note: expected salary = (sal1/10+sal2/10+sal3/10+sal4/10)*(experience/4)+sal4
+• Display all employees’ data along with calculated expected salary in proper format.
+
+Topic: Assembly programming | Needs review: yes
+
+[Original scan](../sem7/Computer%20Organization%20and%20Assembly%20Language%20-%20Lab/Ahsina%20Zohra/Finals/Final%20Ahsina%20Zohra%202015%20Page%2001.jpg)
+
+## EL2003-2018-LabExam-Yousaf-Q1
+
+EL2003 | Muhammad Yousaf | Lab Exam | 2018 | Question 1 | Marks: 10
+
+Declare a 2D array of 4x4, write initialize and print procedures. Must input values from user in initialize procedure, find 2nd minimum and 3rd maximum in a separate procedure? [4 marks]
+Write isSymmetric procedure to check above square matrix is symmetric or not? [4 marks]
+Note: A matrix is symmetric if corresponding entries of main diagonal are same.
+
+Topic: Assembly programming | Needs review: yes
+
+[Original scan](../sem7/Computer%20Organization%20and%20Assembly%20Language%20-%20Lab/Muhammad%20Yousaf/Finals/Final%20Muhammad%20Yousaf%202018%20Page%2001.jpg)
+
+## EL2003-2018-LabExam-Yousaf-Q2
+
+EL2003 | Muhammad Yousaf | Lab Exam | 2018 | Question 2 | Marks: 10
+
+Write an assembly language program to calculate sum of the following series up to n-terms where variable “n” and “x” will be input by user:
+Sum = 1 - x³/3! + x⁵/5! - x⁷/7! + x⁹/9! ...
+Note: Write separate procedures for finding power and factorial of a number.
+
+Topic: Procedures, stack and calling conventions | Needs review: no
+
+[Original scan](../sem7/Computer%20Organization%20and%20Assembly%20Language%20-%20Lab/Muhammad%20Yousaf/Finals/Final%20Muhammad%20Yousaf%202018%20Page%2001.jpg)
+
+## EL2003-2018-LabExam-Yousaf-Q3
+
+EL2003 | Muhammad Yousaf | Lab Exam | 2018 | Question 3 | Marks: 10
+
+Write a program to input any positive integer from user and tell whether the entered integer is nearly even, nearly odd or zombie. A number is nearly even if even_digits are greater than odd_digits in it. A number is nearly odd if odd_digits are greater than even_digits in it. A number is zombie if even_digits and odd_digits are equal in it.
+[The original includes sample execution outputs, omitted as answers.]
+
+Topic: Assembly programming | Needs review: no
+
+[Original scan](../sem7/Computer%20Organization%20and%20Assembly%20Language%20-%20Lab/Muhammad%20Yousaf/Finals/Final%20Muhammad%20Yousaf%202018%20Page%2001.jpg)
+
+## EL2003-2018-LabExam-Yousaf-Q4
+
+EL2003 | Muhammad Yousaf | Lab Exam | 2018 | Question 4 | Marks: 10
+
+Write an assembly language program to input any string of 30 characters or more from user and do the followings:
+(a) Count the occurrences of each vowel separately and show them on console? [5 marks]
+(b) Only convert the vowels into uppercase and show the updated string on? [5 marks]
+
+Topic: Assembly programming | Needs review: yes
+
+[Original scan](../sem7/Computer%20Organization%20and%20Assembly%20Language%20-%20Lab/Muhammad%20Yousaf/Finals/Final%20Muhammad%20Yousaf%202018%20Page%2001.jpg)
+
+## EL2003-2018-LabExam-Yousaf-Q5
+
+EL2003 | Muhammad Yousaf | Lab Exam | 2018 | Question 5 | Marks: 10
+
+Write an assembly language program to input an integer number and check whether it is Automorphic or not. An automorphic number is a number whose square “ends” in the same digits as the number itself i.e. 5² = 25, 6² = 36, 76² = 5776, 25² = 625 so 5, 6, 76, 25 are all automorphic numbers.
+
+Topic: Assembly programming | Needs review: no
+
+[Original scan](../sem7/Computer%20Organization%20and%20Assembly%20Language%20-%20Lab/Muhammad%20Yousaf/Finals/Final%20Muhammad%20Yousaf%202018%20Page%2001.jpg)
