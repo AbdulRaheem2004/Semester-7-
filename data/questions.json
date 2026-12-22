@@ -1286,7 +1286,8 @@
     "marks": 10,
     "topic": "Memory addressing",
     "source_images": [
-      "sem7/Computer Organization and Assembly Language/Dr. Maqsood M. Khan, Ms. Arshi Parvez & Dr. M. Usman Abbasi/Sessional 1 (S1)/Sessional 1 (S1) Dr. Maqsood M. Khan, Ms. Arshi Parvez & Dr. M. Usman Abbasi 2025 Page 01.jpg"
+      "sem7/Computer Organization and Assembly Language/Dr. Maqsood M. Khan, Ms. Arshi Parvez & Dr. M. Usman Abbasi/Sessional 1 (S1)/Sessional 1 (S1) Dr. Maqsood M. Khan, Ms. Arshi Parvez & Dr. M. Usman Abbasi 2025 Page 01.jpg",
+      "sem7/Computer Organization and Assembly Language/Maqsood Khan, Arshi Parvez, Muhammad Usman Abbasi/Sessional 1 (S1)/Facebook Sessional 1 Maqsood Khan Arshi Parvez Muhammad Usman Abbasi 2025 Page 01.jpg"
     ],
     "has_prediction": false,
     "needs_review": false
@@ -1302,7 +1303,8 @@
     "marks": 10,
     "topic": "Assembly loops and arithmetic",
     "source_images": [
-      "sem7/Computer Organization and Assembly Language/Dr. Maqsood M. Khan, Ms. Arshi Parvez & Dr. M. Usman Abbasi/Sessional 1 (S1)/Sessional 1 (S1) Dr. Maqsood M. Khan, Ms. Arshi Parvez & Dr. M. Usman Abbasi 2025 Page 01.jpg"
+      "sem7/Computer Organization and Assembly Language/Dr. Maqsood M. Khan, Ms. Arshi Parvez & Dr. M. Usman Abbasi/Sessional 1 (S1)/Sessional 1 (S1) Dr. Maqsood M. Khan, Ms. Arshi Parvez & Dr. M. Usman Abbasi 2025 Page 01.jpg",
+      "sem7/Computer Organization and Assembly Language/Maqsood Khan, Arshi Parvez, Muhammad Usman Abbasi/Sessional 1 (S1)/Facebook Sessional 1 Maqsood Khan Arshi Parvez Muhammad Usman Abbasi 2025 Page 01.jpg"
     ],
     "has_prediction": false,
     "needs_review": false
@@ -1318,7 +1320,8 @@
     "marks": 10,
     "topic": "Assembly flags",
     "source_images": [
-      "sem7/Computer Organization and Assembly Language/Dr. Maqsood M. Khan, Ms. Arshi Parvez & Dr. M. Usman Abbasi/Sessional 1 (S1)/Sessional 1 (S1) Dr. Maqsood M. Khan, Ms. Arshi Parvez & Dr. M. Usman Abbasi 2025 Page 01.jpg"
+      "sem7/Computer Organization and Assembly Language/Dr. Maqsood M. Khan, Ms. Arshi Parvez & Dr. M. Usman Abbasi/Sessional 1 (S1)/Sessional 1 (S1) Dr. Maqsood M. Khan, Ms. Arshi Parvez & Dr. M. Usman Abbasi 2025 Page 01.jpg",
+      "sem7/Computer Organization and Assembly Language/Maqsood Khan, Arshi Parvez, Muhammad Usman Abbasi/Sessional 1 (S1)/Facebook Sessional 1 Maqsood Khan Arshi Parvez Muhammad Usman Abbasi 2025 Page 01.jpg"
     ],
     "has_prediction": false,
     "needs_review": false
@@ -1334,7 +1337,8 @@
     "marks": 10,
     "topic": "Assembly addressing and register tracing",
     "source_images": [
-      "sem7/Computer Organization and Assembly Language/Dr. Maqsood M. Khan, Ms. Arshi Parvez & Dr. M. Usman Abbasi/Sessional 1 (S1)/Sessional 1 (S1) Dr. Maqsood M. Khan, Ms. Arshi Parvez & Dr. M. Usman Abbasi 2025 Page 02.jpg"
+      "sem7/Computer Organization and Assembly Language/Dr. Maqsood M. Khan, Ms. Arshi Parvez & Dr. M. Usman Abbasi/Sessional 1 (S1)/Sessional 1 (S1) Dr. Maqsood M. Khan, Ms. Arshi Parvez & Dr. M. Usman Abbasi 2025 Page 02.jpg",
+      "sem7/Computer Organization and Assembly Language/Maqsood Khan, Arshi Parvez, Muhammad Usman Abbasi/Sessional 1 (S1)/Facebook Sessional 1 Maqsood Khan Arshi Parvez Muhammad Usman Abbasi 2025 Page 02.jpg"
     ],
     "has_prediction": false,
     "needs_review": false
@@ -4272,5 +4276,1276 @@
     ],
     "has_prediction": false,
     "needs_review": true
+  },
+  {
+    "id": "CS2009-2019-Spring-S1-Basit-Q1",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 1",
+    "year": 2019,
+    "question_no": "1",
+    "text": "Give asymptotic upper and lower bounds for the recurrence T(n) = Θ( log(n). n² ) + T(n − 2). Assume that T(n) is constant for n ≤ 1. Make your bounds as tight as possible, and justify your answers. [2.5 + 2.5]",
+    "marks": 5,
+    "topic": "Recurrence relations",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Sessional 1 (S1)/Sessional 1 (S1) Mr. Fazl-e-Basit 2019 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-2019-Spring-S1-Basit-Q2",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 1",
+    "year": 2019,
+    "question_no": "2",
+    "text": "Give an analysis of following program segment in Asymptotic Notation.\na = 0;\nfor (i=1; i < n; i++)\n  for (j=1; j < i * i; j++)\n    for (k=1; k < j; k++)\n    { cin>>a;\n      if ( a % 2 == 0)\n        break;\n    }",
+    "marks": null,
+    "topic": "Asymptotic notation",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Sessional 1 (S1)/Sessional 1 (S1) Mr. Fazl-e-Basit 2019 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-2019-Spring-S1-Basit-Q3",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 1",
+    "year": 2019,
+    "question_no": "3",
+    "text": "[[predicted: Find | high]] the Asymptotic tight bounds for an algorithm having f(n) = 0.01* n.lg(n) - 2000n + 6",
+    "marks": 3,
+    "topic": "Asymptotic notation",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Sessional 1 (S1)/Sessional 1 (S1) Mr. Fazl-e-Basit 2019 Page 03.jpg",
+      "sem7/Design and Analysis of Algorithms/Qasim Jan & Bilal Khan/Sessional 1 (S1)/Sessional 1 (S1) Qasim Jan & Bilal Khan 2026 Page 03.jpg"
+    ],
+    "has_prediction": true,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-2019-Spring-S1-Basit-Q4",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 1",
+    "year": 2019,
+    "question_no": "4",
+    "text": "Use the substitution method to prove a tight asymptotic lower bound (Ω-notation) on the solution to the recurrence:\nT(n) = 7T(3n/22.5) + n²",
+    "marks": 4,
+    "topic": "Recurrence relations",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Sessional 1 (S1)/Sessional 1 (S1) Mr. Fazl-e-Basit 2019 Page 03.jpg",
+      "sem7/Design and Analysis of Algorithms/Qasim Jan & Bilal Khan/Sessional 1 (S1)/Sessional 1 (S1) Qasim Jan & Bilal Khan 2026 Page 03.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-2019-Spring-S1-Basit-Q5",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 1",
+    "year": 2019,
+    "question_no": "5",
+    "text": "Briefly write the Time Complexity of following f(n) and give brief reason.\n1) n² + ........................ + 9 + 4 + 1\n2) 1000 n² + 30(3ⁿ) + 30n(2ⁿ)\n3) 2¹⁰ + 3⁵",
+    "marks": null,
+    "topic": "Time complexity",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Sessional 1 (S1)/Sessional 1 (S1) Mr. Fazl-e-Basit 2019 Page 04.jpg",
+      "sem7/Design and Analysis of Algorithms/Qasim Jan & Bilal Khan/Sessional 1 (S1)/Sessional 1 (S1) Qasim Jan & Bilal Khan 2026 Page 04.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-2019-Spring-S1-Basit-Q6",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 1",
+    "year": 2019,
+    "question_no": "6",
+    "text": "Write down the Recursive Pseudo Code for finding the Factorial of any positive integer. Write down its recurrence and finally find its time complexity.",
+    "marks": 6,
+    "topic": "Recurrence relations",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Sessional 1 (S1)/Sessional 1 (S1) Mr. Fazl-e-Basit 2019 Page 04.jpg",
+      "sem7/Design and Analysis of Algorithms/Qasim Jan & Bilal Khan/Sessional 1 (S1)/Sessional 1 (S1) Qasim Jan & Bilal Khan 2026 Page 04.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-2022-Spring-S2-Basit-Q1",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 2",
+    "year": 2022,
+    "question_no": "1",
+    "text": "If the black-height of any node in (RB) Tree is supposed to be X. What we can conclude about the black-height of its both children. Give reasoning.",
+    "marks": 3,
+    "topic": "Red-black trees",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Sessional2/Sessional 2 Mr. Fazl-e-Basit 2022 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2022-Spring-S2-Basit-Q2",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 2",
+    "year": 2022,
+    "question_no": "2",
+    "text": "Suppose that you want to sort n numbers, each of which is either 0 or 1 as a value and stored in an array. Write names of two asymptotically efficient algorithms/techniques for this problem with running time.",
+    "marks": 6,
+    "topic": "Sorting",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Sessional2/Sessional 2 Mr. Fazl-e-Basit 2022 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2022-Spring-S2-Basit-Q3",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 2",
+    "year": 2022,
+    "question_no": "3",
+    "text": "Keeping in mind different Graph Implementations, provide which implementation is more suitable from Time & Space Complexity point of view.",
+    "marks": 6,
+    "topic": "Graph representations",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Sessional2/Sessional 2 Mr. Fazl-e-Basit 2022 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2022-Spring-S2-Basit-Q4",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 2",
+    "year": 2022,
+    "question_no": "4",
+    "text": "Show that the longest path from a node x in a red-black tree to any descendant leaf has length at most twice that of the shortest path from node x to any other descendant leaf.",
+    "marks": 4,
+    "topic": "Red-black trees",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Sessional2/Sessional 2 Mr. Fazl-e-Basit 2022 Page 03.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2022-Spring-S2-Basit-Q5",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 2",
+    "year": 2022,
+    "question_no": "5",
+    "text": "Given the following array [10, 5, 3, 9, 22, 24, 28, 27, ?] and assuming that Quicksort will be used to sort this array in ascending order:\na) Select a value & mention all possible values for the last element of the array (indicated by “?”, pivot position) such that the partitioning performed after choosing ideal value by Quicksort is most balanced. Explain why this makes Quicksort perform efficiently.\nb) Show the results of the first two rounds of the Quicksort algorithms based on the number you have chosen. [2 + 3]",
+    "marks": 5,
+    "topic": "Quicksort",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Sessional2/Sessional 2 Mr. Fazl-e-Basit 2022 Page 04.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2022-Spring-S2-Basit-Q6",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Sessional 2",
+    "year": 2022,
+    "question_no": "6",
+    "text": "Prove Greedy Choice Property and Optimal Substructure in Huffman Encoding Algorithm by providing suitable justification.",
+    "marks": 6,
+    "topic": "Huffman coding",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Sessional2/Sessional 2 Mr. Fazl-e-Basit 2022 Page 05.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2020-Spring-Final-Basit-Q1",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Online Final",
+    "year": 2020,
+    "question_no": "1",
+    "text": "[45 Minutes]\nGenerate the Huffman Code Tree of your name found in the following attached table. I have modified some names to make the length of each name almost equal. Answer the following questions:\n1. Provide Frequency table of each letter present in your name.\n2. Show step by step Huffman Code Tree of your name and generate the final tree AND your codes.\n3. Technically how does receiver know what the codes are?\n4. Which algorithmic strategy is used in your solution? Justify your choice.\n5. Which type of tree will represent the: (i) Most-Optimal (ii) Sub-Optimal & (iii) Least-Optimal Huffman Codes. Give reasoning for each case.\n[Time breakdown for above parts: 4 + 15 + 8 + 8 + 10 = 45 Minutes]",
+    "marks": 20,
+    "topic": "Huffman coding",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Finals/Final Mr. Fazl-e-Basit 2020 Page 01.jpg",
+      "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Finals/Final Mr. Fazl-e-Basit 2020 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2020-Spring-Final-Basit-Q2",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Online Final",
+    "year": 2020,
+    "question_no": "2",
+    "text": "[20 Minutes]\nWe suppose that the partitioning algorithm in Quicksort always produces two sub-arrays, one with size 1 and other with size n-2. Write down the recurrence that represents this case and solve it using iterative/substitution method. Also draw a recursion tree for this case. Assume n is always even.",
+    "marks": 10,
+    "topic": "Quicksort",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Finals/Final Mr. Fazl-e-Basit 2020 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2020-Spring-Final-Basit-Q3",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Online Final",
+    "year": 2020,
+    "question_no": "3",
+    "text": "[20 Minutes]\nI want to make a change of Pakistani Currency I have. Problem can be defined as how can a given amount of money be made with the least number of coins/change of available single Coins or Notes i.e. finding the number of ways of making least number of changes for a particular amount of rupees, n, using a given set ‘C’ of Coins/Notes. For example in Pakistani coin/rupee system: C = {1, 2, 5, 10, 20, 50, 100, 500, 1000, 5000} and ‘n’ can be any number whose change is required.\n• An Example: n = 4, C = {1, 2, 3}, Possible Solutions are: {1, 1, 1, 1}, {1, 1, 2}, {2, 2}, {1, 3}\nPropose a solution for this problem using any popular algorithmic strategies such as Divide & Conquer, Dynamic Programming, or Greedy Algorithm etc. Also provide the Complexity Analysis of your proposed solution.",
+    "marks": 10,
+    "topic": "Coin change",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Finals/Final Mr. Fazl-e-Basit 2020 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2020-Spring-Final-Basit-Q4",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Online Final",
+    "year": 2020,
+    "question_no": "4",
+    "text": "[15 Minutes]\nFirst determine the worst-case running time of algorithm/function F() as a θ function of n. Next determine the total running time of algorithm/function G() as a θ function of n. Justify each answer.\nF(n)\n    if (n mod 2 == 1) return n;\n    else return F(n/2);\nG(n)\n    for k ← 1 to n do\n        print F(k);",
+    "marks": 8,
+    "topic": "Time complexity",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Finals/Final Mr. Fazl-e-Basit 2020 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2015-Fall-Final-Tehseen-Q1",
+    "course": "EE2003",
+    "teacher": "M. Tehseen",
+    "exam_type": "Final",
+    "year": 2015,
+    "question_no": "1",
+    "text": "(A) Create a procedure named Difference that subtracts the first argument from the second one. [5]\nFollowing is a sample call:\npush 14         ; Second Argument\npush 30         ; First Argument\ncall Difference ; EAX = 16\n(B) Create a Swap procedure that will receive two pointer parameters named XPTR and YPTR, which contain the addresses of data to be exchanged. [5]",
+    "marks": 10,
+    "topic": "Procedures",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Tehseen/Finals/Final M. Tehseen 2015 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2015-Fall-Final-Tehseen-Q2",
+    "course": "EE2003",
+    "teacher": "M. Tehseen",
+    "exam_type": "Final",
+    "year": 2015,
+    "question_no": "2",
+    "text": "(A) Write a procedure named Sub_String that will receive Source Offset, Target Offset, StartIndex and EndIndex, from source array will copy the characters from start index up to end index in the target array. [6]\n(B) Elaborate the output of the following code. [4]\n    mov edi, OFFSET string1\n    mov eax, 0\nL1: cmp BYTE PTR [edi], 0\n    Je L2\n    inc edi\n    inc eax\n    jmp L1\nL2: ret",
+    "marks": 10,
+    "topic": "Strings",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Tehseen/Finals/Final M. Tehseen 2015 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2015-Fall-Final-Tehseen-Q3",
+    "course": "EE2003",
+    "teacher": "M. Tehseen",
+    "exam_type": "Final",
+    "year": 2015,
+    "question_no": "3",
+    "text": "Implement the following C++ code in assembly language. Without using any directives.\nFor (I = 9; I >= 0; I--){\n    For (j = 0; j <= I; j++) {\n        If(Array[j] > array[j+1])\n        {\n            Swap(Array, j);\n        }\n    }\n}\nvoid Swap(int Arr[ ], int j)\n{\n    int temp;\n    temp = Arr[j];\n    Arr[j] = Arr[j+1];\n    Arr[j+1] = temp;\n}",
+    "marks": 10,
+    "topic": "C++ to assembly",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Tehseen/Finals/Final M. Tehseen 2015 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "EE2003-2015-Fall-Final-Tehseen-Q4",
+    "course": "EE2003",
+    "teacher": "M. Tehseen",
+    "exam_type": "Final",
+    "year": 2015,
+    "question_no": "4",
+    "text": "(A) Write a program to display the sum of first 10 even numbers with yellow foreground and blue background colors. [6]\n(B) Considering the following sequence of statements write down the status of zero, carry, sign and overflow flags. [4]\nMOV ax, 0ffffh\nADD ax, 0002h\nDEC ax\nMOV al, -127\nSUB al, 2",
+    "marks": 10,
+    "topic": "Flags",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Tehseen/Finals/Final M. Tehseen 2015 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2015-Fall-Final-Tehseen-Q5",
+    "course": "EE2003",
+    "teacher": "M. Tehseen",
+    "exam_type": "Final",
+    "year": 2015,
+    "question_no": "5",
+    "text": "(A) Write a program to calculate sum of first 10 integers using recursion, without using INVOKE directive. [7]\n(B) Evaluate the following expression using signed 32-bit integers. Do not modify any variables other than RES. [3]\nRES = (X * 8) / (Y – 2) + Z",
+    "marks": 10,
+    "topic": "Recursion and arithmetic",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Tehseen/Finals/Final M. Tehseen 2015 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2015-Fall-Sessional1-Tehseen-Q1",
+    "course": "EE2003",
+    "teacher": "M. Tehseen",
+    "exam_type": "Sessional 1",
+    "year": 2015,
+    "question_no": "1",
+    "text": "(a) Write down the function of the following. (7)\n1. Carry Flag.\n2. Instruction Pointer Register.\n3. Sign Flag.\n4. Overflow Flag.\n5. Extended Accumulator Register\n6. Code Segment Register.\n7. Zero Flag.\n(b) Differentiate between. (3)\n1. Listing File and MAP File.\n2. Fetch and Decode Cycle.\n3. Linker and Debugger.",
+    "marks": 10,
+    "topic": "Registers and flags",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Tehseen/Sessional 1 (S1)/Sessional 1 (S1) M. Tehseen 2015 Page 01.jpg",
+      "sem7/Computer Organization and Assembly Language/M. Tehseen/Sessional 1 (S1)/Sessional 1 (S1) M. Tehseen 2016 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2015-Fall-Sessional1-Tehseen-Q2",
+    "course": "EE2003",
+    "teacher": "M. Tehseen",
+    "exam_type": "Sessional 1",
+    "year": 2015,
+    "question_no": "2",
+    "text": "(a) Calculate the following.\n1. Linear Address: If CS = 8000h and IP = 1234h.\n2. Size of address bus: Maximum memory up to 16GB can be attached.\n3. Number of segments: If we divide the 4GB memory in to 128KB segments.\n4. Number of Pages: If the segment of 64 KB is divided into 4KB Pages.\n5. Linear Address size in bits: If 8MB memory is supported.",
+    "marks": 10,
+    "topic": "Memory addressing",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Tehseen/Sessional 1 (S1)/Sessional 1 (S1) M. Tehseen 2015 Page 01.jpg",
+      "sem7/Computer Organization and Assembly Language/M. Tehseen/Sessional 1 (S1)/Sessional 1 (S1) M. Tehseen 2016 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2015-Fall-Sessional1-Tehseen-Q3",
+    "course": "EE2003",
+    "teacher": "M. Tehseen",
+    "exam_type": "Sessional 1",
+    "year": 2015,
+    "question_no": "3",
+    "text": "(a) Write a program to calculate the sum and difference of 45671234h and 56745h. (4)\n(b) Write a program to demonstrate the use of Symbolic Constants using Equal Sign, EQU and TEXTEQU directives. (6)",
+    "marks": 10,
+    "topic": "Directives",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Tehseen/Sessional 1 (S1)/Sessional 1 (S1) M. Tehseen 2015 Page 01.jpg",
+      "sem7/Computer Organization and Assembly Language/M. Tehseen/Sessional 1 (S1)/Sessional 1 (S1) M. Tehseen 2016 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2015-Fall-Sessional2-Tehseen-Q1",
+    "course": "EE2003",
+    "teacher": "M. Tehseen",
+    "exam_type": "Sessional 2",
+    "year": 2015,
+    "question_no": "1",
+    "text": "a. Write a program that generates a random integer and sort out whether it is prime or not by using user defined procedure.",
+    "marks": 10,
+    "topic": "Procedures",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Tehseen/Sessional2/Sessional 2 M. Tehseen 2015 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2015-Fall-Sessional2-Tehseen-Q2",
+    "course": "EE2003",
+    "teacher": "M. Tehseen",
+    "exam_type": "Sessional 2",
+    "year": 2015,
+    "question_no": "2",
+    "text": "a. Implement the following C++ code without using .if and .while directive. [6]\na = 1;\nsum = 0;\nwhile(a <= 20)\n{\n    if(a%2 == 0)\n        sum = sum + 2;\n    a++;\n}\nb. What will the output of the following code. [4]\n.code\n    mov esi,OFFSET array\n    mov ecx,LENGTHOF array\nnext:\n    test WORD PTR [esi],8000h\n    pushfd\n    add esi, TYPE array\n    popfd\n    loopnz next\n    jnz quit\n    sub esi, TYPE array\nquit:",
+    "marks": 10,
+    "topic": "C++ to assembly",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Tehseen/Sessional2/Sessional 2 M. Tehseen 2015 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2015-Fall-Sessional2-Tehseen-Q3",
+    "course": "EE2003",
+    "teacher": "M. Tehseen",
+    "exam_type": "Sessional 2",
+    "year": 2015,
+    "question_no": "3",
+    "text": "a. Write a program that takes a string at runtime and convert all the characters to upper case using indexed operand with index scaling technique. [7]\nb. What will be the value in the register against the instructions. [3]\nmyDouble DWORD 87654321h\nmov al,BYTE PTR myDouble       ; AL =\nmov al,BYTE PTR [myDouble+1]   ; AL =\nmov al,BYTE PTR [myDouble+2]   ; AL =\nmov ax,WORD PTR myDouble       ; AX =\nmov ax,WORD PTR [myDouble+2]   ; AX =\nmov al,BYTE PTR [myDouble+3]   ; AL =",
+    "marks": 10,
+    "topic": "Addressing modes",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Tehseen/Sessional2/Sessional 2 M. Tehseen 2015 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2016-Fall-Sessional1-Tehseen-Q1",
+    "course": "EE2003",
+    "teacher": "M. Tehseen",
+    "exam_type": "Sessional 1",
+    "year": 2016,
+    "question_no": "1",
+    "text": "(a) Differentiate between (6)\n1. Assembler and Linker\n2. Pipelining and Super Scalar Architecture.\n3. ASCII Decimal and Decimal\n(b) What are the components of an instruction in assembly language? (4)",
+    "marks": 10,
+    "topic": "Architecture fundamentals",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Tehseen/Sessional 1 (S1)/Sessional 1 (S1) M. Tehseen 2016 Page 01.jpg",
+      "sem7/Computer Organization and Assembly Language/M. Tehseen/Sessional 1 (S1)/Sessional 1 (S1) M. Tehseen 2016 Page 03.jpg",
+      "sem7/Computer Organization and Assembly Language/M. Tehseen/Sessional 1 (S1)/Sessional 1 (S1) M. Tehseen 2016 Page 04.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "EE2003-2016-Fall-Sessional1-Tehseen-Q2",
+    "course": "EE2003",
+    "teacher": "M. Tehseen",
+    "exam_type": "Sessional 1",
+    "year": 2016,
+    "question_no": "2",
+    "text": "(a) Describe the different stages of instruction execution cycle in detail. (5)\n(b) Calculate the following. (5)\n1. Linear Address: from the 028F: 0030 segment: offset pair\n2. Size of address bus: Maximum memory up to 6GB has to be handling by the CPU.\n3. Number of segments: If we divide the 12GB memory in to 128KB segments.\n4. Two segment-offset pairs: that corresponds to the linear address [[unreadable]]",
+    "marks": 10,
+    "topic": "Memory addressing",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Tehseen/Sessional 1 (S1)/Sessional 1 (S1) M. Tehseen 2016 Page 01.jpg",
+      "sem7/Computer Organization and Assembly Language/M. Tehseen/Sessional 1 (S1)/Sessional 1 (S1) M. Tehseen 2016 Page 03.jpg",
+      "sem7/Computer Organization and Assembly Language/M. Tehseen/Sessional 1 (S1)/Sessional 1 (S1) M. Tehseen 2016 Page 04.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "EE2003-2016-Fall-Sessional1-Tehseen-Q3",
+    "course": "EE2003",
+    "teacher": "M. Tehseen",
+    "exam_type": "Sessional 1",
+    "year": 2016,
+    "question_no": "3",
+    "text": "(a) Describe the storage sizes used in assembly language in detail. (4)\n(b) Write a complete program to evaluate the following expression using SAP 1 Architecture and hand assemble it in 16 byte memory. (6)\n10 – (2 + 3) – (4 + 5) + 11",
+    "marks": 10,
+    "topic": "SAP 1",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Tehseen/Sessional 1 (S1)/Sessional 1 (S1) M. Tehseen 2016 Page 01.jpg",
+      "sem7/Computer Organization and Assembly Language/M. Tehseen/Sessional 1 (S1)/Sessional 1 (S1) M. Tehseen 2016 Page 03.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "EE2003-2019-Fall-Sessional1-Tehseen-Q1",
+    "course": "EE2003",
+    "teacher": "M. Tehseen",
+    "exam_type": "Sessional 1",
+    "year": 2019,
+    "question_no": "1",
+    "text": "(a) Do as directed.\n1. Comment why assembly language is more suitable to code real time systems. [1]\n2. Differentiate between CISC and RISC architectures. [2]\n3. In an instruction which part is always required and why. [1]\n4. Calculate linear address in real address mode from segment offset pair 0F23: 0189. [2]\n5. What should be the size of an address bus if a memory of 16 GB has to be handled. [1]\n6. How many segments of size 32 KB will be made out of 4 GB memory. [1]\n7. Comments why assembly language is more suitable for complex applications like OS. [2]",
+    "marks": 10,
+    "topic": "Architecture fundamentals",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Tehseen/Sessional 1 (S1)/Sessional 1 (S1) M. Tehseen 2019 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2019-Fall-Sessional1-Tehseen-Q2",
+    "course": "EE2003",
+    "teacher": "M. Tehseen",
+    "exam_type": "Sessional 1",
+    "year": 2019,
+    "question_no": "2",
+    "text": "(a) Explain instruction execution cycle in detail. [5]\n(b) Differentiate between. [5]\n1. Address and Data bus.\n2. Segment, Pages and Offset.",
+    "marks": 10,
+    "topic": "Instruction cycle",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Tehseen/Sessional 1 (S1)/Sessional 1 (S1) M. Tehseen 2019 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2019-Fall-Sessional1-Tehseen-Q3",
+    "course": "EE2003",
+    "teacher": "M. Tehseen",
+    "exam_type": "Sessional 1",
+    "year": 2019,
+    "question_no": "3",
+    "text": "(a) Write a complete program in protected mode to evaluate given expression. (5)\n2 + 3 * 4 – (6 mod 4 - 3)\n(b) Write a complete program to evaluate the following expression using SAP 1 Architecture and hand assemble it in 16 byte memory. (5)\nA – ( F + 3 ) – ( 2 + 5 ) + C",
+    "marks": 10,
+    "topic": "SAP 1",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Tehseen/Sessional 1 (S1)/Sessional 1 (S1) M. Tehseen 2019 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2018-Fall-Final-Tehseen-Q1",
+    "course": "EE2003",
+    "teacher": "M. Tehseen",
+    "exam_type": "Final",
+    "year": 2018,
+    "question_no": "1",
+    "text": "(A) Write a program that will take 20 numbers in an array at run time and calculate the sum of odd numbers. Use indexed operand with index scaling method to access the elements of array. [6]\n(B) Considering the following sequence of statements write down the status of zero, carry, sign and overflow flags. [4]\nMOV ax, 00FFh\nADD al, 1\nADD ah, 1\nMOV al, -127\nSUB al, 2\nNEG al",
+    "marks": 10,
+    "topic": "Arrays and flags",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Tehseen/Finals/Final M. Tehseen 2018 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2018-Fall-Final-Tehseen-Q2",
+    "course": "EE2003",
+    "teacher": "M. Tehseen",
+    "exam_type": "Final",
+    "year": 2018,
+    "question_no": "2",
+    "text": "(A) What will be the output of the following code? [4]\n.data\n    buffer BYTE 32 DUP(0), 0\n.code\n    MOV ecx, 0\n    MOV esi, OFFSET buffer\nL1: SHL eax, 1\n    MOV BYTE PTR [esi], '0'\n    JNC L2\n    MOV BYTE PTR [esi], '1'\nL2: INC esi\n    INC ecx\n    CMP ecx, 32\n    JBE L1\n(B) Translate the following C++ code in assembly without using any directive. [6]\nvoid main(void){\n    int array[4][5];\n    int r, c;\n    for(r=0; r<4; r++)\n        for([[unreadable]]=0; [[unreadable]]<5; [[unreadable]]++){\n            cout<<\"Enter Number:\" ;\n            cin>>array[r][c];\n}",
+    "marks": 10,
+    "topic": "C++ to assembly",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Tehseen/Finals/Final M. Tehseen 2018 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "EE2003-2018-Fall-Final-Tehseen-Q3",
+    "course": "EE2003",
+    "teacher": "M. Tehseen",
+    "exam_type": "Final",
+    "year": 2018,
+    "question_no": "3",
+    "text": "(A) Calculate the sum of first ten integers, with the help of recursion. Using stack frame method. [5]\n(B) Make a structure student to store the age, gender name (up to 10 characters) and address (up to 10 characters) of a student. Write a function that will take input in passed object at run time, object should be passed by reference. [5]",
+    "marks": 10,
+    "topic": "Stack and subroutines",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Tehseen/Finals/Final M. Tehseen 2018 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2018-Fall-Final-Tehseen-Q4",
+    "course": "EE2003",
+    "teacher": "M. Tehseen",
+    "exam_type": "Final",
+    "year": 2018,
+    "question_no": "4",
+    "text": "(A) What will be the value in the register against the instructions? [5]\nmyDouble DWORD 12340h, 00340012h, 56789123h, 78563040h\nXOR eax, eax\nMOV eax, WORD PTR myDouble         ; EAX =\nMOV al, BYTE PTR [myDouble+6]      ; AL =\nMOV ax, WORD PTR [myDouble+7]      ; AL =\nMOV eax, DWORD PTR [myDouble+3]    ; EAX =\nMOV ax, WORD PTR [myDouble+12]     ; AX =\n(B) Consider the following function call, write complete code of the AddSub procedure to add argument 1 to 2 and subtract argument 3 from it. Any directives and leave statement should not be used. [5]\nPUSH 10h    ; argument 1\nPUSH 20h    ; argument 2\nPUSH 05h    ; argument 3\nCALL Add Sub",
+    "marks": 10,
+    "topic": "Register tracing",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Tehseen/Finals/Final M. Tehseen 2018 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "EE2003-2018-Fall-Final-Tehseen-Q5",
+    "course": "EE2003",
+    "teacher": "M. Tehseen",
+    "exam_type": "Final",
+    "year": 2018,
+    "question_no": "5",
+    "text": "(A) Write a code to evaluate the following expression using signed 32-bit integers. Do not modify any variables other than RES. [4]\nRES = (X * 8) / (Y – 2) + Z / (7 mod 3)\n(B) Considering the given code what will be the status of the stack frame when CalcSum procedure is invoked. [6]\nCalcSum PROC USES eax ebx, var1: BYTE, var2: WORD\n    LOCAL num1: WORD, num2: DWORD\n    mov al, var1\n    mov bx, var2\n    add ebx, eax\n    mov num1, bx\n    sub ebx, eax\n    mov num2, ebx\n    ret\nCalcSum ENDP",
+    "marks": 10,
+    "topic": "Stack and subroutines",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Tehseen/Finals/Final M. Tehseen 2018 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false,
+    "figure": "data/figures/EE2003-2018-Fall-Final-Tehseen-Q5.png"
+  },
+  {
+    "id": "EE2003-2019-Fall-Final-Tehseen-Q1",
+    "course": "EE2003",
+    "teacher": "M. Tehseen",
+    "exam_type": "Final",
+    "year": 2019,
+    "question_no": "1",
+    "text": "(a) Considering the given code what will be the status of the stack frame when CalcSum procedure is invoked and highlighted statement is executing. (5)\nCalcSum PROC USES eax ebx, var1: BYTE, var2: WORD\n    LOCAL num1: WORD, num2: DWORD\n    mov al, var1\n    mov bx, var2\n    add ebx, eax\n    mov num1, bx\n    sub ebx, eax\n    mov num2, ebx\n    ret\nCalcSum ENDP\n(b) Consider the following function call, write complete code of the AddSub procedure to add argument 1 to 2 and subtract argument 3 from it. Leave statement should not be used. (5)\nPUSH 10   ; argument 3\nPUSH 20   ; argument 2\nPUSH 5    ; argument 1\nCALL Add Sub",
+    "marks": 10,
+    "topic": "Stack and subroutines",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Unknowns/COAL 199 coal-18-F1.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true,
+    "review_note": "The printed highlight is on mov num1,bx. The blank stack diagram starts at 1000."
+  },
+  {
+    "id": "EE2003-2019-Fall-Final-Tehseen-Q2",
+    "course": "EE2003",
+    "teacher": "M. Tehseen",
+    "exam_type": "Final",
+    "year": 2019,
+    "question_no": "2",
+    "text": "(a) Write a code to evaluate the following expression using signed 32-bit integers. Do not modify any variables other than RES. Consider X = 5, Y = 2 and Z = 9. (5)\nRES = (X * 5) / (Y – 4) + Z / (7 mod 3)\n(b) What will be the value in the register against the instructions? (5)\nmyDouble DWORD 81234567h, 123412h, 432156h, 756304h\nXOR eax, eax\nMOV eax, WORD PTR myDouble         ; EAX =\nMOV al, BYTE PTR [myDouble+6]      ; AL =\nMOV ax, WORD PTR [myDouble+7]      ; AL =\nMOV eax, DWORD PTR [myDouble+3]    ; EAX =\nMOV ax, WORD PTR [myDouble+12]     ; AX =",
+    "marks": 10,
+    "topic": "Register tracing",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Unknowns/COAL 199 coal-18-F1.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "EE2003-2019-Fall-Final-Tehseen-Q3",
+    "course": "EE2003",
+    "teacher": "M. Tehseen",
+    "exam_type": "Final",
+    "year": 2019,
+    "question_no": "3",
+    "text": "(a) Write a procedure Sum_Rec that will take a number (N) as an argument and will calculate the sum of numbers from (N) to (0) using recursion. (5)\n(b) Make a procedure that will take a number (N) as an argument and then display whether it is a prime number or not, use stack frame method and only directives allowed are PROC and ENDP. (5)",
+    "marks": 10,
+    "topic": "Stack and subroutines",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Unknowns/COAL 199 coal-18-F1.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2019-Fall-Final-Tehseen-Q4",
+    "course": "EE2003",
+    "teacher": "M. Tehseen",
+    "exam_type": "Final",
+    "year": 2019,
+    "question_no": "4",
+    "text": "(a) Implement the following C++ code in assembly language without using any directives. (6)\nvoid selectSort (int arr[], int n)\n{\n    int pos_min,temp;\n    for (int i=0; i < n-1; i++)\n    {\n        pos_min = i;\n        for (int j=i+1; j < n; j++)\n        {\n            if (arr[j] < arr[pos_min])\n                pos_min=j;\n        }\n        if (pos_min != i)\n        {\n            temp = arr[i];\n            arr[i] = arr[pos_min];\n            arr[pos_min] = temp;\n        }\n    }\n}\n(b) What will be the output of the following code. (4)\nFunc1 PROC USES eax esi, pString: PTR BYTE\n    mov esi, pString\nL1: mov al, [esi]\n    cmp al, 0\n    je L3\n    cmp al, 01100001b\n    jb L2\n    cmp al, 01111010b\n    ja L2\n    and BYTE PTR [esi], 11011111b\nL2: inc esi\n    jmp L1\nL3: ret\nFunc1 ENDP",
+    "marks": 10,
+    "topic": "C++ to assembly",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Unknowns/COAL 200 coal-18-F2.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2019-Fall-Final-Tehseen-Q5",
+    "course": "EE2003",
+    "teacher": "M. Tehseen",
+    "exam_type": "Final",
+    "year": 2019,
+    "question_no": "5",
+    "text": "(a) Write a program to take 10 numbers randomly and out of it calculate the sum of odd numbers without using the DIV instruction and MOD operator. (6)\n(b) Write down the effect of each instruction on the flags mentioned against them. (4)\nmov ax, 00FFh\nadd al, 2   SF= ZF= CF= OF=\nneg al      SF= ZF= CF= OF=\nsub al, 1   SF= ZF= CF= OF=\nadd al, 2   SF= ZF= CF= OF=",
+    "marks": 10,
+    "topic": "Flags",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Unknowns/COAL 200 coal-18-F2.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2018-Fall-Midterm-Tehseen-Q1",
+    "course": "EE2003",
+    "teacher": "M. Tehseen",
+    "exam_type": "Midterm",
+    "year": 2018,
+    "question_no": "1",
+    "text": "(a) Describe the different stages of instruction execution cycle in detail. [5]\n(b) Write a complete program to evaluate the following expression using SAP 1 Architecture and hand assemble it in binary form in 16 byte memory. Considering data segment is starting at offset 0Ah. [5]\n10 – (2 + 3) – (4 + 5) + 11",
+    "marks": 10,
+    "topic": "SAP 1",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Unknowns/COAL 205 COALMid1.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2018-Fall-Midterm-Tehseen-Q2",
+    "course": "EE2003",
+    "teacher": "M. Tehseen",
+    "exam_type": "Midterm",
+    "year": 2018,
+    "question_no": "2",
+    "text": "(a) Do as directed.\n1. Comment how assembly language is more suitable for real time systems. [1]\n2. Differentiate between Debugger and Assembler. [2]\n3. Comment why IP register is a specific purpose register. [1]\n4. In an instruction which part is always required and why. [1]\n5. Calculate linear address from the given segment offset pair 0F10: 0189. [1]\n6. What should be the size of an address bus if a memory of 12 GB is to be handle. [1]\n7. How many segments of size 128 KB will be made out of 4 GB memory. [1]\n8. Comments why assembly language is more suitable for complex applications like OS. [2]",
+    "marks": 10,
+    "topic": "Architecture fundamentals",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Unknowns/COAL 205 COALMid1.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2018-Fall-Midterm-Tehseen-Q3",
+    "course": "EE2003",
+    "teacher": "M. Tehseen",
+    "exam_type": "Midterm",
+    "year": 2018,
+    "question_no": "3",
+    "text": "(a) Write down the effect of each instruction on the flags mentioned against them. [5]\nmov ax, 00FFh\nadd al, 1   SF= ZF= CF= OF=\nsub al, 1   SF= ZF= CF= OF=\nadd ah, 1   SF= ZF= CF= OF=\nmov bh, 6Ch\nadd bh, 95h SF= ZF= CF= OF=\nmov al, -128\nneg al      SF= ZF= CF= OF=\n(b) Identify the errors in the given code and write reason of the error. [3]\n.data\n    source BYTE \"This is the source string\", 0\n    target WORD 10 DUP(0)\n.code\n    mov al, [source + 1]\n    add al, [target + 0]\n    mov cs, [target + 1]\n    sub ax, [target + 3]\n    mov ds, source\n    mov [target], [target+8]\n(c) Differentiate between pipelined and super scalar architectures. [2]",
+    "marks": 10,
+    "topic": "Flags",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Unknowns/COAL 205 COALMid1.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2018-Fall-Midterm-Tehseen-Q4",
+    "course": "EE2003",
+    "teacher": "M. Tehseen",
+    "exam_type": "Midterm",
+    "year": 2018,
+    "question_no": "4",
+    "text": "(a) Considering the array given below make memory structure to elaborate how it will stored in memory. Start memory offsets from 0210h. [5]\ntemp SDWORD 10h, 20h, 30h, 123456h, 12345678h, 8765h\n(b) Write a program to demonstrate the use of Symbolic Constants using Equal Sign, EQU and TEXTEQU directives. [5]",
+    "marks": 10,
+    "topic": "Memory layout",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Unknowns/COAL 206 COALMid2.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "EE2003-2018-Fall-Midterm-Tehseen-Q5",
+    "course": "EE2003",
+    "teacher": "M. Tehseen",
+    "exam_type": "Midterm",
+    "year": 2018,
+    "question_no": "5",
+    "text": "(a) Write a complete code to make an array of type word containing 5 elements and initialize them to 10h, 20h, 30h, 40h, 50h. Finally change the values to 50h, 30h, 40h, 10h, 20h inside an array. The code should be executed in real address mode. [5]\n(b) Write a complete program to calculate the sum of given array. [5]\nArray1 WORD 34h, 5678h, 8756h, 4321h",
+    "marks": 10,
+    "topic": "Arrays",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Unknowns/COAL 206 COALMid2.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "EE2003-2022-Jan-Final-Fatima-Q1",
+    "course": "EE2003",
+    "teacher": "Ms Safia Fatima",
+    "exam_type": "Final (Fall 2021)",
+    "year": 2022,
+    "question_no": "1",
+    "text": "[Marks: 3+3+3+5+3+4+2+2=25]\nA. What will be the final value of EAX, ECX, and EBX?\nmov eax, 0\nmov ecx, 5\nmov ebx, 100\nL1:\n    mov eax,1\n    mov edx,ecx\n    mov ecx, 2\nL2:\n    add eax, 2\n    sub ebx, eax\nloop L2\nmov ecx,edx\nloop L1\nEAX=     EBX=     ECX=\nB. Define platform independence with an example\nC. What is pipelining? When discussing Complex Instruction Set Computer (CISC) Architecture, [[unreadable]] problem might occur? Explain the problem using scenario.\nD. Differentiate between Complex Instruction Set Computer (CISC) Architecture and Reduce Instruction Set Computer (RISC) Architecture\nE. Differentiate between Simulator and Emulator\n[[unreadable]] [[predicted: Consider | high]] the following data in RAM (intel architecture). After the execution of the instruction, what will be the value in AX register? Justify your answer. [Marks 2+2=4]\n011C\n...  05 00 1E 00\n...  BB 14 02 FA\n...  B6 00 43 54\n010D 05 00 1E 00\n0108 BB 14 02 FA\n0104 0A 00 30 45\n0100 05 00 1E 00\nmov ax, [num1]    Assume num1 is referring to address 0100\nmov ah, [num2+2]  Assume num2 is referring to address 0104\nG. What is a flag? Give an example of carry and zero flag. Which instruction affects them? Name any two.\nH. Differentiate between a physical address and a logical address?",
+    "marks": 25,
+    "topic": "Architecture fundamentals",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Ms. Safia Fatima/Finals/Final Ms. Safia Fatima 2022 (Fall 2021) Page 01.jpg",
+      "sem7/Computer Organization and Assembly Language/Ms. Safia Fatima/Finals/Final Ms. Safia Fatima 2022 (Fall 2021) Page 02.jpg",
+      "sem7/Computer Organization and Assembly Language/Ms. Safia Fatima/Finals/Final Ms. Safia Fatima 2022 (Fall 2021) Page 03.jpg"
+    ],
+    "has_prediction": true,
+    "needs_review": true
+  },
+  {
+    "id": "EE2003-2022-Jan-Final-Fatima-Q2",
+    "course": "EE2003",
+    "teacher": "Ms Safia Fatima",
+    "exam_type": "Final (Fall 2021)",
+    "year": 2022,
+    "question_no": "2",
+    "text": "Consider the formula\n(x+y+z)² / 3\nIf you analyze it, you will notice that there are three main operations that are being performed (in order):\ni. The sum of x, y and z is being calculated.\nii. The result of step i is being squared.\niii. The sum is divided by 3.\nWrite a 32-bit (nasm) program to create a procedure named sum, square and divide for step i, ii and iii respectively. Write another procedure that will solve the formula given above with the help of the sum, square and divide procedure. The x, y and z values must be passed to the procedure(s) using parameters where necessary. Call this procedure in your main program and print the result on console",
+    "marks": null,
+    "topic": "Procedures",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Ms. Safia Fatima/Finals/Final Ms. Safia Fatima 2022 (Fall 2021) Page 04.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "EE2003-2022-Jan-Final-Fatima-Q3",
+    "course": "EE2003",
+    "teacher": "Ms Safia Fatima",
+    "exam_type": "Final (Fall 2021)",
+    "year": 2022,
+    "question_no": "3",
+    "text": "Write a 16-bit (nasm) program to create a subroutine “Determinant “which will compute the determinant of a square matrix. Remember, we don’t have 2D arrays in Assembly language to deal with matrix so we are going to consider 1D array as 2D array.\nTo deal 1D array as 2D array there is a specific logic to calculate the indexes of 2D array so you have to propose that logic/formula and accordingly calculate indexes and calculate the determinant of the matrix. Your subroutine takes matrix as a parameter and return the determinant\nCall the subroutine from the main and display the result on console\nMartix1: 3,8,4,4\nOutput: 4\n|A| = |a b; c d| = ad − bc",
+    "marks": 10,
+    "topic": "Arrays",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Ms. Safia Fatima/Finals/Final Ms. Safia Fatima 2022 (Fall 2021) Page 05.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2022-Jan-Final-Fatima-Q4",
+    "course": "EE2003",
+    "teacher": "Ms Safia Fatima",
+    "exam_type": "Final (Fall 2021)",
+    "year": 2022,
+    "question_no": "4",
+    "text": "[[predicted: Write | high]] a 16-bit (nasm) program to create a subroutine that takes one parameter and return 1 if a passed parameter is armstrong number else return 0.\nArmstrong number:\nArmstrong number is a number that is equal to the sum of cubes of its digits.\nFor example, 0, 1, 153, 370, 371 and 407 are the Armstrong numbers. Let's try to understand why 153 is an Armstrong number.\n153 = (1*1*1)+(5*5*5)+(3*3*3)\nwhere:\n(1*1*1)=1\n(5*5*5)=125\n(3*3*3)=27\nSo:\n1+125+27=153",
+    "marks": 5,
+    "topic": "Subroutines",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Ms. Safia Fatima/Finals/Final Ms. Safia Fatima 2022 (Fall 2021) Page 07.jpg"
+    ],
+    "has_prediction": true,
+    "needs_review": true
+  },
+  {
+    "id": "EE2003-2024-Spring-S2-Abbasi-Q1",
+    "course": "EE2003",
+    "teacher": "Dr. M. Usman Abbasi",
+    "exam_type": "Sessional 2",
+    "year": 2024,
+    "question_no": "1",
+    "text": "Show the execution of the following code with respect to the zero flag (ZF).\n[org 0x0100]\n    mov ax, 0\n    mov bx, 0\nouterloop:\n    add ax, [num1 + bx]\n    add bx, 2\n    cmp bx, 20\n    jne outerloop\nmov [result], ax\nmov ax, 0x4c00\nint 0x21\nnum1: dw 10, 20, 30, 40, 50, 10, 20, 30, 40, 50\nresult: dw 0",
+    "marks": 10,
+    "topic": "Flags",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Usman Abbasi/Sessional2/Facebook Sessional 2 M. Usman Abbasi 2024 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2024-Spring-S2-Abbasi-Q2",
+    "course": "EE2003",
+    "teacher": "Dr. M. Usman Abbasi",
+    "exam_type": "Sessional 2",
+    "year": 2024,
+    "question_no": "2",
+    "text": "If an instruction takes 1 machine cycle to execute an Assembly Instruction, what will be the time taken by the following delay subroutine?\n1 machine cycle = 1 nano – second\nQDELAY:\n    MOV AX, 25\nD1: MOV BX, 20\nD2: MOV CX, 15\nD3: DEC CX\n    JNZ D3\n    DEC BX\n    JNZ D2\n    DEC AX\n    JNZ D1\n    RET",
+    "marks": 10,
+    "topic": "Delay loops",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Usman Abbasi/Sessional2/Facebook Sessional 2 M. Usman Abbasi 2024 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2024-Spring-S2-Abbasi-Q3",
+    "course": "EE2003",
+    "teacher": "Dr. M. Usman Abbasi",
+    "exam_type": "Sessional 2",
+    "year": 2024,
+    "question_no": "3",
+    "text": "Generate an Assembly language code to do the sorting (descending) of the following data:\n100, 140, 200, 20, 80, 160, 60, 40, 180, 120",
+    "marks": 10,
+    "topic": "Sorting",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Usman Abbasi/Sessional2/Facebook Sessional 2 M. Usman Abbasi 2024 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2024-Fall-Final-Abbasi-Q1",
+    "course": "EE2003",
+    "teacher": "Dr. M. Usman Abbasi",
+    "exam_type": "Final",
+    "year": 2024,
+    "question_no": "1",
+    "text": "What will be the value at num1+6 address after the execution of the following code?\n[org 0x0100]\nmov al, [num1+1]\nmov [num1+6], al\nmov al, [num1+3]\nadd [num1+6], al\nmov al, [num1+5]\nadd [num1+6], al\nmov ax, 0x4c00\nint 0x21\nnum1: dw [[unreadable]]",
+    "marks": 10,
+    "topic": "Register tracing",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Usman Abbasi/Finals/Facebook Final Exam M. Usman Abbasi 2024 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "EE2003-2024-Fall-Final-Abbasi-Q2",
+    "course": "EE2003",
+    "teacher": "Dr. M. Usman Abbasi",
+    "exam_type": "Final",
+    "year": 2024,
+    "question_no": "2",
+    "text": "a) How many address lines would be required to address 512GB memory if each memory slot is 16 bits?\nb) How many data lines would be required? [Marks: 8+2]",
+    "marks": 10,
+    "topic": "Memory addressing",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Usman Abbasi/Finals/Facebook Final Exam M. Usman Abbasi 2024 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2024-Fall-Final-Abbasi-Q3",
+    "course": "EE2003",
+    "teacher": "Dr. M. Usman Abbasi",
+    "exam_type": "Final",
+    "year": 2024,
+    "question_no": "3",
+    "text": "Suppose the Stack Segment (SS) and Code Segment (CS) both have addresses 0xF100 initially and we need to initialise the stack at the last address of the physical memory. [Marks: 6+4]\na) What will be the physical address if the following concatenation is made: [SS: F000]\nb) What should be added with SS to generate the exact last address of 1MB memory?",
+    "marks": 10,
+    "topic": "Memory addressing",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Usman Abbasi/Finals/Facebook Final Exam M. Usman Abbasi 2024 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "EE2003-2024-Fall-Final-Abbasi-Q4",
+    "course": "EE2003",
+    "teacher": "Dr. M. Usman Abbasi",
+    "exam_type": "Final",
+    "year": 2024,
+    "question_no": "4",
+    "text": "What will the total delay the DELAY subroutine produce if the clock frequency is 2GHz? Machine cycle(s) taken by each instruction are: [Marks: 8+2]\nLDI: One Machine cycle; DEC: Two Machine cycles; BRNE: Four Machine cycles\nDELAY:\n        LDI R16, 0xFF\nAGAIN3: LDI R17, 0xFF\nAGAIN2: LDI R18, 0x5\nAGAIN1: DEC R18\n        BRNE AGAIN1\n        DEC R17\n        BRNE AGAIN2\n        DEC R16\n        BRNE AGAIN3\n        RET",
+    "marks": 10,
+    "topic": "Delay loops",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Usman Abbasi/Finals/Facebook Final Exam M. Usman Abbasi 2024 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "EE2003-2024-Fall-Final-Abbasi-Q5",
+    "course": "EE2003",
+    "teacher": "Dr. M. Usman Abbasi",
+    "exam_type": "Final",
+    "year": 2024,
+    "question_no": "5",
+    "text": "a) Produce an Assembly code to interface the following 7-Segment that displays a down counter from 9 to 0.\nb) Do you think the delay used in Q4 would be enough for a human to view each digit of the counter properly? Just a one-liner answer is needed here. [Marks: 3+2]",
+    "marks": 5,
+    "topic": "Seven-segment display",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Usman Abbasi/Finals/Facebook Final Exam M. Usman Abbasi 2024 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true,
+    "figure": "data/figures/EE2003-2024-Fall-Final-Abbasi-Q5.png"
+  },
+  {
+    "id": "EE2003-2024-Fall-Final-Abbasi-Q6",
+    "course": "EE2003",
+    "teacher": "Dr. M. Usman Abbasi",
+    "exam_type": "Final",
+    "year": 2024,
+    "question_no": "6",
+    "text": "a) If the screen size is 100*40 and the starting address is b8000, what will be the address of the last cell of the screen?\nb) Suppose you are developing a game and for that, you are required to draw the boundary of a screen for a snake. Produce an Assembly code to draw the boundary for the screen size mentioned in part (a). Assume the following ASCII values that are needed for the boundary:\nTo fill the first column of cell: 62; To fill the last column of cell: 63\nTo fill the top row of cell: 64; To fill the bottom row of cell: 65\nNote: You may ignore if the filling of column and row are both needed in a cell. There are 4 such cells (corners) in the whole screen.",
+    "marks": 10,
+    "topic": "Display memory",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Usman Abbasi/Finals/Facebook Final Exam M. Usman Abbasi 2024 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "EE2003-2021-Fall-S1-Fatima-Q1",
+    "course": "EE2003",
+    "teacher": "Ms Safia Fatima",
+    "exam_type": "Sessional 1",
+    "year": 2021,
+    "question_no": "1",
+    "text": "1. Consider CPU have done its computation and wants to write the result on RAM. Explain how this can be achieved? [Marks: 3]\n2. What are caches? What is the purpose of it? The architecture we have discussed in class “Intel Core i7 Processor”, had multiple caches, why? [Marks: 3]\n3. What is a flag? What is its purpose? Give an example of sign and overflow flag. Which instruction affects them? Name any two. [Marks: 3]\n4. Differentiate between a physical address and a logical address? How a physical address is computed. Explain your answer with an example and a diagram. Do mention the assumed values of CS and DS registers. [Marks: 5]",
+    "marks": 14,
+    "topic": "Architecture fundamentals",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Ms. Safia Fatima/Sessional 1 (S1)/Sessional 1 (S1) Ms. Safia Fatima 2021 Page 01.jpg",
+      "sem7/Computer Organization and Assembly Language/Ms. Safia Fatima/Sessional 1 (S1)/Sessional 1 (S1) Ms. Safia Fatima 2021 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2021-Fall-S1-Fatima-Q2",
+    "course": "EE2003",
+    "teacher": "Ms Safia Fatima",
+    "exam_type": "Sessional 1",
+    "year": 2021,
+    "question_no": "2",
+    "text": "1. Consider the following data in RAM (intel architecture). After the execution of the instruction, what will be the value in AX register? Justify your answer.\n011C\n...\n...  86 89 A3 BB\n...  B6 00 43 54\n010D 0A 00 30 45\n0108 BB 14 02 FA\n0104 05 00 1E 00\n0100 B8 0A 00 90\nmov ax, 10 [Marks: 2]\nmov ax, [num1]    Assume num1 is referring to address 0104 [Marks: 2]\nmov ah, [num1+2] [Marks: 2]\n2. Consider the following data for the next several questions:\nVal1: dw 5\nval2: dw 8\nval3: dw 10\nval4: dw 15\na. Write an instruction that increments val1. [Marks: 2]\nb. Write an instruction that subtracts val3 from ax. [Marks: 2]\nc. Write one or more instructions that subtract val4 from val2. [Marks: 3]\nd. If val2 is incremented by 1 using the ADD instruction, and then compared with val3, what will be the values of the Carry, Sign flags and Zero flag? [Marks: 3]\ne. Implement the following expression in assembly language: AX = (-val2 + BX) - val4. [Marks: 4]",
+    "marks": 20,
+    "topic": "Register tracing",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Ms. Safia Fatima/Sessional 1 (S1)/Sessional 1 (S1) Ms. Safia Fatima 2021 Page 02.jpg",
+      "sem7/Computer Organization and Assembly Language/Ms. Safia Fatima/Sessional 1 (S1)/Sessional 1 (S1) Ms. Safia Fatima 2021 Page 03.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2021-Fall-S1-Fatima-Q3",
+    "course": "EE2003",
+    "teacher": "Ms Safia Fatima",
+    "exam_type": "Sessional 1",
+    "year": 2021,
+    "question_no": "3",
+    "text": "a. Consider the following data 5, 10, 8, 6, 11, 20. Use a loop to iterate over all the data and if the values are less than 12 then add the values in the variable named “less” else add the values in the variable named “greater”. You are required to write assembly language code for this. [Marks: 10]\nb. Convert the following code in assembly language [Marks: 6]\na=0\nb=200\nc=30\nwhile (a! =b)\n{\n    if(a<100)\n    {\n        a=c+10\n    }\n    elseif (a==100)\n    {\n        break;\n    }\n    else\n    {\n        a+=10\n    }\n}",
+    "marks": 16,
+    "topic": "Loops and branching",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Ms. Safia Fatima/Sessional 1 (S1)/Sessional 1 (S1) Ms. Safia Fatima 2021 Page 04.jpg",
+      "sem7/Computer Organization and Assembly Language/Ms. Safia Fatima/Sessional 1 (S1)/Sessional 1 (S1) Ms. Safia Fatima 2021 Page 05.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2021-Fall-S2-Fatima-Q1",
+    "course": "EE2003",
+    "teacher": "Ms Safia Fatima",
+    "exam_type": "Sessional 2",
+    "year": 2021,
+    "question_no": "1",
+    "text": "1. Replace the following valid instruction with a single instruction that has the same effect.\ndec cx\njnz L3\n[Marks:01]\n\nsub sp, 2\nmov [ss:sp], ax\n[Marks:01]\n\npop ip\n[Marks:01]",
+    "marks": 3,
+    "topic": "Instruction equivalence",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Ms. Safia Fatima/Sessional2/Sessional 2 Ms. Safia Fatima 2021 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2021-Fall-S2-Fatima-Q2",
+    "course": "EE2003",
+    "teacher": "Ms Safia Fatima",
+    "exam_type": "Sessional 2",
+    "year": 2021,
+    "question_no": "2",
+    "text": "What will be the final value of EAX, ECX, and EBX ?\nmov eax, 0\nmov ecx, 5\nmov ebx, 100\nL1:\n    mov eax,1\n    mov ecx, 2\nL2:\n    add eax, 2\n    sub ebx, eax\nloop L2\nloop L1\nEAX=    EBX=    ECX=",
+    "marks": 3,
+    "topic": "Register tracing",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Ms. Safia Fatima/Sessional2/Sessional 2 Ms. Safia Fatima 2021 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2021-Fall-S2-Fatima-Q3",
+    "course": "EE2003",
+    "teacher": "Ms Safia Fatima",
+    "exam_type": "Sessional 2",
+    "year": 2021,
+    "question_no": "3",
+    "text": "Write a subroutine/ function that takes a string as a parameter. Your subroutine/ function will reverse the string\nFor example, string: db “cat”\nAfter the execution of the function the string will be “tac”",
+    "marks": null,
+    "topic": "Strings",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Ms. Safia Fatima/Sessional2/Sessional 2 Ms. Safia Fatima 2021 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "EE2003-2021-Fall-S2-Fatima-Q4",
+    "course": "EE2003",
+    "teacher": "Ms Safia Fatima",
+    "exam_type": "Sessional 2",
+    "year": 2021,
+    "question_no": "4",
+    "text": "Write a 16-bit program in NASM that contains two functions/sub-routines.\n1. A functions/sub-routine named “Printnum” that takes a number as a parameter and print it on screen.\n2. A functions/sub-routine named “sum_odd” that takes array and the length of the array as parameters. Your function should find the odd numbers from the passed array and store its sum in a local variable. This function also calls another functions/sub-routine you defined earlier that is “Printnum” and passes the local variable that holds the sum to this function as parameter that will print the sum of odd numbers on a screen/console.\nAssume the data is: 2, 3,4 ,5 6, 4 ,5 ,6 ,7 ,8, 0 ,8\nWrite a 16-bit program in nasm that calls the function sum_odd",
+    "marks": 12,
+    "topic": "Subroutines",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Ms. Safia Fatima/Sessional2/Sessional 2 Ms. Safia Fatima 2021 Page 03.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "EE2003-Unknown-Quiz1-Undated-Q1",
+    "course": "EE2003",
+    "teacher": "Unknown",
+    "exam_type": "Quiz 1",
+    "year": "Unknown",
+    "question_no": "1",
+    "text": "Write down the values of the Carry, Sign, Zero, and Overflow flags after each instruction has executed:\na. mov ax, 7FF0h\nb. add al, 10h\nc. add ah, 1\nd. add ax, 2\ne. sub al, -130\nf. neg al\n    CF SF ZF OF\na\nb\nc\nd\ne\nf",
+    "marks": null,
+    "topic": "Flags",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Tehseen/Sessional2/Sessional 2 M. Tehseen 2015 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "EE2003-Unknown-Quiz1-Undated-Q2",
+    "course": "EE2003",
+    "teacher": "Unknown",
+    "exam_type": "Quiz 1",
+    "year": "Unknown",
+    "question_no": "2",
+    "text": "What will be the final value of EAX, ECX and EBX in this example?\n    mov eax,0\n    mov ecx,10\nL1: mov eax,3\n    mov ecx,5\nL2: add eax,5\n    loop L2\n    loop L1",
+    "marks": null,
+    "topic": "Register tracing",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Tehseen/Sessional2/Sessional 2 M. Tehseen 2015 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "EE2003-Unknown-Quiz1-Undated-Q3",
+    "course": "EE2003",
+    "teacher": "Unknown",
+    "exam_type": "Quiz 1",
+    "year": "Unknown",
+    "question_no": "3",
+    "text": "Write a code to evaluate the given expression by using proper variables.\nEAX = -10 + (55 – 12) – (67 + 1)",
+    "marks": null,
+    "topic": "Arithmetic",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/M. Tehseen/Sessional2/Sessional 2 M. Tehseen 2015 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "EE2003-2022-Fall-Final-Samin-Q1",
+    "course": "EE2003",
+    "teacher": "Omar Bin Samin",
+    "exam_type": "Final",
+    "year": 2022,
+    "question_no": "1",
+    "text": "Print ‘0’ (ASCII: 0x30) on video/ display memory using string instruction STOS?",
+    "marks": 5,
+    "topic": "Display memory",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Omar Bin Samin/Finals/Final Omar Bin Samin 2022 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "EE2003-2022-Fall-Final-Samin-Q2",
+    "course": "EE2003",
+    "teacher": "Omar Bin Samin",
+    "exam_type": "Final",
+    "year": 2022,
+    "question_no": "2",
+    "text": "If algorithm for PUSHA is:\nPUSH AX\nPUSH CX\nPUSH DX\nPUSH BX\nPUSH SP\nPUSH BP\nPUSH SI\nPUSH DI\nThen, write down the algorithm for POPA?",
+    "marks": 4,
+    "topic": "Stack and subroutines",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Omar Bin Samin/Finals/Final Omar Bin Samin 2022 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2022-Fall-Final-Samin-Q3",
+    "course": "EE2003",
+    "teacher": "Omar Bin Samin",
+    "exam_type": "Final",
+    "year": 2022,
+    "question_no": "3",
+    "text": "a. A machine instruction executes in 6 steps .i.e. FI, DI, CO, FO, EI and WO where steps FI and DI take 4 seconds each, CO and FO takes 7 seconds each, EI takes 9 seconds and WO takes 8 seconds. There are total of 5 instructions in a process. Calculate total processing time using parallel processing.\nb. A machine instruction executes in 6 steps .i.e. FI, DI, CO, FO, EI and WO where steps FI and DI take 4 seconds each, CO and FO takes 7 seconds each, EI takes 9 seconds and WO takes 8 seconds. There are total of 5 instructions in a process. Calculate total processing time using sequential processing.\nc. A machine instruction executes in 6 steps .i.e. FI, DI, CO, FO, EI and WO where steps FI and DI take 4 seconds each, CO and FO takes 7 seconds each, EI takes 9 seconds and WO takes 8 seconds. There are total of 5 instructions in a process. Calculate total processing time using pipelined processing.\nd. A machine instruction executes in 6 steps .i.e. FI, DI, CO, FO, EI and WO where steps FI and DI take 4 seconds each, CO and FO takes 7 seconds each, EI takes 9 seconds and WO takes 8 seconds. There are total of 12 instructions (I1, I2, I3, I4, I5, I6, I7, I8, I9, I10, I11, I12) in a process. Calculate total processing time using pipelined processing where [[unreadable]] is jump instruction to I4 and I5 is a jump instruction to I11.",
+    "marks": null,
+    "topic": "Pipelining",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Omar Bin Samin/Finals/Final Omar Bin Samin 2022 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "EE2003-2022-Fall-Final-Samin-Q4",
+    "course": "EE2003",
+    "teacher": "Omar Bin Samin",
+    "exam_type": "Final",
+    "year": 2022,
+    "question_no": "4",
+    "text": "Data in AX = 0001 and Memory = 0002. Swap values of AX and Memory without utilizing stack, BX, CX and DX.",
+    "marks": 3,
+    "topic": "Register manipulation",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Omar Bin Samin/Finals/Final Omar Bin Samin 2022 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "EE2003-2022-Fall-Final-Samin-Q5",
+    "course": "EE2003",
+    "teacher": "Omar Bin Samin",
+    "exam_type": "Final",
+    "year": 2022,
+    "question_no": "5",
+    "text": "Show the values for AX and CF for the given program:\na. [org 0x100]\nmov al, 11001100b\nshl al,2\nmov ax,0x4c00\nint 0x21\nb. [org 0x100]\nmov al, 11001100b\nshr al,3\nmov ax,0x4c00\nint 0x21\nc. [org 0x100]\nmov al, 11001100b\nsal al,2\nmov ax,0x4c00\nint 0x21\nd. [org 0x100]\nmov al, 11001100b\nsar al,3\nmov ax,0x4c00\nint 0x21\ne. [org 0x100]\nmov al, 11001100b\nsal al,2\nmov ax,0x4c00\nint 0x21",
+    "marks": null,
+    "topic": "Shift instructions",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Omar Bin Samin/Finals/Final Omar Bin Samin 2022 Page 01.jpg",
+      "sem7/Computer Organization and Assembly Language/Omar Bin Samin/Finals/Final Omar Bin Samin 2022 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "EE2003-2022-Fall-Final-Samin-Q6",
+    "course": "EE2003",
+    "teacher": "Omar Bin Samin",
+    "exam_type": "Final",
+    "year": 2022,
+    "question_no": "6",
+    "text": "Show the values of AX, BX and Stack for all executable instructions.\n[org 0x100]\nmov ax,2 ;100\nmov bx,1 ;103\ncall function1 ;106\nmov ax,bx ;109\nadd ax,1 ;10B\nsub bx,1 ;10E\nshl ax,1 ;112\npop ax ;114\nmov ax,0x4C00 ;115\nint 0x21 ;118\nfunction1:\nadd ax,bx ;11A\npush 0x112 ;11C\nret ;11F",
+    "marks": 5,
+    "topic": "Stack and subroutines",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Omar Bin Samin/Finals/Final Omar Bin Samin 2022 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2022-Fall-Final-Samin-Q7",
+    "course": "EE2003",
+    "teacher": "Omar Bin Samin",
+    "exam_type": "Final",
+    "year": 2022,
+    "question_no": "7",
+    "text": "Using the given flow chart, solve the following:\n9 / 2",
+    "marks": 5,
+    "topic": "Division",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Omar Bin Samin/Finals/Final Omar Bin Samin 2022 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false,
+    "figure": "data/figures/EE2003-2022-Fall-Final-Samin-Q7.png"
   }
 ]

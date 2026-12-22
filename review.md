@@ -991,3 +991,461 @@ Mention following statements are True or False. Justify your answer by giving lo
 (iii) If a dynamic-programming problem satisfies the optimal-substructure property, then a locally optimal solution is globally optimal.
 
 ![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Fazl-e-Basit/Finals/Facebook%20Final%20Exam%20Fazl-e-Basit%202022%20Page%2007.jpg)
+
+## CS2009-2019-Spring-S1-Basit-Q1
+
+Give asymptotic upper and lower bounds for the recurrence T(n) = Θ( log(n). n² ) + T(n − 2). Assume that T(n) is constant for n ≤ 1. Make your bounds as tight as possible, and justify your answers. [2.5 + 2.5]
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Mr.%20Fazl-e-Basit/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Mr.%20Fazl-e-Basit%202019%20Page%2001.jpg)
+
+## CS2009-2019-Spring-S1-Basit-Q2
+
+Give an analysis of following program segment in Asymptotic Notation.
+a = 0;
+for (i=1; i < n; i++)
+  for (j=1; j < i * i; j++)
+    for (k=1; k < j; k++)
+    { cin>>a;
+      if ( a % 2 == 0)
+        break;
+    }
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Mr.%20Fazl-e-Basit/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Mr.%20Fazl-e-Basit%202019%20Page%2002.jpg)
+
+## CS2009-2019-Spring-S1-Basit-Q3
+
+[[predicted: Find | high]] the Asymptotic tight bounds for an algorithm having f(n) = 0.01* n.lg(n) - 2000n + 6
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Mr.%20Fazl-e-Basit/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Mr.%20Fazl-e-Basit%202019%20Page%2003.jpg)
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Qasim%20Jan%20%26%20Bilal%20Khan/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Qasim%20Jan%20%26%20Bilal%20Khan%202026%20Page%2003.jpg)
+
+## CS2009-2019-Spring-S1-Basit-Q4
+
+Use the substitution method to prove a tight asymptotic lower bound (Ω-notation) on the solution to the recurrence:
+T(n) = 7T(3n/22.5) + n²
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Mr.%20Fazl-e-Basit/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Mr.%20Fazl-e-Basit%202019%20Page%2003.jpg)
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Qasim%20Jan%20%26%20Bilal%20Khan/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Qasim%20Jan%20%26%20Bilal%20Khan%202026%20Page%2003.jpg)
+
+## CS2009-2019-Spring-S1-Basit-Q5
+
+Briefly write the Time Complexity of following f(n) and give brief reason.
+1) n² + ........................ + 9 + 4 + 1
+2) 1000 n² + 30(3ⁿ) + 30n(2ⁿ)
+3) 2¹⁰ + 3⁵
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Mr.%20Fazl-e-Basit/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Mr.%20Fazl-e-Basit%202019%20Page%2004.jpg)
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Qasim%20Jan%20%26%20Bilal%20Khan/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Qasim%20Jan%20%26%20Bilal%20Khan%202026%20Page%2004.jpg)
+
+## CS2009-2019-Spring-S1-Basit-Q6
+
+Write down the Recursive Pseudo Code for finding the Factorial of any positive integer. Write down its recurrence and finally find its time complexity.
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Mr.%20Fazl-e-Basit/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Mr.%20Fazl-e-Basit%202019%20Page%2004.jpg)
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Qasim%20Jan%20%26%20Bilal%20Khan/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Qasim%20Jan%20%26%20Bilal%20Khan%202026%20Page%2004.jpg)
+
+## EE2003-2015-Fall-Final-Tehseen-Q3
+
+Implement the following C++ code in assembly language. Without using any directives.
+For (I = 9; I >= 0; I--){
+    For (j = 0; j <= I; j++) {
+        If(Array[j] > array[j+1])
+        {
+            Swap(Array, j);
+        }
+    }
+}
+void Swap(int Arr[ ], int j)
+{
+    int temp;
+    temp = Arr[j];
+    Arr[j] = Arr[j+1];
+    Arr[j+1] = temp;
+}
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/M.%20Tehseen/Finals/Final%20M.%20Tehseen%202015%20Page%2001.jpg)
+
+## EE2003-2016-Fall-Sessional1-Tehseen-Q1
+
+(a) Differentiate between (6)
+1. Assembler and Linker
+2. Pipelining and Super Scalar Architecture.
+3. ASCII Decimal and Decimal
+(b) What are the components of an instruction in assembly language? (4)
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/M.%20Tehseen/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20M.%20Tehseen%202016%20Page%2001.jpg)
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/M.%20Tehseen/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20M.%20Tehseen%202016%20Page%2003.jpg)
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/M.%20Tehseen/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20M.%20Tehseen%202016%20Page%2004.jpg)
+
+## EE2003-2016-Fall-Sessional1-Tehseen-Q2
+
+(a) Describe the different stages of instruction execution cycle in detail. (5)
+(b) Calculate the following. (5)
+1. Linear Address: from the 028F: 0030 segment: offset pair
+2. Size of address bus: Maximum memory up to 6GB has to be handling by the CPU.
+3. Number of segments: If we divide the 12GB memory in to 128KB segments.
+4. Two segment-offset pairs: that corresponds to the linear address [[unreadable]]
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/M.%20Tehseen/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20M.%20Tehseen%202016%20Page%2001.jpg)
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/M.%20Tehseen/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20M.%20Tehseen%202016%20Page%2003.jpg)
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/M.%20Tehseen/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20M.%20Tehseen%202016%20Page%2004.jpg)
+
+## EE2003-2016-Fall-Sessional1-Tehseen-Q3
+
+(a) Describe the storage sizes used in assembly language in detail. (4)
+(b) Write a complete program to evaluate the following expression using SAP 1 Architecture and hand assemble it in 16 byte memory. (6)
+10 – (2 + 3) – (4 + 5) + 11
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/M.%20Tehseen/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20M.%20Tehseen%202016%20Page%2001.jpg)
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/M.%20Tehseen/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20M.%20Tehseen%202016%20Page%2003.jpg)
+
+## EE2003-2018-Fall-Final-Tehseen-Q2
+
+(A) What will be the output of the following code? [4]
+.data
+    buffer BYTE 32 DUP(0), 0
+.code
+    MOV ecx, 0
+    MOV esi, OFFSET buffer
+L1: SHL eax, 1
+    MOV BYTE PTR [esi], '0'
+    JNC L2
+    MOV BYTE PTR [esi], '1'
+L2: INC esi
+    INC ecx
+    CMP ecx, 32
+    JBE L1
+(B) Translate the following C++ code in assembly without using any directive. [6]
+void main(void){
+    int array[4][5];
+    int r, c;
+    for(r=0; r<4; r++)
+        for([[unreadable]]=0; [[unreadable]]<5; [[unreadable]]++){
+            cout<<"Enter Number:" ;
+            cin>>array[r][c];
+}
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/M.%20Tehseen/Finals/Final%20M.%20Tehseen%202018%20Page%2001.jpg)
+
+## EE2003-2018-Fall-Final-Tehseen-Q4
+
+(A) What will be the value in the register against the instructions? [5]
+myDouble DWORD 12340h, 00340012h, 56789123h, 78563040h
+XOR eax, eax
+MOV eax, WORD PTR myDouble         ; EAX =
+MOV al, BYTE PTR [myDouble+6]      ; AL =
+MOV ax, WORD PTR [myDouble+7]      ; AL =
+MOV eax, DWORD PTR [myDouble+3]    ; EAX =
+MOV ax, WORD PTR [myDouble+12]     ; AX =
+(B) Consider the following function call, write complete code of the AddSub procedure to add argument 1 to 2 and subtract argument 3 from it. Any directives and leave statement should not be used. [5]
+PUSH 10h    ; argument 1
+PUSH 20h    ; argument 2
+PUSH 05h    ; argument 3
+CALL Add Sub
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/M.%20Tehseen/Finals/Final%20M.%20Tehseen%202018%20Page%2002.jpg)
+
+## EE2003-2019-Fall-Final-Tehseen-Q1
+
+(a) Considering the given code what will be the status of the stack frame when CalcSum procedure is invoked and highlighted statement is executing. (5)
+CalcSum PROC USES eax ebx, var1: BYTE, var2: WORD
+    LOCAL num1: WORD, num2: DWORD
+    mov al, var1
+    mov bx, var2
+    add ebx, eax
+    mov num1, bx
+    sub ebx, eax
+    mov num2, ebx
+    ret
+CalcSum ENDP
+(b) Consider the following function call, write complete code of the AddSub procedure to add argument 1 to 2 and subtract argument 3 from it. Leave statement should not be used. (5)
+PUSH 10   ; argument 3
+PUSH 20   ; argument 2
+PUSH 5    ; argument 1
+CALL Add Sub
+
+The printed highlight is on mov num1,bx. The blank stack diagram starts at 1000.
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/Unknowns/COAL%20199%20coal-18-F1.jpg)
+
+## EE2003-2019-Fall-Final-Tehseen-Q2
+
+(a) Write a code to evaluate the following expression using signed 32-bit integers. Do not modify any variables other than RES. Consider X = 5, Y = 2 and Z = 9. (5)
+RES = (X * 5) / (Y – 4) + Z / (7 mod 3)
+(b) What will be the value in the register against the instructions? (5)
+myDouble DWORD 81234567h, 123412h, 432156h, 756304h
+XOR eax, eax
+MOV eax, WORD PTR myDouble         ; EAX =
+MOV al, BYTE PTR [myDouble+6]      ; AL =
+MOV ax, WORD PTR [myDouble+7]      ; AL =
+MOV eax, DWORD PTR [myDouble+3]    ; EAX =
+MOV ax, WORD PTR [myDouble+12]     ; AX =
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/Unknowns/COAL%20199%20coal-18-F1.jpg)
+
+## EE2003-2018-Fall-Midterm-Tehseen-Q4
+
+(a) Considering the array given below make memory structure to elaborate how it will stored in memory. Start memory offsets from 0210h. [5]
+temp SDWORD 10h, 20h, 30h, 123456h, 12345678h, 8765h
+(b) Write a program to demonstrate the use of Symbolic Constants using Equal Sign, EQU and TEXTEQU directives. [5]
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/Unknowns/COAL%20206%20COALMid2.jpg)
+
+## EE2003-2018-Fall-Midterm-Tehseen-Q5
+
+(a) Write a complete code to make an array of type word containing 5 elements and initialize them to 10h, 20h, 30h, 40h, 50h. Finally change the values to 50h, 30h, 40h, 10h, 20h inside an array. The code should be executed in real address mode. [5]
+(b) Write a complete program to calculate the sum of given array. [5]
+Array1 WORD 34h, 5678h, 8756h, 4321h
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/Unknowns/COAL%20206%20COALMid2.jpg)
+
+## EE2003-2022-Jan-Final-Fatima-Q1
+
+[Marks: 3+3+3+5+3+4+2+2=25]
+A. What will be the final value of EAX, ECX, and EBX?
+mov eax, 0
+mov ecx, 5
+mov ebx, 100
+L1:
+    mov eax,1
+    mov edx,ecx
+    mov ecx, 2
+L2:
+    add eax, 2
+    sub ebx, eax
+loop L2
+mov ecx,edx
+loop L1
+EAX=     EBX=     ECX=
+B. Define platform independence with an example
+C. What is pipelining? When discussing Complex Instruction Set Computer (CISC) Architecture, [[unreadable]] problem might occur? Explain the problem using scenario.
+D. Differentiate between Complex Instruction Set Computer (CISC) Architecture and Reduce Instruction Set Computer (RISC) Architecture
+E. Differentiate between Simulator and Emulator
+[[unreadable]] [[predicted: Consider | high]] the following data in RAM (intel architecture). After the execution of the instruction, what will be the value in AX register? Justify your answer. [Marks 2+2=4]
+011C
+...  05 00 1E 00
+...  BB 14 02 FA
+...  B6 00 43 54
+010D 05 00 1E 00
+0108 BB 14 02 FA
+0104 0A 00 30 45
+0100 05 00 1E 00
+mov ax, [num1]    Assume num1 is referring to address 0100
+mov ah, [num2+2]  Assume num2 is referring to address 0104
+G. What is a flag? Give an example of carry and zero flag. Which instruction affects them? Name any two.
+H. Differentiate between a physical address and a logical address?
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/Ms.%20Safia%20Fatima/Finals/Final%20Ms.%20Safia%20Fatima%202022%20%28Fall%202021%29%20Page%2001.jpg)
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/Ms.%20Safia%20Fatima/Finals/Final%20Ms.%20Safia%20Fatima%202022%20%28Fall%202021%29%20Page%2002.jpg)
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/Ms.%20Safia%20Fatima/Finals/Final%20Ms.%20Safia%20Fatima%202022%20%28Fall%202021%29%20Page%2003.jpg)
+
+## EE2003-2022-Jan-Final-Fatima-Q2
+
+Consider the formula
+(x+y+z)² / 3
+If you analyze it, you will notice that there are three main operations that are being performed (in order):
+i. The sum of x, y and z is being calculated.
+ii. The result of step i is being squared.
+iii. The sum is divided by 3.
+Write a 32-bit (nasm) program to create a procedure named sum, square and divide for step i, ii and iii respectively. Write another procedure that will solve the formula given above with the help of the sum, square and divide procedure. The x, y and z values must be passed to the procedure(s) using parameters where necessary. Call this procedure in your main program and print the result on console
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/Ms.%20Safia%20Fatima/Finals/Final%20Ms.%20Safia%20Fatima%202022%20%28Fall%202021%29%20Page%2004.jpg)
+
+## EE2003-2022-Jan-Final-Fatima-Q4
+
+[[predicted: Write | high]] a 16-bit (nasm) program to create a subroutine that takes one parameter and return 1 if a passed parameter is armstrong number else return 0.
+Armstrong number:
+Armstrong number is a number that is equal to the sum of cubes of its digits.
+For example, 0, 1, 153, 370, 371 and 407 are the Armstrong numbers. Let's try to understand why 153 is an Armstrong number.
+153 = (1*1*1)+(5*5*5)+(3*3*3)
+where:
+(1*1*1)=1
+(5*5*5)=125
+(3*3*3)=27
+So:
+1+125+27=153
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/Ms.%20Safia%20Fatima/Finals/Final%20Ms.%20Safia%20Fatima%202022%20%28Fall%202021%29%20Page%2007.jpg)
+
+## EE2003-2024-Fall-Final-Abbasi-Q1
+
+What will be the value at num1+6 address after the execution of the following code?
+[org 0x0100]
+mov al, [num1+1]
+mov [num1+6], al
+mov al, [num1+3]
+add [num1+6], al
+mov al, [num1+5]
+add [num1+6], al
+mov ax, 0x4c00
+int 0x21
+num1: dw [[unreadable]]
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/M.%20Usman%20Abbasi/Finals/Facebook%20Final%20Exam%20M.%20Usman%20Abbasi%202024%20Page%2001.jpg)
+
+## EE2003-2024-Fall-Final-Abbasi-Q3
+
+Suppose the Stack Segment (SS) and Code Segment (CS) both have addresses 0xF100 initially and we need to initialise the stack at the last address of the physical memory. [Marks: 6+4]
+a) What will be the physical address if the following concatenation is made: [SS: F000]
+b) What should be added with SS to generate the exact last address of 1MB memory?
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/M.%20Usman%20Abbasi/Finals/Facebook%20Final%20Exam%20M.%20Usman%20Abbasi%202024%20Page%2001.jpg)
+
+## EE2003-2024-Fall-Final-Abbasi-Q4
+
+What will the total delay the DELAY subroutine produce if the clock frequency is 2GHz? Machine cycle(s) taken by each instruction are: [Marks: 8+2]
+LDI: One Machine cycle; DEC: Two Machine cycles; BRNE: Four Machine cycles
+DELAY:
+        LDI R16, 0xFF
+AGAIN3: LDI R17, 0xFF
+AGAIN2: LDI R18, 0x5
+AGAIN1: DEC R18
+        BRNE AGAIN1
+        DEC R17
+        BRNE AGAIN2
+        DEC R16
+        BRNE AGAIN3
+        RET
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/M.%20Usman%20Abbasi/Finals/Facebook%20Final%20Exam%20M.%20Usman%20Abbasi%202024%20Page%2002.jpg)
+
+## EE2003-2024-Fall-Final-Abbasi-Q5
+
+a) Produce an Assembly code to interface the following 7-Segment that displays a down counter from 9 to 0.
+b) Do you think the delay used in Q4 would be enough for a human to view each digit of the counter properly? Just a one-liner answer is needed here. [Marks: 3+2]
+
+![Printed figure](data/figures/EE2003-2024-Fall-Final-Abbasi-Q5.png)
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/M.%20Usman%20Abbasi/Finals/Facebook%20Final%20Exam%20M.%20Usman%20Abbasi%202024%20Page%2002.jpg)
+
+## EE2003-2024-Fall-Final-Abbasi-Q6
+
+a) If the screen size is 100*40 and the starting address is b8000, what will be the address of the last cell of the screen?
+b) Suppose you are developing a game and for that, you are required to draw the boundary of a screen for a snake. Produce an Assembly code to draw the boundary for the screen size mentioned in part (a). Assume the following ASCII values that are needed for the boundary:
+To fill the first column of cell: 62; To fill the last column of cell: 63
+To fill the top row of cell: 64; To fill the bottom row of cell: 65
+Note: You may ignore if the filling of column and row are both needed in a cell. There are 4 such cells (corners) in the whole screen.
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/M.%20Usman%20Abbasi/Finals/Facebook%20Final%20Exam%20M.%20Usman%20Abbasi%202024%20Page%2002.jpg)
+
+## EE2003-2021-Fall-S2-Fatima-Q3
+
+Write a subroutine/ function that takes a string as a parameter. Your subroutine/ function will reverse the string
+For example, string: db “cat”
+After the execution of the function the string will be “tac”
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/Ms.%20Safia%20Fatima/Sessional2/Sessional%202%20Ms.%20Safia%20Fatima%202021%20Page%2002.jpg)
+
+## EE2003-2021-Fall-S2-Fatima-Q4
+
+Write a 16-bit program in NASM that contains two functions/sub-routines.
+1. A functions/sub-routine named “Printnum” that takes a number as a parameter and print it on screen.
+2. A functions/sub-routine named “sum_odd” that takes array and the length of the array as parameters. Your function should find the odd numbers from the passed array and store its sum in a local variable. This function also calls another functions/sub-routine you defined earlier that is “Printnum” and passes the local variable that holds the sum to this function as parameter that will print the sum of odd numbers on a screen/console.
+Assume the data is: 2, 3,4 ,5 6, 4 ,5 ,6 ,7 ,8, 0 ,8
+Write a 16-bit program in nasm that calls the function sum_odd
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/Ms.%20Safia%20Fatima/Sessional2/Sessional%202%20Ms.%20Safia%20Fatima%202021%20Page%2003.jpg)
+
+## EE2003-Unknown-Quiz1-Undated-Q1
+
+Write down the values of the Carry, Sign, Zero, and Overflow flags after each instruction has executed:
+a. mov ax, 7FF0h
+b. add al, 10h
+c. add ah, 1
+d. add ax, 2
+e. sub al, -130
+f. neg al
+    CF SF ZF OF
+a
+b
+c
+d
+e
+f
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/M.%20Tehseen/Sessional2/Sessional%202%20M.%20Tehseen%202015%20Page%2002.jpg)
+
+## EE2003-Unknown-Quiz1-Undated-Q2
+
+What will be the final value of EAX, ECX and EBX in this example?
+    mov eax,0
+    mov ecx,10
+L1: mov eax,3
+    mov ecx,5
+L2: add eax,5
+    loop L2
+    loop L1
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/M.%20Tehseen/Sessional2/Sessional%202%20M.%20Tehseen%202015%20Page%2002.jpg)
+
+## EE2003-Unknown-Quiz1-Undated-Q3
+
+Write a code to evaluate the given expression by using proper variables.
+EAX = -10 + (55 – 12) – (67 + 1)
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/M.%20Tehseen/Sessional2/Sessional%202%20M.%20Tehseen%202015%20Page%2002.jpg)
+
+## EE2003-2022-Fall-Final-Samin-Q1
+
+Print ‘0’ (ASCII: 0x30) on video/ display memory using string instruction STOS?
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/Omar%20Bin%20Samin/Finals/Final%20Omar%20Bin%20Samin%202022%20Page%2001.jpg)
+
+## EE2003-2022-Fall-Final-Samin-Q3
+
+a. A machine instruction executes in 6 steps .i.e. FI, DI, CO, FO, EI and WO where steps FI and DI take 4 seconds each, CO and FO takes 7 seconds each, EI takes 9 seconds and WO takes 8 seconds. There are total of 5 instructions in a process. Calculate total processing time using parallel processing.
+b. A machine instruction executes in 6 steps .i.e. FI, DI, CO, FO, EI and WO where steps FI and DI take 4 seconds each, CO and FO takes 7 seconds each, EI takes 9 seconds and WO takes 8 seconds. There are total of 5 instructions in a process. Calculate total processing time using sequential processing.
+c. A machine instruction executes in 6 steps .i.e. FI, DI, CO, FO, EI and WO where steps FI and DI take 4 seconds each, CO and FO takes 7 seconds each, EI takes 9 seconds and WO takes 8 seconds. There are total of 5 instructions in a process. Calculate total processing time using pipelined processing.
+d. A machine instruction executes in 6 steps .i.e. FI, DI, CO, FO, EI and WO where steps FI and DI take 4 seconds each, CO and FO takes 7 seconds each, EI takes 9 seconds and WO takes 8 seconds. There are total of 12 instructions (I1, I2, I3, I4, I5, I6, I7, I8, I9, I10, I11, I12) in a process. Calculate total processing time using pipelined processing where [[unreadable]] is jump instruction to I4 and I5 is a jump instruction to I11.
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/Omar%20Bin%20Samin/Finals/Final%20Omar%20Bin%20Samin%202022%20Page%2001.jpg)
+
+## EE2003-2022-Fall-Final-Samin-Q4
+
+Data in AX = 0001 and Memory = 0002. Swap values of AX and Memory without utilizing stack, BX, CX and DX.
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/Omar%20Bin%20Samin/Finals/Final%20Omar%20Bin%20Samin%202022%20Page%2001.jpg)
+
+## EE2003-2022-Fall-Final-Samin-Q5
+
+Show the values for AX and CF for the given program:
+a. [org 0x100]
+mov al, 11001100b
+shl al,2
+mov ax,0x4c00
+int 0x21
+b. [org 0x100]
+mov al, 11001100b
+shr al,3
+mov ax,0x4c00
+int 0x21
+c. [org 0x100]
+mov al, 11001100b
+sal al,2
+mov ax,0x4c00
+int 0x21
+d. [org 0x100]
+mov al, 11001100b
+sar al,3
+mov ax,0x4c00
+int 0x21
+e. [org 0x100]
+mov al, 11001100b
+sal al,2
+mov ax,0x4c00
+int 0x21
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/Omar%20Bin%20Samin/Finals/Final%20Omar%20Bin%20Samin%202022%20Page%2001.jpg)
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/Omar%20Bin%20Samin/Finals/Final%20Omar%20Bin%20Samin%202022%20Page%2002.jpg)

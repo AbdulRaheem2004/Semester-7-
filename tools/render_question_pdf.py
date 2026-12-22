@@ -16,7 +16,7 @@ doc=pdf.open()
 toc=[]
 repeats=Counter((q['course'],' '.join(q['text'].lower().split())) for q in data)
 css="""body{font:10pt sans-serif;color:#162c42;line-height:1.35}h1{font-size:20pt;color:#143155}h2{font-size:13pt;color:#007166;margin-bottom:3pt}div{color:#465870;font-size:9pt}p{margin-top:5pt}b{color:#993b17}"""
-for code,rows in groupby(sorted(data,key=lambda q:(q['course'],q['topic'],q['year'],q['id'])),lambda q:q['course']):
+for code,rows in groupby(sorted(data,key=lambda q:(q['course'],q['topic'],str(q['year']),q['id'])),lambda q:q['course']):
     rows=list(rows)
     toc.append([1,code+'  '+names[code],len(doc)+1])
     html=f'<h1>{names[code]}</h1><div>{len(rows)} question records  /  {sum(q["needs_review"] for q in rows)} flagged for review</div>'

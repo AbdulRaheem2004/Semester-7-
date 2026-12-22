@@ -14,7 +14,7 @@ for q in items:
 counts=Counter(q['course'] for q in items)
 repeats=Counter((q['course'],' '.join(q['text'].lower().split())) for q in items)
 out=['# Visually reviewed questions — work in progress','','This is a partial dataset, not a complete compendium. Generated only from `data/questions.json`. Original papers remain in `sem7/`; uncertain wording is marked and flagged for review.','']
-for q in sorted(items,key=lambda q:(q['course'],q['topic'],q['year'],q['exam_type'],q['teacher'],int(q['question_no'].split()[0]) if q['question_no'].split()[0].isdigit() else 999)):
+for q in sorted(items,key=lambda q:(q['course'],q['topic'],str(q['year']),q['exam_type'],q['teacher'],int(q['question_no'].split()[0]) if q['question_no'].split()[0].isdigit() else 999)):
     out += [f"## {q['id']}",'',f"{q['course']} | {q['teacher']} | {q['exam_type']} | {q['year']} | Question {q['question_no']} | Marks: {q['marks'] if q['marks'] is not None else 'not legible or not stated'}",'',q['text'],'',f"Topic: {q['topic']} | Needs review: {'yes' if q['needs_review'] else 'no'}",'']
     if q.get('review_note'):
         out += [q['review_note'],'']
