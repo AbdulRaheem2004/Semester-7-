@@ -1,6 +1,6 @@
 # Scan coverage
 
-163 records reference 66 of 266 images. A reference can cover only part of a page. Alternate copies are included.
+192 records reference 78 of 266 images. A reference can cover only part of a page. Alternate copies are included.
 
 ## Images without a question reference
 
@@ -177,21 +177,10 @@
 - [sem7/Design and Analysis of Algorithms/Unknowns/S2 080 Algo-S2-2.jpg](../sem7/Design%20and%20Analysis%20of%20Algorithms/Unknowns/S2%20080%20Algo-S2-2.jpg)
 - [sem7/Design and Analysis of Algorithms/Unknowns/S2 081 Algo-S2-3.jpg](../sem7/Design%20and%20Analysis%20of%20Algorithms/Unknowns/S2%20081%20Algo-S2-3.jpg)
 - [sem7/Design and Analysis of Algorithms/Unknowns/S2 082 Algo-S2-4.jpg](../sem7/Design%20and%20Analysis%20of%20Algorithms/Unknowns/S2%20082%20Algo-S2-4.jpg)
-- [sem7/Software Design and Analysis/Sameed Ur Rehman/Sessional 1 (S1)/Facebook Sessional 1 Sameed Ur Rehman 2026 Page 01.jpg](../sem7/Software%20Design%20and%20Analysis/Sameed%20Ur%20Rehman/Sessional%201%20%28S1%29/Facebook%20Sessional%201%20Sameed%20Ur%20Rehman%202026%20Page%2001.jpg)
-- [sem7/Software Design and Analysis/Sameed Ur Rehman/Sessional 1 (S1)/Facebook Sessional 1 Sameed Ur Rehman 2026 Page 02.jpg](../sem7/Software%20Design%20and%20Analysis/Sameed%20Ur%20Rehman/Sessional%201%20%28S1%29/Facebook%20Sessional%201%20Sameed%20Ur%20Rehman%202026%20Page%2002.jpg)
-- [sem7/Software Design and Analysis/Sameed Ur Rehman/Sessional 1 (S1)/Sessional 1 (S1) Sameed Ur Rehman 2026 Page 01.jpg](../sem7/Software%20Design%20and%20Analysis/Sameed%20Ur%20Rehman/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Sameed%20Ur%20Rehman%202026%20Page%2001.jpg)
-- [sem7/Software Design and Analysis/Sameed Ur Rehman/Sessional 1 (S1)/Sessional 1 (S1) Sameed Ur Rehman 2026 Page 02.jpg](../sem7/Software%20Design%20and%20Analysis/Sameed%20Ur%20Rehman/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Sameed%20Ur%20Rehman%202026%20Page%2002.jpg)
 - [sem7/Software Design and Analysis/Unknowns/OOAD ( SDA )-Lab 170 OOAD-Lab-Final.jpg](../sem7/Software%20Design%20and%20Analysis/Unknowns/OOAD%20%28%20SDA%20%29-Lab%20170%20OOAD-Lab-Final.jpg)
-- [sem7/Software Design and Analysis/Unknowns/OOAD( SDA ) 139 OOAD_S1_2022.jpg](../sem7/Software%20Design%20and%20Analysis/Unknowns/OOAD%28%20SDA%20%29%20139%20OOAD_S1_2022.jpg)
-- [sem7/Software Design and Analysis/Unknowns/OOAD( SDA ) 140 OOAD_S2_2022.jpg](../sem7/Software%20Design%20and%20Analysis/Unknowns/OOAD%28%20SDA%20%29%20140%20OOAD_S2_2022.jpg)
-- [sem7/Software Design and Analysis/Unknowns/OOAD( SDA ) 142 ooad-Mid.jpg](../sem7/Software%20Design%20and%20Analysis/Unknowns/OOAD%28%20SDA%20%29%20142%20ooad-Mid.jpg)
-- [sem7/Software Design and Analysis/Unknowns/OOAD( SDA ) 145 OOSD-S1.jpg](../sem7/Software%20Design%20and%20Analysis/Unknowns/OOAD%28%20SDA%20%29%20145%20OOSD-S1.jpg)
 - [sem7/Software Design and Analysis/Unknowns/SDA 151 Final_Spring-2025-1.jpg](../sem7/Software%20Design%20and%20Analysis/Unknowns/SDA%20151%20Final_Spring-2025-1.jpg)
 - [sem7/Software Design and Analysis/Unknowns/SDA 152 Final_Spring-2025-2.jpg](../sem7/Software%20Design%20and%20Analysis/Unknowns/SDA%20152%20Final_Spring-2025-2.jpg)
 - [sem7/Software Design and Analysis/Unknowns/SDA 153 Final_Spring-2025-3.jpg](../sem7/Software%20Design%20and%20Analysis/Unknowns/SDA%20153%20Final_Spring-2025-3.jpg)
-- [sem7/Software Design and Analysis/Unknowns/SDA 165 SDA_S1_2022(fall).jpg](../sem7/Software%20Design%20and%20Analysis/Unknowns/SDA%20165%20SDA_S1_2022%28fall%29.jpg)
-- [sem7/Software Design and Analysis/Unknowns/SDA 168 SDA_S2_2023.jpg](../sem7/Software%20Design%20and%20Analysis/Unknowns/SDA%20168%20SDA_S2_2023.jpg)
-- [sem7/Software Design and Analysis/Unknowns/SDA 169 SDA_Sessional-1.jpg](../sem7/Software%20Design%20and%20Analysis/Unknowns/SDA%20169%20SDA_Sessional-1.jpg)
 - [sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2022 Page 01.jpg](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202022%20Page%2001.jpg)
 - [sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2022 Page 02.jpg](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202022%20Page%2002.jpg)
 - [sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2022 Page 03.jpg](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202022%20Page%2003.jpg)
@@ -203,4 +192,3 @@
 - [sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2025 Page 04.jpg](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202025%20Page%2004.jpg)
 - [sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2025 Page 05.jpg](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202025%20Page%2005.jpg)
 - [sem7/Software Design and Analysis/Usama Musharaf/Sessional 1 (S1)/Sessional 1 (S1) Usama Musharaf 2023 Page 01.jpg](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Usama%20Musharaf%202023%20Page%2001.jpg)
-- [sem7/Software Design and Analysis/Usama Musharaf/Sessional 1 (S1)/Sessional 1 (S1) Usama Musharaf 2025 Page 01.jpg](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Usama%20Musharaf%202025%20Page%2001.jpg)

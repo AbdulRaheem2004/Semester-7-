@@ -294,6 +294,8 @@ What are the specific properties of Rational Unified Process Model that distingu
 
 ![Original source scan](sem7/Software%20Design%20and%20Analysis/Taimoor%20Khan/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Taimoor%20Khan%202019%20Page%2001.jpg)
 
+![Original source scan](sem7/Software%20Design%20and%20Analysis/Unknowns/OOAD%28%20SDA%20%29%20145%20OOSD-S1.jpg)
+
 ## CS4001-2021-Fall-S1-Amin-Q2
 
 Solve the case study:
@@ -622,3 +624,55 @@ e. Both (b) and (c) apply.
 ![Original source scan](sem7/Information%20Security/Ali%20Sayyed/Sessional2/Facebook%20Sessional%202%20Ali%20Sayyed%202024%20Page%2001.jpg)
 
 ![Original source scan](sem7/Information%20Security/Ali%20Sayyed/Sessional2/Facebook%20Sessional%202%20Ali%20Sayyed%202024%20Page%2002.jpg)
+
+## CS3004-2022-Spring-S1-Khan-Q3
+
+Identify Primary actor, Preconditions and success guarantee from the main success scenario [[predicted: of | high]] the use case given below.
+Check Out Books
+1. The library member provides the System the identity of his membership.
+2. The System confirms that the membership and allows to check out books
+3. The member tells the system the identity of a book this member is checking out.
+4. The System confirms that the book can be issued, calculates the due date based on whether the member type that is a faculty member or a student.
+5. The System maintains the record of the member issuing the book that is to be returned on the calculated [[predicted: due | high]] date. An entry is added into the log file for record.
+6. The System generates a receipt of the book issued with the issue and return dates.
+7. The member may repeat the process for issuing multiple books.
+
+![Original source scan](sem7/Software%20Design%20and%20Analysis/Unknowns/OOAD%28%20SDA%20%29%20139%20OOAD_S1_2022.jpg)
+
+## CS3004-2022-May-S2-Khan-Q3
+
+Draw partial domain model for the following scenario.
+K-Mart shopping center The K-Mart shopping center is getting more popular in the locality and the influx of people is increasing at the time. In such a situation it is hard for the management to keep track of the stock, purchases and accounts using manual system. They are in desperate need of a computerized system to handle their day to day work load. The products at K-Mart are divided into four categories which are house-hold, fresh food, frozen food and drinks. Each product entail a barcode, name, price, weight, category, manufacturing date, and expiry date and company information. No details of the customer are being stored. When a customer buys something an order-line is stored in the database comprising of the product name price and quantity. An order is prepared from the order line that contains total number of items and total amount. The order is processed through a transaction that contains items, price, time, and date and payment type. The different types of payment that are available for purchases are cash, bank check and credit card. In case of bank check the transaction stores the check number, bank name and branch as well, while in case of credit card it stores the card number, type of card and expiry. The different possible types of credit cards that are acceptable are visa card and master card. Promotion is being offered on items that are relatively steady in sale. The company cuts of their price by some percentage to increase their sale. The system should check whether some promotion is being set for an item and if it is being the case the percent of amount must be deducted from its price. The manager at K-Mart has high hopes from a computerized system that will make life easier for him. He wants to hire you to take care of his trouble.
+
+![Original source scan](sem7/Software%20Design%20and%20Analysis/Unknowns/OOAD%28%20SDA%20%29%20140%20OOAD_S2_2022.jpg)
+
+## CS3004-2025-Fall-S1-Musharaf-Q3
+
+[[unreadable]]
+
+Page 1 lists three questions. Page 2 is missing. The linked scan is the header evidence only.
+
+![Original source scan](sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Usama%20Musharaf%202025%20Page%2001.jpg)
+
+## CS3004-2022-Fall-S1-Musharaf-Q1
+
+Online Shopping is a web-based application intended for online retailers. The main objective of this application is to make it interactive for users. It would make searching, viewing, and selection of a product easier. It contains a sophisticated search engine for the user's to search for products specific to their needs. The search engine will provide the available products based on the user's input. The user can then view the complete specification of each product. They can also view the product reviews and also write their own reviews. The application also provides a drag and drop feature so that a user can add a product to the shopping cart by dragging the item into the shopping cart. Customers can order products on the site and pay using different payment options like a credit card or a debit card. When a customer provides their card details, we want to validate it, run it through a third-party fraud detection system, and then send the details to a payment gateway for processing.
+• Draw a context diagram of the online shopping system.
+• Write all the functional requirements.
+• State some non-functional requirements by establishing a link with functional requirements.
+
+![Original source scan](sem7/Software%20Design%20and%20Analysis/Unknowns/SDA%20165%20SDA_S1_2022%28fall%29.jpg)
+
+## CS3004-2022-Fall-S1-Musharaf-Q3
+
+SafeHome Surveillance System:
+The purpose of the SafeHome surveillance system is to keep the home secure in the absence of the homeowner. A homeowner (HO) can use any PC with appropriate browser software to log on to the SafeHome website. By entering his credentials such as user ID and password, the HO gets validated. Once the validation process is done, the HO can have access to all functionality for his/her installed SafeHome system. To access a specific camera view, HO select “surveillance” from the major function buttons displayed and then select “pick a camera” and the floor plan of the house is displayed. HO then selects the camera that he/she is interested in. Alternatively, HO can look at thumbnail snapshots from all cameras simultaneously by selecting “all cameras” as his/her viewing choice. Once the HO chooses a camera, he/she select “view” and a one-frame-per-second view appears in a viewing window that is identified by the camera ID. If HO wants to switch cameras, he/she select “pick a camera” and the original viewing window disappears, and the floor plan of the house is displayed again. HO then selects the camera that he/she is interested in. A new viewing window appears.
+• Identify actors from the scenario given above and link the activities to actors by using an appropriate UML diagram.
+
+![Original source scan](sem7/Software%20Design%20and%20Analysis/Unknowns/SDA%20165%20SDA_S1_2022%28fall%29.jpg)
+
+## CS3004-2018-Fall-Mid-OOAD-Q1
+
+Software as a product are different to other physical products. Elaborate it in terms of change, expendibility and maintenance.
+
+![Original source scan](sem7/Software%20Design%20and%20Analysis/Unknowns/OOAD%28%20SDA%20%29%20142%20ooad-Mid.jpg)

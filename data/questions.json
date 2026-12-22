@@ -1180,7 +1180,8 @@
     "marks": 10,
     "topic": "Use cases",
     "source_images": [
-      "sem7/Software Design and Analysis/Taimoor Khan/Sessional 1 (S1)/Sessional 1 (S1) Taimoor Khan 2019 Page 01.jpg"
+      "sem7/Software Design and Analysis/Taimoor Khan/Sessional 1 (S1)/Sessional 1 (S1) Taimoor Khan 2019 Page 01.jpg",
+      "sem7/Software Design and Analysis/Unknowns/OOAD( SDA ) 145 OOSD-S1.jpg"
     ],
     "has_prediction": false,
     "needs_review": false
@@ -1196,7 +1197,8 @@
     "marks": 5,
     "topic": "Domain modelling",
     "source_images": [
-      "sem7/Software Design and Analysis/Taimoor Khan/Sessional 1 (S1)/Sessional 1 (S1) Taimoor Khan 2019 Page 01.jpg"
+      "sem7/Software Design and Analysis/Taimoor Khan/Sessional 1 (S1)/Sessional 1 (S1) Taimoor Khan 2019 Page 01.jpg",
+      "sem7/Software Design and Analysis/Unknowns/OOAD( SDA ) 145 OOSD-S1.jpg"
     ],
     "has_prediction": false,
     "needs_review": false
@@ -1212,7 +1214,8 @@
     "marks": 10,
     "topic": "Software process models",
     "source_images": [
-      "sem7/Software Design and Analysis/Taimoor Khan/Sessional 1 (S1)/Sessional 1 (S1) Taimoor Khan 2019 Page 01.jpg"
+      "sem7/Software Design and Analysis/Taimoor Khan/Sessional 1 (S1)/Sessional 1 (S1) Taimoor Khan 2019 Page 01.jpg",
+      "sem7/Software Design and Analysis/Unknowns/OOAD( SDA ) 145 OOSD-S1.jpg"
     ],
     "has_prediction": false,
     "needs_review": true
@@ -1228,7 +1231,8 @@
     "marks": 5,
     "topic": "Software process models",
     "source_images": [
-      "sem7/Software Design and Analysis/Taimoor Khan/Sessional 1 (S1)/Sessional 1 (S1) Taimoor Khan 2019 Page 01.jpg"
+      "sem7/Software Design and Analysis/Taimoor Khan/Sessional 1 (S1)/Sessional 1 (S1) Taimoor Khan 2019 Page 01.jpg",
+      "sem7/Software Design and Analysis/Unknowns/OOAD( SDA ) 145 OOSD-S1.jpg"
     ],
     "has_prediction": false,
     "needs_review": false
@@ -2643,5 +2647,484 @@
     ],
     "has_prediction": false,
     "needs_review": false
+  },
+  {
+    "id": "CS3004-2026-Fall-S1-Rehman-Q1",
+    "course": "CS3004",
+    "teacher": "Mr. Sameed Ur Rehman",
+    "exam_type": "Sessional 1",
+    "year": 2026,
+    "question_no": "1",
+    "text": "State whether software wears out over time like hardware, and explain what actually causes software to fail during its lifecycle. In your answer, briefly describe what causes the sudden jumps (spikes) in the software failure rate curve after maintenance.",
+    "marks": 2.5,
+    "topic": "Software lifecycle",
+    "source_images": [
+      "sem7/Software Design and Analysis/Sameed Ur Rehman/Sessional 1 (S1)/Sessional 1 (S1) Sameed Ur Rehman 2026 Page 01.jpg",
+      "sem7/Software Design and Analysis/Sameed Ur Rehman/Sessional 1 (S1)/Facebook Sessional 1 Sameed Ur Rehman 2026 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2026-Fall-S1-Rehman-Q2",
+    "course": "CS3004",
+    "teacher": "Mr. Sameed Ur Rehman",
+    "exam_type": "Sessional 1",
+    "year": 2026,
+    "question_no": "2",
+    "text": "Identify the main objective of the architectural design phase and how it differs from the detailed design phase. Also briefly describe how non-functional requirement such as “maintainability” is influenced by Detailed design.",
+    "marks": 2.5,
+    "topic": "Software architecture",
+    "source_images": [
+      "sem7/Software Design and Analysis/Sameed Ur Rehman/Sessional 1 (S1)/Sessional 1 (S1) Sameed Ur Rehman 2026 Page 01.jpg",
+      "sem7/Software Design and Analysis/Sameed Ur Rehman/Sessional 1 (S1)/Facebook Sessional 1 Sameed Ur Rehman 2026 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2026-Fall-S1-Rehman-Q3",
+    "course": "CS3004",
+    "teacher": "Mr. Sameed Ur Rehman",
+    "exam_type": "Sessional 1",
+    "year": 2026,
+    "question_no": "3",
+    "text": "Scenario: “GreenRide- Smart Campus Bike-Sharing System”\nThe university administration wants to launch GreenRide, a smart bike-sharing pilot for students and faculty across campus. The system works as follows:\n• A registered rider opens the GreenRide mobile app, locates the nearest bike station on a map, and scans a QR code on a bike to unlock it. The bike's IoT lock communicates wirelessly with the central server to verify the rider's account status before releasing the lock.\n• Once unlocked, the ride timer starts. The rider can pause a ride at any docking station without ending it, or end the ride entirely by docking the bike at any station and confirming on the app.\n• When a ride ends, the system calculates the fare based on distance and duration, and attempts to auto-deduct the amount from the rider's GreenRide wallet. If the wallet balance is insufficient, the app prompts the rider to top up before the bike lock is permitted to fully re-engage.\n• A campus administrator monitors bike station capacity, flags bikes for maintenance when riders report a fault, and can adjust pricing dynamically during peak class-change hours.\n• A maintenance technician receives flagged bikes, inspects them, and marks them either back in service or removed from the fleet.\nThis is a pilot project: the university wants the system launched before the start of next semester (a hard deadline), but it also expects requirements to change significantly once real usage data comes in particularly around pricing logic and IoT lock reliability, which the team has never integrated with before and considers the single biggest technical risk on the project.\nConsider the actors Rider, Campus Administrator, Maintenance Technician, and the System itself (which auto-verifies account status and calculates fares).\nDraw a Use Case Diagram for GreenRide. Your diagram must include: all four actors listed above; at least 8 use cases(processes) drawn from the scenario; ONE <<include>> relationship; and ONE <<extend>> relationship (clearly justify, in one sentence next to the relationship, why you modeled it as include vs. extend).",
+    "marks": 4,
+    "topic": "Use case diagrams",
+    "source_images": [
+      "sem7/Software Design and Analysis/Sameed Ur Rehman/Sessional 1 (S1)/Sessional 1 (S1) Sameed Ur Rehman 2026 Page 01.jpg",
+      "sem7/Software Design and Analysis/Sameed Ur Rehman/Sessional 1 (S1)/Sessional 1 (S1) Sameed Ur Rehman 2026 Page 02.jpg",
+      "sem7/Software Design and Analysis/Sameed Ur Rehman/Sessional 1 (S1)/Facebook Sessional 1 Sameed Ur Rehman 2026 Page 01.jpg",
+      "sem7/Software Design and Analysis/Sameed Ur Rehman/Sessional 1 (S1)/Facebook Sessional 1 Sameed Ur Rehman 2026 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2026-Fall-S1-Rehman-Q4",
+    "course": "CS3004",
+    "teacher": "Mr. Sameed Ur Rehman",
+    "exam_type": "Sessional 1",
+    "year": 2026,
+    "question_no": "4",
+    "text": "Scenario: “GreenRide- Smart Campus Bike-Sharing System”\nThe university administration wants to launch GreenRide, a smart bike-sharing pilot for students and faculty across campus. The system works as follows:\n• A registered rider opens the GreenRide mobile app, locates the nearest bike station on a map, and scans a QR code on a bike to unlock it. The bike's IoT lock communicates wirelessly with the central server to verify the rider's account status before releasing the lock.\n• Once unlocked, the ride timer starts. The rider can pause a ride at any docking station without ending it, or end the ride entirely by docking the bike at any station and confirming on the app.\n• When a ride ends, the system calculates the fare based on distance and duration, and attempts to auto-deduct the amount from the rider's GreenRide wallet. If the wallet balance is insufficient, the app prompts the rider to top up before the bike lock is permitted to fully re-engage.\n• A campus administrator monitors bike station capacity, flags bikes for maintenance when riders report a fault, and can adjust pricing dynamically during peak class-change hours.\n• A maintenance technician receives flagged bikes, inspects them, and marks them either back in service or removed from the fleet.\nThis is a pilot project: the university wants the system launched before the start of next semester (a hard deadline), but it also expects requirements to change significantly once real usage data comes in particularly around pricing logic and IoT lock reliability, which the team has never integrated with before and considers the single biggest technical risk on the project.\n(a) Draw a Context-Level DFD (Level 0 / DFD-0) for the “Unlock Bike” process, showing the Rider and the central server's account-verification component as external entities/processes and the data flows between them (e.g., QR scan data, account status, unlock signal). Then decompose it into a Level-1 DFD showing at least 3 internal processes. [marks 03]\n(b) Draw an Activity Diagram WITH SWIMLANES (one lane each for Rider and System) for the “End Ride and Auto-Deduct Fare” process. Your diagram must include: a decision node for “Is wallet balance sufficient?”; the alternative top-up path when balance is insufficient; and correct notations. [marks 03]",
+    "marks": 6,
+    "topic": "Data flow and activity diagrams",
+    "source_images": [
+      "sem7/Software Design and Analysis/Sameed Ur Rehman/Sessional 1 (S1)/Sessional 1 (S1) Sameed Ur Rehman 2026 Page 01.jpg",
+      "sem7/Software Design and Analysis/Sameed Ur Rehman/Sessional 1 (S1)/Sessional 1 (S1) Sameed Ur Rehman 2026 Page 02.jpg",
+      "sem7/Software Design and Analysis/Sameed Ur Rehman/Sessional 1 (S1)/Facebook Sessional 1 Sameed Ur Rehman 2026 Page 01.jpg",
+      "sem7/Software Design and Analysis/Sameed Ur Rehman/Sessional 1 (S1)/Facebook Sessional 1 Sameed Ur Rehman 2026 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2021-Fall-S1-Musharaf-Q1",
+    "course": "CS3004",
+    "teacher": "Usama Musharaf",
+    "exam_type": "Sessional 1",
+    "year": 2021,
+    "question_no": "1",
+    "text": "Case Study:\nConsider a Hospital Management System (HMS) that combines all details regarding doctors, patients, and other administrative staff into one software. HMS allows the patients to register via a registration module, which gathers and stores all required patient data such as name, gender, CNIC, etc. Patients can view available appointments, and book an appointment. On the appointment day, the concerned doctor will diagnose the patient. If the doctor sees that the patient needs any further examinations like X-Ray, CT Scan, MRI, the system allows the doctor to redirect the patient to the lab assistant to perform examinations. Furthermore, patients can be admitted on the doctor’s advice. The hospital consists of several wards and each ward hosts a number of patients. Information about wards includes a unique name, total numbers of current patients, available slots to admit patients.\nUse Case View\n• Identify stakeholders and draw their use cases.",
+    "marks": 4,
+    "topic": "Use case diagrams",
+    "source_images": [
+      "sem7/Software Design and Analysis/Unknowns/SDA 169 SDA_Sessional-1.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2021-Fall-S1-Musharaf-Q2",
+    "course": "CS3004",
+    "teacher": "Usama Musharaf",
+    "exam_type": "Sessional 1",
+    "year": 2021,
+    "question_no": "2",
+    "text": "Case Study:\nConsider a Hospital Management System (HMS) that combines all details regarding doctors, patients, and other administrative staff into one software. HMS allows the patients to register via a registration module, which gathers and stores all required patient data such as name, gender, CNIC, etc. Patients can view available appointments, and book an appointment. On the appointment day, the concerned doctor will diagnose the patient. If the doctor sees that the patient needs any further examinations like X-Ray, CT Scan, MRI, the system allows the doctor to redirect the patient to the lab assistant to perform examinations. Furthermore, patients can be admitted on the doctor’s advice. The hospital consists of several wards and each ward hosts a number of patients. Information about wards includes a unique name, total numbers of current patients, available slots to admit patients.\nProcess View\n• Draw a swimlane diagram to link activities with actors.",
+    "marks": 6,
+    "topic": "Activity diagrams",
+    "source_images": [
+      "sem7/Software Design and Analysis/Unknowns/SDA 169 SDA_Sessional-1.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2021-Fall-S1-Musharaf-Q3",
+    "course": "CS3004",
+    "teacher": "Usama Musharaf",
+    "exam_type": "Sessional 1",
+    "year": 2021,
+    "question_no": "3",
+    "text": "Case Study:\nConsider a Hospital Management System (HMS) that combines all details regarding doctors, patients, and other administrative staff into one software. HMS allows the patients to register via a registration module, which gathers and stores all required patient data such as name, gender, CNIC, etc. Patients can view available appointments, and book an appointment. On the appointment day, the concerned doctor will diagnose the patient. If the doctor sees that the patient needs any further examinations like X-Ray, CT Scan, MRI, the system allows the doctor to redirect the patient to the lab assistant to perform examinations. Furthermore, patients can be admitted on the doctor’s advice. The hospital consists of several wards and each ward hosts a number of patients. Information about wards includes a unique name, total numbers of current patients, available slots to admit patients.\nLogical View\n• Identify a possible set of objects and their attributes [3].\n• Identify possible associations between the identified set of objects.[5]\n• Draw a system sequence diagram representing how objects are interacting [5].\n• Draw a final design model (ready to code) based on a class diagram finalizing attributes and functions [7].",
+    "marks": 20,
+    "topic": "Object modelling",
+    "source_images": [
+      "sem7/Software Design and Analysis/Unknowns/SDA 169 SDA_Sessional-1.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2022-Spring-S1-Khan-Q1",
+    "course": "CS3004",
+    "teacher": "M. Taimoor Khan",
+    "exam_type": "Sessional 1",
+    "year": 2022,
+    "question_no": "1",
+    "text": "Software as a product are different to other physical products. Elaborate it in terms of change, expansion and maintenance.",
+    "marks": 5,
+    "topic": "Software lifecycle",
+    "source_images": [
+      "sem7/Software Design and Analysis/Unknowns/OOAD( SDA ) 139 OOAD_S1_2022.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2022-Spring-S1-Khan-Q2",
+    "course": "CS3004",
+    "teacher": "M. Taimoor Khan",
+    "exam_type": "Sessional 1",
+    "year": 2022,
+    "question_no": "2",
+    "text": "What type of activities are emphasized in the elaboration phase of Rational Unified Process.",
+    "marks": 5,
+    "topic": "Rational Unified Process",
+    "source_images": [
+      "sem7/Software Design and Analysis/Unknowns/OOAD( SDA ) 139 OOAD_S1_2022.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2022-Spring-S1-Khan-Q3",
+    "course": "CS3004",
+    "teacher": "M. Taimoor Khan",
+    "exam_type": "Sessional 1",
+    "year": 2022,
+    "question_no": "3",
+    "text": "Identify Primary actor, Preconditions and success guarantee from the main success scenario [[predicted: of | high]] the use case given below.\nCheck Out Books\n1. The library member provides the System the identity of his membership.\n2. The System confirms that the membership and allows to check out books\n3. The member tells the system the identity of a book this member is checking out.\n4. The System confirms that the book can be issued, calculates the due date based on whether the member type that is a faculty member or a student.\n5. The System maintains the record of the member issuing the book that is to be returned on the calculated [[predicted: due | high]] date. An entry is added into the log file for record.\n6. The System generates a receipt of the book issued with the issue and return dates.\n7. The member may repeat the process for issuing multiple books.",
+    "marks": 10,
+    "topic": "Use case diagrams",
+    "source_images": [
+      "sem7/Software Design and Analysis/Unknowns/OOAD( SDA ) 139 OOAD_S1_2022.jpg"
+    ],
+    "has_prediction": true,
+    "needs_review": true
+  },
+  {
+    "id": "CS3004-2022-Spring-S1-Khan-Q4",
+    "course": "CS3004",
+    "teacher": "M. Taimoor Khan",
+    "exam_type": "Sessional 1",
+    "year": 2022,
+    "question_no": "4",
+    "text": "How maintaining a traceability matrix facilitate in the software development process.",
+    "marks": 5,
+    "topic": "Requirements traceability",
+    "source_images": [
+      "sem7/Software Design and Analysis/Unknowns/OOAD( SDA ) 139 OOAD_S1_2022.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2022-May-S2-Khan-Q1",
+    "course": "CS3004",
+    "teacher": "Dr. M. Taimoor Khan",
+    "exam_type": "Sessional 2",
+    "year": 2022,
+    "question_no": "1",
+    "text": "What type of activities are emphasized in the elaboration phase of Rational Unified Process.",
+    "marks": 10,
+    "topic": "Rational Unified Process",
+    "source_images": [
+      "sem7/Software Design and Analysis/Unknowns/OOAD( SDA ) 140 OOAD_S2_2022.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2022-May-S2-Khan-Q2",
+    "course": "CS3004",
+    "teacher": "Dr. M. Taimoor Khan",
+    "exam_type": "Sessional 2",
+    "year": 2022,
+    "question_no": "2",
+    "text": "Draw partitioned activity diagram for the following scenario. The classes are Member, Book, Librarian, Issue and Receipt.\nCheck Out Books\n1. The library member enters the identity of his membership.\n2. The System confirms that the membership and allows to check out books\n3. The member tells the system the identity of a book this member is checking out.\n4. The System confirms that the book can be issued, calculates the due date based on whether the member’s type that is a faculty member or a student.\n5. The System maintains the record of the member issuing the book that is to be returned on the calculated due date. An entry is added into the log file for record.\n6. The System generates a receipt of the book issued with the issue and return dates.\n7. The member may repeat the process for issuing multiple books.",
+    "marks": 10,
+    "topic": "Activity diagrams",
+    "source_images": [
+      "sem7/Software Design and Analysis/Unknowns/OOAD( SDA ) 140 OOAD_S2_2022.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2022-May-S2-Khan-Q3",
+    "course": "CS3004",
+    "teacher": "Dr. M. Taimoor Khan",
+    "exam_type": "Sessional 2",
+    "year": 2022,
+    "question_no": "3",
+    "text": "Draw partial domain model for the following scenario.\nK-Mart shopping center The K-Mart shopping center is getting more popular in the locality and the influx of people is increasing at the time. In such a situation it is hard for the management to keep track of the stock, purchases and accounts using manual system. They are in desperate need of a computerized system to handle their day to day work load. The products at K-Mart are divided into four categories which are house-hold, fresh food, frozen food and drinks. Each product entail a barcode, name, price, weight, category, manufacturing date, and expiry date and company information. No details of the customer are being stored. When a customer buys something an order-line is stored in the database comprising of the product name price and quantity. An order is prepared from the order line that contains total number of items and total amount. The order is processed through a transaction that contains items, price, time, and date and payment type. The different types of payment that are available for purchases are cash, bank check and credit card. In case of bank check the transaction stores the check number, bank name and branch as well, while in case of credit card it stores the card number, type of card and expiry. The different possible types of credit cards that are acceptable are visa card and master card. Promotion is being offered on items that are relatively steady in sale. The company cuts of their price by some percentage to increase their sale. The system should check whether some promotion is being set for an item and if it is being the case the percent of amount must be deducted from its price. The manager at K-Mart has high hopes from a computerized system that will make life easier for him. He wants to hire you to take care of his trouble.",
+    "marks": 10,
+    "topic": "Domain modelling",
+    "source_images": [
+      "sem7/Software Design and Analysis/Unknowns/OOAD( SDA ) 140 OOAD_S2_2022.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS3004-2023-Fall-S2-Musharaf-Q1",
+    "course": "CS3004",
+    "teacher": "Usama Musharaf",
+    "exam_type": "Sessional 2",
+    "year": 2023,
+    "question_no": "1",
+    "text": "Online Book Store:\nConsider an online book store where the system should allow customers to browse books, add them to their cart, and make purchases. Each book has attributes such as title, author, price, and quantity in stock. Customers can create accounts, add books to their wishlist, and review books they have purchased.\n1. Identify a possible set of objects and their attributes [3].\n2. Identify possible associations between the identified set of objects [3].\n3. Draw a final design model (ready to code) based on a class diagram finalizing attributes and functions [8].\n4. Draw a sequence diagram representing how objects are interacting for any one of the use case of your own choice [6].\nNote: Your sequence diagram should make sense when compared with the class diagram.",
+    "marks": 20,
+    "topic": "Object modelling",
+    "source_images": [
+      "sem7/Software Design and Analysis/Unknowns/SDA 168 SDA_S2_2023.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2023-Fall-S2-Musharaf-Q2",
+    "course": "CS3004",
+    "teacher": "Usama Musharaf",
+    "exam_type": "Sessional 2",
+    "year": 2023,
+    "question_no": "2",
+    "text": "Comment on the code in terms of design flexibility and reusability. Justify your answer with a solid reason.\nclass ClassA {\n    private ClassB classB;\n    public ClassA() {\n        classB = new ClassB();\n    }\n    public void doSomethingInClassA()\n    {\n        System.out.println(\"ClassA is doing something.\");\n        classB.doSomethingInClassB();\n    }\n}\nclass ClassB {\n    private ClassA classA;\n    public ClassB() {\n        classA = new ClassA();\n    }\n    public void doSomethingInClassB() {\n        System.out.println(\"ClassB is doing something.\");\n        classA.doSomethingInClassA();\n    }\n}\npublic class Main {\n    public static void main(String[] args) {\n        ClassA objectA = new ClassA();\n        objectA.doSomethingInClassA();\n    }\n}",
+    "marks": 10,
+    "topic": "Design flexibility and reusability",
+    "source_images": [
+      "sem7/Software Design and Analysis/Unknowns/SDA 168 SDA_S2_2023.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2023-Fall-S2-Musharaf-Q3",
+    "course": "CS3004",
+    "teacher": "Usama Musharaf",
+    "exam_type": "Sessional 2",
+    "year": 2023,
+    "question_no": "3",
+    "text": "Suppose you are designing a system for managing different types of vehicles in a transportation company. How would you use composition over inheritance to create flexible and maintainable design? Provide an example of how you would compose objects instead of relying on deep class hierarchies?",
+    "marks": 10,
+    "topic": "Composition and inheritance",
+    "source_images": [
+      "sem7/Software Design and Analysis/Unknowns/SDA 168 SDA_S2_2023.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2025-Fall-S1-Musharaf-Q1",
+    "course": "CS3004",
+    "teacher": "Usama Musharaf",
+    "exam_type": "Sessional 1",
+    "year": 2025,
+    "question_no": "1",
+    "text": "Differentiate between (max 3 to 4 lines)\na) Software Design and Architecture\nb) Sequential and Incremental Process Model\nc) Requirement Elicitation and Analysis\nd) Include and Extend relationship of Use Case.",
+    "marks": 10,
+    "topic": "Software design fundamentals",
+    "source_images": [
+      "sem7/Software Design and Analysis/Usama Musharaf/Sessional 1 (S1)/Sessional 1 (S1) Usama Musharaf 2025 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2025-Fall-S1-Musharaf-Q2",
+    "course": "CS3004",
+    "teacher": "Usama Musharaf",
+    "exam_type": "Sessional 1",
+    "year": 2025,
+    "question_no": "2",
+    "text": "Software Process Models.\na) A software company is tasked with building a mission-critical air traffic control system and a mobile e-commerce app for a startup. Identify which process model(s) would be most suitable for each project and justify your choices.\nb) A company applied the Waterfall model to develop a social media application. After release, they faced usability issues and user dissatisfaction. Identify the weaknesses of the Waterfall model that contributed to failure in this case. Also, suggest which alternative process model could have prevented these problems and why.",
+    "marks": 10,
+    "topic": "Software process models",
+    "source_images": [
+      "sem7/Software Design and Analysis/Usama Musharaf/Sessional 1 (S1)/Sessional 1 (S1) Usama Musharaf 2025 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2025-Fall-S1-Musharaf-Q3",
+    "course": "CS3004",
+    "teacher": "Usama Musharaf",
+    "exam_type": "Sessional 1",
+    "year": 2025,
+    "question_no": "3",
+    "text": "[[unreadable]]",
+    "marks": null,
+    "topic": "Unknown",
+    "source_images": [
+      "sem7/Software Design and Analysis/Usama Musharaf/Sessional 1 (S1)/Sessional 1 (S1) Usama Musharaf 2025 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true,
+    "review_note": "Page 1 lists three questions. Page 2 is missing. The linked scan is the header evidence only."
+  },
+  {
+    "id": "CS3004-2022-Fall-S1-Musharaf-Q1",
+    "course": "CS3004",
+    "teacher": "Usama Musharaf",
+    "exam_type": "Sessional 1",
+    "year": 2022,
+    "question_no": "1",
+    "text": "Online Shopping is a web-based application intended for online retailers. The main objective of this application is to make it interactive for users. It would make searching, viewing, and selection of a product easier. It contains a sophisticated search engine for the user's to search for products specific to their needs. The search engine will provide the available products based on the user's input. The user can then view the complete specification of each product. They can also view the product reviews and also write their own reviews. The application also provides a drag and drop feature so that a user can add a product to the shopping cart by dragging the item into the shopping cart. Customers can order products on the site and pay using different payment options like a credit card or a debit card. When a customer provides their card details, we want to validate it, run it through a third-party fraud detection system, and then send the details to a payment gateway for processing.\n• Draw a context diagram of the online shopping system.\n• Write all the functional requirements.\n• State some non-functional requirements by establishing a link with functional requirements.",
+    "marks": 15,
+    "topic": "Requirements engineering",
+    "source_images": [
+      "sem7/Software Design and Analysis/Unknowns/SDA 165 SDA_S1_2022(fall).jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS3004-2022-Fall-S1-Musharaf-Q2",
+    "course": "CS3004",
+    "teacher": "Usama Musharaf",
+    "exam_type": "Sessional 1",
+    "year": 2022,
+    "question_no": "2",
+    "text": "Differentiate between (Max 3 or 4 lines)\n• Software Design and Architecture\n• Sequential and Incremental Process Model\n• Requirement Elicitation and Analysis\n• Include and Extend relationship of Use Case",
+    "marks": 10,
+    "topic": "Software design fundamentals",
+    "source_images": [
+      "sem7/Software Design and Analysis/Unknowns/SDA 165 SDA_S1_2022(fall).jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2022-Fall-S1-Musharaf-Q3",
+    "course": "CS3004",
+    "teacher": "Usama Musharaf",
+    "exam_type": "Sessional 1",
+    "year": 2022,
+    "question_no": "3",
+    "text": "SafeHome Surveillance System:\nThe purpose of the SafeHome surveillance system is to keep the home secure in the absence of the homeowner. A homeowner (HO) can use any PC with appropriate browser software to log on to the SafeHome website. By entering his credentials such as user ID and password, the HO gets validated. Once the validation process is done, the HO can have access to all functionality for his/her installed SafeHome system. To access a specific camera view, HO select “surveillance” from the major function buttons displayed and then select “pick a camera” and the floor plan of the house is displayed. HO then selects the camera that he/she is interested in. Alternatively, HO can look at thumbnail snapshots from all cameras simultaneously by selecting “all cameras” as his/her viewing choice. Once the HO chooses a camera, he/she select “view” and a one-frame-per-second view appears in a viewing window that is identified by the camera ID. If HO wants to switch cameras, he/she select “pick a camera” and the original viewing window disappears, and the floor plan of the house is displayed again. HO then selects the camera that he/she is interested in. A new viewing window appears.\n• Identify actors from the scenario given above and link the activities to actors by using an appropriate UML diagram.",
+    "marks": 15,
+    "topic": "Use case diagrams",
+    "source_images": [
+      "sem7/Software Design and Analysis/Unknowns/SDA 165 SDA_S1_2022(fall).jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS3004-2018-Fall-Mid-OOAD-Q1",
+    "course": "CS3004",
+    "teacher": "Taimoor Khan",
+    "exam_type": "Midterm",
+    "year": 2018,
+    "question_no": "1",
+    "text": "Software as a product are different to other physical products. Elaborate it in terms of change, expendibility and maintenance.",
+    "marks": 10,
+    "topic": "Software lifecycle",
+    "source_images": [
+      "sem7/Software Design and Analysis/Unknowns/OOAD( SDA ) 142 ooad-Mid.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true,
+    "printed_course": "Object Oriented Analysis & Design"
+  },
+  {
+    "id": "CS3004-2018-Fall-Mid-OOAD-Q2",
+    "course": "CS3004",
+    "teacher": "Taimoor Khan",
+    "exam_type": "Midterm",
+    "year": 2018,
+    "question_no": "2",
+    "text": "How does the three perspectives of UML facilitate to design a better software.",
+    "marks": 10,
+    "topic": "UML",
+    "source_images": [
+      "sem7/Software Design and Analysis/Unknowns/OOAD( SDA ) 142 ooad-Mid.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false,
+    "printed_course": "Object Oriented Analysis & Design"
+  },
+  {
+    "id": "CS3004-2018-Fall-Mid-OOAD-Q3",
+    "course": "CS3004",
+    "teacher": "Taimoor Khan",
+    "exam_type": "Midterm",
+    "year": 2018,
+    "question_no": "3",
+    "text": "Discuss the criteria that may be considered in choosing an appropriate process model.",
+    "marks": 10,
+    "topic": "Software process models",
+    "source_images": [
+      "sem7/Software Design and Analysis/Unknowns/OOAD( SDA ) 142 ooad-Mid.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false,
+    "printed_course": "Object Oriented Analysis & Design"
+  },
+  {
+    "id": "CS3004-2018-Fall-Mid-OOAD-Q4",
+    "course": "CS3004",
+    "teacher": "Taimoor Khan",
+    "exam_type": "Midterm",
+    "year": 2018,
+    "question_no": "4",
+    "text": "What type of activities are emphasized in the transition phase of Rational Unified Process.",
+    "marks": 10,
+    "topic": "Rational Unified Process",
+    "source_images": [
+      "sem7/Software Design and Analysis/Unknowns/OOAD( SDA ) 142 ooad-Mid.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false,
+    "printed_course": "Object Oriented Analysis & Design"
+  },
+  {
+    "id": "CS3004-2018-Fall-Mid-OOAD-Q5",
+    "course": "CS3004",
+    "teacher": "Taimoor Khan",
+    "exam_type": "Midterm",
+    "year": 2018,
+    "question_no": "5",
+    "text": "Draw use case diagram for the “Check Out Books” scenario.\nCheck Out Books\n1. The library member tells the System the identity of his membership.\n2. The System confirms that the membership and allows to check out books\n3. The member tells the system the identity of a book this member is checking out.\n4. The System confirms that the book can be issued, calculates the due date based on whether the member’s type that is a faculty member or a student.\n5. The System maintains the record of the member issuing the book that is to be returned on the calculated due date. An entry is added into the log file for record.\n6. The System generates a receipt of the book issued with the issue and return dates.\n7. The member may repeat the process for issuing multiple books.",
+    "marks": 10,
+    "topic": "Use case diagrams",
+    "source_images": [
+      "sem7/Software Design and Analysis/Unknowns/OOAD( SDA ) 142 ooad-Mid.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false,
+    "printed_course": "Object Oriented Analysis & Design"
+  },
+  {
+    "id": "CS3004-2018-Fall-Mid-OOAD-Q6",
+    "course": "CS3004",
+    "teacher": "Taimoor Khan",
+    "exam_type": "Midterm",
+    "year": 2018,
+    "question_no": "6",
+    "text": "Draw System Sequence Diagram (SSD) for the “Check Out Books” scenario given in Question 5.",
+    "marks": 10,
+    "topic": "Sequence diagrams",
+    "source_images": [
+      "sem7/Software Design and Analysis/Unknowns/OOAD( SDA ) 142 ooad-Mid.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false,
+    "printed_course": "Object Oriented Analysis & Design"
   }
 ]
