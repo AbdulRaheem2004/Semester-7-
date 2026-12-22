@@ -3126,5 +3126,254 @@
     "has_prediction": false,
     "needs_review": false,
     "printed_course": "Object Oriented Analysis & Design"
+  },
+  {
+    "id": "CS3004-2026-Jan-Final-Musharaf-Q1",
+    "course": "CS3004",
+    "teacher": "Usama Musharaf",
+    "exam_type": "Final (Fall 2025)",
+    "year": 2026,
+    "question_no": "1",
+    "text": "Differentiate between waterfall and incremental process model in the context of different aspects as given below in the table.\nKey Differences\nAspect | Waterfall | Incremental\nFlexibility | |\nRisk | |\nCustomer Involvement | |\nTime to Market | |\nCost | |",
+    "marks": 5,
+    "topic": "Software process models",
+    "source_images": [
+      "sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2025 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2026-Jan-Final-Musharaf-Q2",
+    "course": "CS3004",
+    "teacher": "Usama Musharaf",
+    "exam_type": "Final (Fall 2025)",
+    "year": 2026,
+    "question_no": "2",
+    "text": "A software company is developing an e-commerce platform that supports thousands of concurrent users. The system includes services for user authentication, product catalog, order processing, inventory management, and reporting. Initially, the development team focused mainly on delivering functional features quickly.\nAfter deployment, the system started facing several issues:\n• Security vulnerabilities leading to unauthorized access attempts\n• Difficulty in modifying the system to introduce new discount strategies\n• Occasional system downtime during peak traffic\n• Increased maintenance effort due to tightly coupled components\nThe organization is now reassessing its Software Development Life Cycle (SDLC) practices to better handle quality attributes.\nYour Task:\nIdentify the key quality attributes relevant to this system. For each attribute, specify which SDLC phases they should primarily have been addressed in and justify your choices.",
+    "marks": 5,
+    "topic": "Quality attributes",
+    "source_images": [
+      "sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2025 Page 01.jpg",
+      "sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2025 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2026-Jan-Final-Musharaf-Q3",
+    "course": "CS3004",
+    "teacher": "Usama Musharaf",
+    "exam_type": "Final (Fall 2025)",
+    "year": 2026,
+    "question_no": "3",
+    "text": "Based on your experience with any online shopping store, from a software engineering and requirements analysis perspective, consider the following two stakeholders:\n• Customer\n• Store Administrator\nYour Task:\nDraw a Use Case Diagram for the online shopping system that represents the interaction of above two stakeholders with the system.",
+    "marks": 10,
+    "topic": "Use case diagrams",
+    "source_images": [
+      "sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2025 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2026-Jan-Final-Musharaf-Q4",
+    "course": "CS3004",
+    "teacher": "Usama Musharaf",
+    "exam_type": "Final (Fall 2025)",
+    "year": 2026,
+    "question_no": "4",
+    "text": "An online shopping store allows customers to place orders. Each order goes through multiple states during its lifecycle, such as New, Dispatched, Shipped, and Delivered. Initially, the system was designed using conditional logic (if–else / switch) inside the Order class to handle order behavior for different states.\nYour Task:\n• Identify the problems with handling all order behaviors in a single class.\n• Provide your solution as a class diagram. You do not need to add functions, just draw the static structure. Write a few lines explaining your design and justify how it addresses the problems you identified.",
+    "marks": 10,
+    "topic": "Class diagrams",
+    "source_images": [
+      "sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2025 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2026-Jan-Final-Musharaf-Q5",
+    "course": "CS3004",
+    "teacher": "Usama Musharaf",
+    "exam_type": "Final (Fall 2025)",
+    "year": 2026,
+    "question_no": "5",
+    "text": "A bank has a loan approval system where loan requests are processed based on the requested amount. Different authorities are responsible for approving loans of different ranges:\n• Loan Officer – approves loans up to $10,000\n• Branch Manager – approves loans from $10,001 to $50,000\n• Regional Director – approves loans above $50,000\nThe system should pass the loan request along a chain of approvers until it reaches the correct authority.\nYour Task:\nImplement the Chain of Responsibility pattern in JAVA for the bank loan approval workflow. Each approver should check if they can approve the loan; if not, pass it to the next approver in the chain.",
+    "marks": 15,
+    "topic": "Chain of Responsibility",
+    "source_images": [
+      "sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2025 Page 03.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2026-Jan-Final-Musharaf-Q6",
+    "course": "CS3004",
+    "teacher": "Usama Musharaf",
+    "exam_type": "Final (Fall 2025)",
+    "year": 2026,
+    "question_no": "6",
+    "text": "Suppose you are developing a Report Generation System for a University Management System, where different departments generate reports for both academic and administrative purposes. The system is required to support multiple report types, including Student Performance Reports, Attendance Reports, and Fee Collection Reports, as well as multiple output formats such as PDF, Excel, and HTML.\nREQUIREMENTS: The system should be flexible enough to accommodate future requirements, such as the addition of new report types like Research Publication Reports and new output formats like CSV or JSON. To ensure maintainability and scalability, report types must not be tightly coupled with output formats. This means that adding a new report type should not require any modifications to the existing format-related code, and introducing a new output format should not require changes to existing report classes.\nYour Task:\na) Identify the design problem that would occur if only inheritance were used to combine report types and output formats in classes as given on next page:\n• PerformanceReportPdf, AttendanceReportPdf, FeeReportPdf\n• PerformanceReportHtml, AttendanceReportHtml, FeeReportHtml\nb) Use the most suitable design pattern to solve this problem and justify your answer. Also draw a class diagram showing only the structure of the solution.\nNote: No need to add functions in the class diagram.",
+    "marks": 10,
+    "topic": "Design patterns",
+    "source_images": [
+      "sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2025 Page 03.jpg",
+      "sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2025 Page 04.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2026-Jan-Final-Musharaf-Q7",
+    "course": "CS3004",
+    "teacher": "Usama Musharaf",
+    "exam_type": "Final (Fall 2025)",
+    "year": 2026,
+    "question_no": "7",
+    "text": "An E-commerce system processes payments using Credit Card and Debit Card as shown in the given code snippet:\npublic class OrderService {\n    public void processOrder(String paymentType, double amount) {\n        if (paymentType.equals(\"CREDIT\")) {\n            CreditCardPayment creditCardPayment = new CreditCardPayment();\n            creditCardPayment.pay(amount);\n        } else if (paymentType.equals(\"DEBIT\")) {\n            DebitCardPayment debitCardPayment = new DebitCardPayment();\n            debitCardPayment.pay(amount);\n        }\n    }\n}\npublic class CreditCardPayment {\n    public void pay(double amount) {\n        System.out.println(\"Paid \" + amount + \" using Credit Card\");\n    }\n}\npublic class DebitCardPayment {\n    public void pay(double amount) {\n        System.out.println(\"Paid \" + amount + \" using Debit Card\");\n    }\n}\nThe OrderService directly calls CreditCardPayment and DebitCardPayment classes which shows tight coupling. Adding new payment methods (PayPal, Crypto) requires modifying OrderService class.\nYour task is:\nTo convert this high coupling to low coupling. Re-write the code according to your solution.\nHint (SOLID Principles).",
+    "marks": 10,
+    "topic": "SOLID principles",
+    "source_images": [
+      "sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2025 Page 04.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2026-Jan-Final-Musharaf-Q8",
+    "course": "CS3004",
+    "teacher": "Usama Musharaf",
+    "exam_type": "Final (Fall 2025)",
+    "year": 2026,
+    "question_no": "8",
+    "text": "An e-commerce system is responsible for processing customer orders by performing several operations. These operations include calculating the total price of an order, applying applicable discounts, processing payments, and sending notifications to customers after successful order placement and save order in database. However, a developer has implemented all of these responsibilities within a single codebase as shown in the code snippet.\nclass OrderService {\n    public void processOrder(String paymentType, double amount) {\n        // Calculate discount\n        if (amount > 1000) {\n            amount = amount * 0.9;\n        }\n        // Process payment\n        if (paymentType.equals(\"CARD\")) {\n            System.out.println(\"Processing card payment\");\n        }\n        else if (paymentType.equals(\"PAYPAL\")) {\n            System.out.println(\"Processing PayPal payment\");\n        }\n        // Send notification\n        System.out.println(\"Sending order confirmation email\");\n        // Save order\n        System.out.println(\"Saving order to database\");\n    }\n}\nYour task is:\na) Identify violations of SOLID principles in the above code.\nb) Design a solution (class diagram) without violating SOLID principles.\nc) Draw a sequence diagram showing complete process of placing an order.\nNote: Class diagram should have functions and proper relationships (association, aggregation, composition, inheritance if any)",
+    "marks": 15,
+    "topic": "SOLID principles",
+    "source_images": [
+      "sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2025 Page 05.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS3004-2022-Fall-Final-Musharaf-Q1",
+    "course": "CS3004",
+    "teacher": "Usama Musharaf",
+    "exam_type": "Final",
+    "year": 2022,
+    "question_no": "1",
+    "text": "Library Management System: A Library lends books and magazines to member, who is registered in the system. It also maintains the purchase of new books and magazines for the Library. A member can reserve a book or magazine that is not currently available in the library so that when it is returned or purchased by the library, that person is notified. The library admin can easily create, replace and delete information about the books, members, and reservations in the system. The book transactions are stored in the database. The fine list while the member returns the book after the due date must be generated.\na. Draw a use case diagram by showing actors and their interactions with the system.",
+    "marks": 5,
+    "topic": "Use case diagrams",
+    "source_images": [
+      "sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2022 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2022-Fall-Final-Musharaf-Q2",
+    "course": "CS3004",
+    "teacher": "Usama Musharaf",
+    "exam_type": "Final",
+    "year": 2022,
+    "question_no": "2",
+    "text": "Fire Alarming System: The owner of a large multi-stored building wants to have a computerized fire alarm system for his building. Smoke detectors and fire alarms would be placed in each room of the building. The fire alarm system would monitor the status of these smoke detectors. Whenever a fire condition is reported by any of the smoke detectors, the fire alarm system should determine the location at which the fire condition is reported by any of the smoke detectors, and then sound the alarms only in the neighboring locations. The fire alarm system should also flash an alarm message on the computer console.\n• Object Oriented Analysis is concerned with creating a domain model from the perspective of objects. For your reference, an object domain model of the banking system is given below in Figure 1.\nYour task is to\na. Identify objects for the fire alarm system and find a possible association between objects (no need to show attributes and methods).",
+    "marks": 10,
+    "topic": "Domain modelling",
+    "source_images": [
+      "sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2022 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false,
+    "figure": "data/figures/CS3004-2022-Fall-Final-Musharaf-Q2.png"
+  },
+  {
+    "id": "CS3004-2022-Fall-Final-Musharaf-Q3",
+    "course": "CS3004",
+    "teacher": "Usama Musharaf",
+    "exam_type": "Final",
+    "year": 2022,
+    "question_no": "3",
+    "text": "Vending Machine: A vending machine sells ready-to-eat items (chocolate bars, cookies, candies, etc.). Each item has a price and a name. A customer can buy an item by inserting cash into the machine. The following functional requirements are listed below for the given scenario:\n• The vending machine displays a welcome message with all products and prices.\n• A person should be able to insert cash into the machine & choose an item.\n• The Machine should confirm the inserted cash with the price of the selected item.\n• The machine must display an error in case of insufficient cash or an unavailable item.\n• Finally, if all the above steps succeed then the user gets the selected item.\nYour task is\na. To identify states and draw a class diagram using a state design pattern. Also, reflect implementation details by showing attributes and methods.",
+    "marks": 10,
+    "topic": "State design pattern",
+    "source_images": [
+      "sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2022 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2022-Fall-Final-Musharaf-Q4",
+    "course": "CS3004",
+    "teacher": "Usama Musharaf",
+    "exam_type": "Final",
+    "year": 2022,
+    "question_no": "4",
+    "text": "Suppose we were building the payment module for our e-commerce website. Customers order products on the site and pay using different payment options like a credit card or a debit card. When a customer provides their card details, we want to validate it, run it through a third-party fraud detection system, and then send the details to a payment gateway for processing. The system is designed using the Open-Close Principle and hence it is open for extension and closes for modification as shown in Figure 2.\nAll is well and our system is processing payments as expected. For example, what if the business decides to accept Bitcoins or at some point, the marketing team decides to introduce reward points to increase customer loyalty. Customers get a small number of reward points for each purchase. They can use the points to buy products on the site. Ideally, we should be able to just add a RewardsCard and Bitcoin classes that extends the Payment class and be done with it as shown in Figure 3. But we find that adding it violates the Liskov Substitution Principle!. There are no fraud checks for Reward Cards and no need to send details to payment gateways.\nFigure 3 Class Diagram\nAbstract Class Payments\n-name\n-card_no\n-verification_code\n-expiry_date\nAbstract Methods\n+validate()\n+fraud_checks()\n+send_to_payment_gateway()\nCreditCard → Payments: +validate(), +fraud_check(), +send_to_payment_gateway()\nRewardCard → Payments: +operation1(), +operation2(), +operation3()\nBitcoins → Payments: +operation1(), +operation2(), +operation3()\nDebitCard → Payments: +validate(), +fraud_check(), +send_to_payment_gateway()\nAdding these two classes violates Liskov Substitution Principle\n• How can we fix the design that should be ideal for maintainability? Re-Structure the design and also write some justification about your strategy. While refactoring the design, avoid multi-level inheritance as it can lead our design towards complexity.",
+    "marks": 20,
+    "topic": "SOLID principles",
+    "source_images": [
+      "sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2022 Page 02.jpg",
+      "sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2022 Page 03.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true,
+    "figure": "data/figures/CS3004-2022-Fall-Final-Musharaf-Q4.png"
+  },
+  {
+    "id": "CS3004-2022-Fall-Final-Musharaf-Q5",
+    "course": "CS3004",
+    "teacher": "Usama Musharaf",
+    "exam_type": "Final",
+    "year": 2022,
+    "question_no": "5",
+    "text": "Software Refactoring is the process of restructuring existing design/code without changing its external behavior. As a software designer, you might come across a situation where you need to improve the quality of an existing design. Consider the following design, in which a user creates a post, and then the post content gets saved into MySql. A class diagram (see Figure 4) and code snippet are given for your reference.\nCode Snippet\npublic class CreatePost {\n    private int id;\n    private String title;\n    private String content;\n    MySql post;\n    public void create(int id, String title, String content) {\n        this.id = id;\n        this.title = title;\n        this.content = content;\n    }\n    public void saveToMysql () {\n        MySql post = new MySql();\n        post.save(content);\n    }\n    public void display(){\n        System.out.println(\"ID \" + id);\n        System.out.println(\"Title \" + title);\n        System.out.println(\"Content \" + content);\n    }\n} // end of CreatePost class\npublic class MySql {\n    String mysqlPost;\n    public void save(String post)\n    {\n        mysqlPost = post;\n        System.out.println(\"Post Content saves in MySql database\");\n    }\n} // end of MySql class\npublic class Client {\n    public static void main(String[] args)\n    {\n        CreatePost createpost = new CreatePost();\n        createpost.create(1,\"Inflation\", \"Inflation in Pakistan....\" );\n        createpost.saveToMysql();\n        createpost.display();\n    }\n} // end of client class\nIn the given code snippet, it can be observed that there are some dependencies. A High-level module/class (CreatePost) is depending on the low-level module/class (MySql) or in other words, abstractions are depending on details which is a violation of the dependency inversion principle.\nThe process of storing post content in the Mysql database is tightly coupled with some particular implementations (save () function of MySql class). In the future, if we want to save a post in MongoDB or some other database, we will have to modify our existing code (CreatePost class) which is also a violation of the open-close principle. Once we start messing with code that is already written and tested, there are more chances to introduce bugs.\nYour task is\na. To refactor the design and code to convert strong coupling to weak coupling by using the Dependency Inversion Principle.",
+    "marks": 20,
+    "topic": "SOLID principles",
+    "source_images": [
+      "sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2022 Page 03.jpg",
+      "sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2022 Page 04.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true,
+    "figure": "data/figures/CS3004-2022-Fall-Final-Musharaf-Q5.png"
+  },
+  {
+    "id": "CS3004-2022-Fall-Final-Musharaf-Q6",
+    "course": "CS3004",
+    "teacher": "Usama Musharaf",
+    "exam_type": "Final",
+    "year": 2022,
+    "question_no": "6",
+    "text": "ATM System:\nA local bank intends to install a new automated teller machine (ATM) to allow users (i.e., bank customers) to perform basic financial transactions. ATM users should be able to view their account balance, withdraw cash (i.e., take money out of an account) and deposit funds (i.e., place money into an account). Consider the class diagram in Figure 5 for your reference:\nYour task is to write a complete java code according to the design constraints mentioned below.\n• Each class should have a single responsibility.\n• Behaviour of the system should be open for extension but closed for modifications as shown in Figure 5\n• Use Factory Design Pattern for the delegation of object creation to achieve loose coupling.\nNote: You may make your own intuition about methods/functions.",
+    "marks": 20,
+    "topic": "Factory design pattern",
+    "source_images": [
+      "sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2022 Page 04.jpg",
+      "sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2022 Page 05.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false,
+    "figure": "data/figures/CS3004-2022-Fall-Final-Musharaf-Q6.png"
+  },
+  {
+    "id": "CS3004-2022-Fall-Final-Musharaf-Q7",
+    "course": "CS3004",
+    "teacher": "Usama Musharaf",
+    "exam_type": "Final",
+    "year": 2022,
+    "question_no": "7",
+    "text": "Singleton Design Pattern ensures that there is only one instance of a class and provides a global point of access to it. Consider the scenario of an ATM transaction given in Question # 6 and write a java code to restrict the creation of multiple instances of transaction class.",
+    "marks": 15,
+    "topic": "Singleton design pattern",
+    "source_images": [
+      "sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2022 Page 05.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
   }
 ]

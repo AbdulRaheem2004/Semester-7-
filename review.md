@@ -676,3 +676,112 @@ The purpose of the SafeHome surveillance system is to keep the home secure in th
 Software as a product are different to other physical products. Elaborate it in terms of change, expendibility and maintenance.
 
 ![Original source scan](sem7/Software%20Design%20and%20Analysis/Unknowns/OOAD%28%20SDA%20%29%20142%20ooad-Mid.jpg)
+
+## CS3004-2026-Jan-Final-Musharaf-Q8
+
+An e-commerce system is responsible for processing customer orders by performing several operations. These operations include calculating the total price of an order, applying applicable discounts, processing payments, and sending notifications to customers after successful order placement and save order in database. However, a developer has implemented all of these responsibilities within a single codebase as shown in the code snippet.
+class OrderService {
+    public void processOrder(String paymentType, double amount) {
+        // Calculate discount
+        if (amount > 1000) {
+            amount = amount * 0.9;
+        }
+        // Process payment
+        if (paymentType.equals("CARD")) {
+            System.out.println("Processing card payment");
+        }
+        else if (paymentType.equals("PAYPAL")) {
+            System.out.println("Processing PayPal payment");
+        }
+        // Send notification
+        System.out.println("Sending order confirmation email");
+        // Save order
+        System.out.println("Saving order to database");
+    }
+}
+Your task is:
+a) Identify violations of SOLID principles in the above code.
+b) Design a solution (class diagram) without violating SOLID principles.
+c) Draw a sequence diagram showing complete process of placing an order.
+Note: Class diagram should have functions and proper relationships (association, aggregation, composition, inheritance if any)
+
+![Original source scan](sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202025%20Page%2005.jpg)
+
+## CS3004-2022-Fall-Final-Musharaf-Q4
+
+Suppose we were building the payment module for our e-commerce website. Customers order products on the site and pay using different payment options like a credit card or a debit card. When a customer provides their card details, we want to validate it, run it through a third-party fraud detection system, and then send the details to a payment gateway for processing. The system is designed using the Open-Close Principle and hence it is open for extension and closes for modification as shown in Figure 2.
+All is well and our system is processing payments as expected. For example, what if the business decides to accept Bitcoins or at some point, the marketing team decides to introduce reward points to increase customer loyalty. Customers get a small number of reward points for each purchase. They can use the points to buy products on the site. Ideally, we should be able to just add a RewardsCard and Bitcoin classes that extends the Payment class and be done with it as shown in Figure 3. But we find that adding it violates the Liskov Substitution Principle!. There are no fraud checks for Reward Cards and no need to send details to payment gateways.
+Figure 3 Class Diagram
+Abstract Class Payments
+-name
+-card_no
+-verification_code
+-expiry_date
+Abstract Methods
++validate()
++fraud_checks()
++send_to_payment_gateway()
+CreditCard → Payments: +validate(), +fraud_check(), +send_to_payment_gateway()
+RewardCard → Payments: +operation1(), +operation2(), +operation3()
+Bitcoins → Payments: +operation1(), +operation2(), +operation3()
+DebitCard → Payments: +validate(), +fraud_check(), +send_to_payment_gateway()
+Adding these two classes violates Liskov Substitution Principle
+• How can we fix the design that should be ideal for maintainability? Re-Structure the design and also write some justification about your strategy. While refactoring the design, avoid multi-level inheritance as it can lead our design towards complexity.
+
+![Printed figure](data/figures/CS3004-2022-Fall-Final-Musharaf-Q4.png)
+
+![Original source scan](sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202022%20Page%2002.jpg)
+
+![Original source scan](sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202022%20Page%2003.jpg)
+
+## CS3004-2022-Fall-Final-Musharaf-Q5
+
+Software Refactoring is the process of restructuring existing design/code without changing its external behavior. As a software designer, you might come across a situation where you need to improve the quality of an existing design. Consider the following design, in which a user creates a post, and then the post content gets saved into MySql. A class diagram (see Figure 4) and code snippet are given for your reference.
+Code Snippet
+public class CreatePost {
+    private int id;
+    private String title;
+    private String content;
+    MySql post;
+    public void create(int id, String title, String content) {
+        this.id = id;
+        this.title = title;
+        this.content = content;
+    }
+    public void saveToMysql () {
+        MySql post = new MySql();
+        post.save(content);
+    }
+    public void display(){
+        System.out.println("ID " + id);
+        System.out.println("Title " + title);
+        System.out.println("Content " + content);
+    }
+} // end of CreatePost class
+public class MySql {
+    String mysqlPost;
+    public void save(String post)
+    {
+        mysqlPost = post;
+        System.out.println("Post Content saves in MySql database");
+    }
+} // end of MySql class
+public class Client {
+    public static void main(String[] args)
+    {
+        CreatePost createpost = new CreatePost();
+        createpost.create(1,"Inflation", "Inflation in Pakistan...." );
+        createpost.saveToMysql();
+        createpost.display();
+    }
+} // end of client class
+In the given code snippet, it can be observed that there are some dependencies. A High-level module/class (CreatePost) is depending on the low-level module/class (MySql) or in other words, abstractions are depending on details which is a violation of the dependency inversion principle.
+The process of storing post content in the Mysql database is tightly coupled with some particular implementations (save () function of MySql class). In the future, if we want to save a post in MongoDB or some other database, we will have to modify our existing code (CreatePost class) which is also a violation of the open-close principle. Once we start messing with code that is already written and tested, there are more chances to introduce bugs.
+Your task is
+a. To refactor the design and code to convert strong coupling to weak coupling by using the Dependency Inversion Principle.
+
+![Printed figure](data/figures/CS3004-2022-Fall-Final-Musharaf-Q5.png)
+
+![Original source scan](sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202022%20Page%2003.jpg)
+
+![Original source scan](sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202022%20Page%2004.jpg)

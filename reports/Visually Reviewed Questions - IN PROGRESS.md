@@ -862,6 +862,35 @@ Topic: Architecture and design patterns | Needs review: no
 
 [Original scan](../sem7/Software%20Design%20and%20Analysis/M.%20Taimoor%20Khan/Finals/Final%20M.%20Taimoor%20Khan%202022%20Page%2001.jpg)
 
+## CS3004-2026-Jan-Final-Musharaf-Q5
+
+CS3004 | Usama Musharaf | Final (Fall 2025) | 2026 | Question 5 | Marks: 15
+
+A bank has a loan approval system where loan requests are processed based on the requested amount. Different authorities are responsible for approving loans of different ranges:
+• Loan Officer – approves loans up to $10,000
+• Branch Manager – approves loans from $10,001 to $50,000
+• Regional Director – approves loans above $50,000
+The system should pass the loan request along a chain of approvers until it reaches the correct authority.
+Your Task:
+Implement the Chain of Responsibility pattern in JAVA for the bank loan approval workflow. Each approver should check if they can approve the loan; if not, pass it to the next approver in the chain.
+
+Topic: Chain of Responsibility | Needs review: no
+
+[Original scan](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202025%20Page%2003.jpg)
+
+## CS3004-2026-Jan-Final-Musharaf-Q4
+
+CS3004 | Usama Musharaf | Final (Fall 2025) | 2026 | Question 4 | Marks: 10
+
+An online shopping store allows customers to place orders. Each order goes through multiple states during its lifecycle, such as New, Dispatched, Shipped, and Delivered. Initially, the system was designed using conditional logic (if–else / switch) inside the Order class to handle order behavior for different states.
+Your Task:
+• Identify the problems with handling all order behaviors in a single class.
+• Provide your solution as a class diagram. You do not need to add functions, just draw the static structure. Write a few lines explaining your design and justify how it addresses the problems you identified.
+
+Topic: Class diagrams | Needs review: no
+
+[Original scan](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202025%20Page%2002.jpg)
+
 ## CS3004-2023-Fall-S2-Musharaf-Q3
 
 CS3004 | Usama Musharaf | Sessional 2 | 2023 | Question 3 | Marks: 10
@@ -934,6 +963,25 @@ Topic: Design flexibility and reusability | Needs review: no
 
 [Original scan](../sem7/Software%20Design%20and%20Analysis/Unknowns/SDA%20168%20SDA_S2_2023.jpg)
 
+## CS3004-2026-Jan-Final-Musharaf-Q6
+
+CS3004 | Usama Musharaf | Final (Fall 2025) | 2026 | Question 6 | Marks: 10
+
+Suppose you are developing a Report Generation System for a University Management System, where different departments generate reports for both academic and administrative purposes. The system is required to support multiple report types, including Student Performance Reports, Attendance Reports, and Fee Collection Reports, as well as multiple output formats such as PDF, Excel, and HTML.
+REQUIREMENTS: The system should be flexible enough to accommodate future requirements, such as the addition of new report types like Research Publication Reports and new output formats like CSV or JSON. To ensure maintainability and scalability, report types must not be tightly coupled with output formats. This means that adding a new report type should not require any modifications to the existing format-related code, and introducing a new output format should not require changes to existing report classes.
+Your Task:
+a) Identify the design problem that would occur if only inheritance were used to combine report types and output formats in classes as given on next page:
+• PerformanceReportPdf, AttendanceReportPdf, FeeReportPdf
+• PerformanceReportHtml, AttendanceReportHtml, FeeReportHtml
+b) Use the most suitable design pattern to solve this problem and justify your answer. Also draw a class diagram showing only the structure of the solution.
+Note: No need to add functions in the class diagram.
+
+Topic: Design patterns | Needs review: no
+
+[Original scan](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202025%20Page%2003.jpg)
+
+[Original scan](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202025%20Page%2004.jpg)
+
 ## CS3004-2019-Final-TaimoorKhan-Q1
 
 CS3004 | Taimoor Khan | Final | 2019 | Question 1 | Marks: 20
@@ -960,6 +1008,21 @@ Topic: Domain modelling | Needs review: no
 
 [Original scan](../sem7/Software%20Design%20and%20Analysis/Unknowns/OOAD%28%20SDA%20%29%20145%20OOSD-S1.jpg)
 
+## CS3004-2022-Fall-Final-Musharaf-Q2
+
+CS3004 | Usama Musharaf | Final | 2022 | Question 2 | Marks: 10
+
+Fire Alarming System: The owner of a large multi-stored building wants to have a computerized fire alarm system for his building. Smoke detectors and fire alarms would be placed in each room of the building. The fire alarm system would monitor the status of these smoke detectors. Whenever a fire condition is reported by any of the smoke detectors, the fire alarm system should determine the location at which the fire condition is reported by any of the smoke detectors, and then sound the alarms only in the neighboring locations. The fire alarm system should also flash an alarm message on the computer console.
+• Object Oriented Analysis is concerned with creating a domain model from the perspective of objects. For your reference, an object domain model of the banking system is given below in Figure 1.
+Your task is to
+a. Identify objects for the fire alarm system and find a possible association between objects (no need to show attributes and methods).
+
+Topic: Domain modelling | Needs review: no
+
+![Printed figure](../data/figures/CS3004-2022-Fall-Final-Musharaf-Q2.png)
+
+[Original scan](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202022%20Page%2001.jpg)
+
 ## CS3004-2022-May-S2-Khan-Q3
 
 CS3004 | Dr. M. Taimoor Khan | Sessional 2 | 2022 | Question 3 | Marks: 10
@@ -970,6 +1033,26 @@ K-Mart shopping center The K-Mart shopping center is getting more popular in the
 Topic: Domain modelling | Needs review: yes
 
 [Original scan](../sem7/Software%20Design%20and%20Analysis/Unknowns/OOAD%28%20SDA%20%29%20140%20OOAD_S2_2022.jpg)
+
+## CS3004-2022-Fall-Final-Musharaf-Q6
+
+CS3004 | Usama Musharaf | Final | 2022 | Question 6 | Marks: 20
+
+ATM System:
+A local bank intends to install a new automated teller machine (ATM) to allow users (i.e., bank customers) to perform basic financial transactions. ATM users should be able to view their account balance, withdraw cash (i.e., take money out of an account) and deposit funds (i.e., place money into an account). Consider the class diagram in Figure 5 for your reference:
+Your task is to write a complete java code according to the design constraints mentioned below.
+• Each class should have a single responsibility.
+• Behaviour of the system should be open for extension but closed for modifications as shown in Figure 5
+• Use Factory Design Pattern for the delegation of object creation to achieve loose coupling.
+Note: You may make your own intuition about methods/functions.
+
+Topic: Factory design pattern | Needs review: no
+
+![Printed figure](../data/figures/CS3004-2022-Fall-Final-Musharaf-Q6.png)
+
+[Original scan](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202022%20Page%2004.jpg)
+
+[Original scan](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202022%20Page%2005.jpg)
 
 ## CS3004-2019-Final-TaimoorKhan-Q5
 
@@ -1017,6 +1100,26 @@ Note: Your sequence diagram should make sense when compared with the class diagr
 Topic: Object modelling | Needs review: no
 
 [Original scan](../sem7/Software%20Design%20and%20Analysis/Unknowns/SDA%20168%20SDA_S2_2023.jpg)
+
+## CS3004-2026-Jan-Final-Musharaf-Q2
+
+CS3004 | Usama Musharaf | Final (Fall 2025) | 2026 | Question 2 | Marks: 5
+
+A software company is developing an e-commerce platform that supports thousands of concurrent users. The system includes services for user authentication, product catalog, order processing, inventory management, and reporting. Initially, the development team focused mainly on delivering functional features quickly.
+After deployment, the system started facing several issues:
+• Security vulnerabilities leading to unauthorized access attempts
+• Difficulty in modifying the system to introduce new discount strategies
+• Occasional system downtime during peak traffic
+• Increased maintenance effort due to tightly coupled components
+The organization is now reassessing its Software Development Life Cycle (SDLC) practices to better handle quality attributes.
+Your Task:
+Identify the key quality attributes relevant to this system. For each attribute, specify which SDLC phases they should primarily have been addressed in and justify your choices.
+
+Topic: Quality attributes | Needs review: no
+
+[Original scan](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202025%20Page%2001.jpg)
+
+[Original scan](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202025%20Page%2002.jpg)
 
 ## CS3004-2019-Sessional2-TaimoorKhan-Q1
 
@@ -1120,6 +1223,162 @@ Topic: Requirements traceability | Needs review: no
 
 [Original scan](../sem7/Software%20Design%20and%20Analysis/Unknowns/OOAD%28%20SDA%20%29%20139%20OOAD_S1_2022.jpg)
 
+## CS3004-2022-Fall-Final-Musharaf-Q4
+
+CS3004 | Usama Musharaf | Final | 2022 | Question 4 | Marks: 20
+
+Suppose we were building the payment module for our e-commerce website. Customers order products on the site and pay using different payment options like a credit card or a debit card. When a customer provides their card details, we want to validate it, run it through a third-party fraud detection system, and then send the details to a payment gateway for processing. The system is designed using the Open-Close Principle and hence it is open for extension and closes for modification as shown in Figure 2.
+All is well and our system is processing payments as expected. For example, what if the business decides to accept Bitcoins or at some point, the marketing team decides to introduce reward points to increase customer loyalty. Customers get a small number of reward points for each purchase. They can use the points to buy products on the site. Ideally, we should be able to just add a RewardsCard and Bitcoin classes that extends the Payment class and be done with it as shown in Figure 3. But we find that adding it violates the Liskov Substitution Principle!. There are no fraud checks for Reward Cards and no need to send details to payment gateways.
+Figure 3 Class Diagram
+Abstract Class Payments
+-name
+-card_no
+-verification_code
+-expiry_date
+Abstract Methods
++validate()
++fraud_checks()
++send_to_payment_gateway()
+CreditCard → Payments: +validate(), +fraud_check(), +send_to_payment_gateway()
+RewardCard → Payments: +operation1(), +operation2(), +operation3()
+Bitcoins → Payments: +operation1(), +operation2(), +operation3()
+DebitCard → Payments: +validate(), +fraud_check(), +send_to_payment_gateway()
+Adding these two classes violates Liskov Substitution Principle
+• How can we fix the design that should be ideal for maintainability? Re-Structure the design and also write some justification about your strategy. While refactoring the design, avoid multi-level inheritance as it can lead our design towards complexity.
+
+Topic: SOLID principles | Needs review: yes
+
+![Printed figure](../data/figures/CS3004-2022-Fall-Final-Musharaf-Q4.png)
+
+[Original scan](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202022%20Page%2002.jpg)
+
+[Original scan](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202022%20Page%2003.jpg)
+
+## CS3004-2022-Fall-Final-Musharaf-Q5
+
+CS3004 | Usama Musharaf | Final | 2022 | Question 5 | Marks: 20
+
+Software Refactoring is the process of restructuring existing design/code without changing its external behavior. As a software designer, you might come across a situation where you need to improve the quality of an existing design. Consider the following design, in which a user creates a post, and then the post content gets saved into MySql. A class diagram (see Figure 4) and code snippet are given for your reference.
+Code Snippet
+public class CreatePost {
+    private int id;
+    private String title;
+    private String content;
+    MySql post;
+    public void create(int id, String title, String content) {
+        this.id = id;
+        this.title = title;
+        this.content = content;
+    }
+    public void saveToMysql () {
+        MySql post = new MySql();
+        post.save(content);
+    }
+    public void display(){
+        System.out.println("ID " + id);
+        System.out.println("Title " + title);
+        System.out.println("Content " + content);
+    }
+} // end of CreatePost class
+public class MySql {
+    String mysqlPost;
+    public void save(String post)
+    {
+        mysqlPost = post;
+        System.out.println("Post Content saves in MySql database");
+    }
+} // end of MySql class
+public class Client {
+    public static void main(String[] args)
+    {
+        CreatePost createpost = new CreatePost();
+        createpost.create(1,"Inflation", "Inflation in Pakistan...." );
+        createpost.saveToMysql();
+        createpost.display();
+    }
+} // end of client class
+In the given code snippet, it can be observed that there are some dependencies. A High-level module/class (CreatePost) is depending on the low-level module/class (MySql) or in other words, abstractions are depending on details which is a violation of the dependency inversion principle.
+The process of storing post content in the Mysql database is tightly coupled with some particular implementations (save () function of MySql class). In the future, if we want to save a post in MongoDB or some other database, we will have to modify our existing code (CreatePost class) which is also a violation of the open-close principle. Once we start messing with code that is already written and tested, there are more chances to introduce bugs.
+Your task is
+a. To refactor the design and code to convert strong coupling to weak coupling by using the Dependency Inversion Principle.
+
+Topic: SOLID principles | Needs review: yes
+
+![Printed figure](../data/figures/CS3004-2022-Fall-Final-Musharaf-Q5.png)
+
+[Original scan](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202022%20Page%2003.jpg)
+
+[Original scan](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202022%20Page%2004.jpg)
+
+## CS3004-2026-Jan-Final-Musharaf-Q7
+
+CS3004 | Usama Musharaf | Final (Fall 2025) | 2026 | Question 7 | Marks: 10
+
+An E-commerce system processes payments using Credit Card and Debit Card as shown in the given code snippet:
+public class OrderService {
+    public void processOrder(String paymentType, double amount) {
+        if (paymentType.equals("CREDIT")) {
+            CreditCardPayment creditCardPayment = new CreditCardPayment();
+            creditCardPayment.pay(amount);
+        } else if (paymentType.equals("DEBIT")) {
+            DebitCardPayment debitCardPayment = new DebitCardPayment();
+            debitCardPayment.pay(amount);
+        }
+    }
+}
+public class CreditCardPayment {
+    public void pay(double amount) {
+        System.out.println("Paid " + amount + " using Credit Card");
+    }
+}
+public class DebitCardPayment {
+    public void pay(double amount) {
+        System.out.println("Paid " + amount + " using Debit Card");
+    }
+}
+The OrderService directly calls CreditCardPayment and DebitCardPayment classes which shows tight coupling. Adding new payment methods (PayPal, Crypto) requires modifying OrderService class.
+Your task is:
+To convert this high coupling to low coupling. Re-write the code according to your solution.
+Hint (SOLID Principles).
+
+Topic: SOLID principles | Needs review: no
+
+[Original scan](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202025%20Page%2004.jpg)
+
+## CS3004-2026-Jan-Final-Musharaf-Q8
+
+CS3004 | Usama Musharaf | Final (Fall 2025) | 2026 | Question 8 | Marks: 15
+
+An e-commerce system is responsible for processing customer orders by performing several operations. These operations include calculating the total price of an order, applying applicable discounts, processing payments, and sending notifications to customers after successful order placement and save order in database. However, a developer has implemented all of these responsibilities within a single codebase as shown in the code snippet.
+class OrderService {
+    public void processOrder(String paymentType, double amount) {
+        // Calculate discount
+        if (amount > 1000) {
+            amount = amount * 0.9;
+        }
+        // Process payment
+        if (paymentType.equals("CARD")) {
+            System.out.println("Processing card payment");
+        }
+        else if (paymentType.equals("PAYPAL")) {
+            System.out.println("Processing PayPal payment");
+        }
+        // Send notification
+        System.out.println("Sending order confirmation email");
+        // Save order
+        System.out.println("Saving order to database");
+    }
+}
+Your task is:
+a) Identify violations of SOLID principles in the above code.
+b) Design a solution (class diagram) without violating SOLID principles.
+c) Draw a sequence diagram showing complete process of placing an order.
+Note: Class diagram should have functions and proper relationships (association, aggregation, composition, inheritance if any)
+
+Topic: SOLID principles | Needs review: yes
+
+[Original scan](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202025%20Page%2005.jpg)
+
 ## CS3004-2019-Final-TaimoorKhan-Q4
 
 CS3004 | Taimoor Khan | Final | 2019 | Question 4 | Marks: 20
@@ -1144,6 +1403,16 @@ Topic: Sequence diagrams | Needs review: no
 Printed course: Object Oriented Analysis & Design
 
 [Original scan](../sem7/Software%20Design%20and%20Analysis/Unknowns/OOAD%28%20SDA%20%29%20142%20ooad-Mid.jpg)
+
+## CS3004-2022-Fall-Final-Musharaf-Q7
+
+CS3004 | Usama Musharaf | Final | 2022 | Question 7 | Marks: 15
+
+Singleton Design Pattern ensures that there is only one instance of a class and provides a global point of access to it. Consider the scenario of an ATM transaction given in Question # 6 and write a java code to restrict the creation of multiple instances of transaction class.
+
+Topic: Singleton design pattern | Needs review: no
+
+[Original scan](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202022%20Page%2005.jpg)
 
 ## CS3004-2026-Fall-S1-Rehman-Q2
 
@@ -1266,6 +1535,40 @@ b) A company applied the Waterfall model to develop a social media application. 
 Topic: Software process models | Needs review: no
 
 [Original scan](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Usama%20Musharaf%202025%20Page%2001.jpg)
+
+## CS3004-2026-Jan-Final-Musharaf-Q1
+
+CS3004 | Usama Musharaf | Final (Fall 2025) | 2026 | Question 1 | Marks: 5
+
+Differentiate between waterfall and incremental process model in the context of different aspects as given below in the table.
+Key Differences
+Aspect | Waterfall | Incremental
+Flexibility | |
+Risk | |
+Customer Involvement | |
+Time to Market | |
+Cost | |
+
+Topic: Software process models | Needs review: no
+
+[Original scan](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202025%20Page%2001.jpg)
+
+## CS3004-2022-Fall-Final-Musharaf-Q3
+
+CS3004 | Usama Musharaf | Final | 2022 | Question 3 | Marks: 10
+
+Vending Machine: A vending machine sells ready-to-eat items (chocolate bars, cookies, candies, etc.). Each item has a price and a name. A customer can buy an item by inserting cash into the machine. The following functional requirements are listed below for the given scenario:
+• The vending machine displays a welcome message with all products and prices.
+• A person should be able to insert cash into the machine & choose an item.
+• The Machine should confirm the inserted cash with the price of the selected item.
+• The machine must display an error in case of insufficient cash or an unavailable item.
+• Finally, if all the above steps succeed then the user gets the selected item.
+Your task is
+a. To identify states and draw a class diagram using a state design pattern. Also, reflect implementation details by showing attributes and methods.
+
+Topic: State design pattern | Needs review: no
+
+[Original scan](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202022%20Page%2002.jpg)
 
 ## CS3004-2019-Final-TaimoorKhan-Q2
 
@@ -1400,6 +1703,17 @@ Topic: Use case diagrams | Needs review: no
 
 [Original scan](../sem7/Software%20Design%20and%20Analysis/Unknowns/SDA%20169%20SDA_Sessional-1.jpg)
 
+## CS3004-2022-Fall-Final-Musharaf-Q1
+
+CS3004 | Usama Musharaf | Final | 2022 | Question 1 | Marks: 5
+
+Library Management System: A Library lends books and magazines to member, who is registered in the system. It also maintains the purchase of new books and magazines for the Library. A member can reserve a book or magazine that is not currently available in the library so that when it is returned or purchased by the library, that person is notified. The library admin can easily create, replace and delete information about the books, members, and reservations in the system. The book transactions are stored in the database. The fine list while the member returns the book after the due date must be generated.
+a. Draw a use case diagram by showing actors and their interactions with the system.
+
+Topic: Use case diagrams | Needs review: no
+
+[Original scan](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202022%20Page%2001.jpg)
+
 ## CS3004-2022-Spring-S1-Khan-Q3
 
 CS3004 | M. Taimoor Khan | Sessional 1 | 2022 | Question 3 | Marks: 10
@@ -1429,6 +1743,20 @@ The purpose of the SafeHome surveillance system is to keep the home secure in th
 Topic: Use case diagrams | Needs review: yes
 
 [Original scan](../sem7/Software%20Design%20and%20Analysis/Unknowns/SDA%20165%20SDA_S1_2022%28fall%29.jpg)
+
+## CS3004-2026-Jan-Final-Musharaf-Q3
+
+CS3004 | Usama Musharaf | Final (Fall 2025) | 2026 | Question 3 | Marks: 10
+
+Based on your experience with any online shopping store, from a software engineering and requirements analysis perspective, consider the following two stakeholders:
+• Customer
+• Store Administrator
+Your Task:
+Draw a Use Case Diagram for the online shopping system that represents the interaction of above two stakeholders with the system.
+
+Topic: Use case diagrams | Needs review: no
+
+[Original scan](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202025%20Page%2002.jpg)
 
 ## CS3004-2026-Fall-S1-Rehman-Q3
 

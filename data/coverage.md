@@ -1,6 +1,6 @@
 # Scan coverage
 
-192 records reference 78 of 266 images. A reference can cover only part of a page. Alternate copies are included.
+207 records reference 88 of 266 images. A reference can cover only part of a page. Alternate copies are included.
 
 ## Images without a question reference
 
@@ -181,14 +181,4 @@
 - [sem7/Software Design and Analysis/Unknowns/SDA 151 Final_Spring-2025-1.jpg](../sem7/Software%20Design%20and%20Analysis/Unknowns/SDA%20151%20Final_Spring-2025-1.jpg)
 - [sem7/Software Design and Analysis/Unknowns/SDA 152 Final_Spring-2025-2.jpg](../sem7/Software%20Design%20and%20Analysis/Unknowns/SDA%20152%20Final_Spring-2025-2.jpg)
 - [sem7/Software Design and Analysis/Unknowns/SDA 153 Final_Spring-2025-3.jpg](../sem7/Software%20Design%20and%20Analysis/Unknowns/SDA%20153%20Final_Spring-2025-3.jpg)
-- [sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2022 Page 01.jpg](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202022%20Page%2001.jpg)
-- [sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2022 Page 02.jpg](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202022%20Page%2002.jpg)
-- [sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2022 Page 03.jpg](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202022%20Page%2003.jpg)
-- [sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2022 Page 04.jpg](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202022%20Page%2004.jpg)
-- [sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2022 Page 05.jpg](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202022%20Page%2005.jpg)
-- [sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2025 Page 01.jpg](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202025%20Page%2001.jpg)
-- [sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2025 Page 02.jpg](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202025%20Page%2002.jpg)
-- [sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2025 Page 03.jpg](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202025%20Page%2003.jpg)
-- [sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2025 Page 04.jpg](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202025%20Page%2004.jpg)
-- [sem7/Software Design and Analysis/Usama Musharaf/Finals/Final Usama Musharaf 2025 Page 05.jpg](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202025%20Page%2005.jpg)
 - [sem7/Software Design and Analysis/Usama Musharaf/Sessional 1 (S1)/Sessional 1 (S1) Usama Musharaf 2023 Page 01.jpg](../sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Usama%20Musharaf%202023%20Page%2001.jpg)
