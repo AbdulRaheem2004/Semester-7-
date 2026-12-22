@@ -1088,5 +1088,952 @@
     ],
     "has_prediction": false,
     "needs_review": true
+  },
+  {
+    "id": "CS3004-2019-Final-TaimoorKhan-Q1",
+    "course": "CS3004",
+    "teacher": "Taimoor Khan",
+    "exam_type": "Final",
+    "year": 2019,
+    "question_no": "1",
+    "text": "Draw domain model and class diagram for the following scenario. [10 + 10 Marks]\n\nA hockey league is made up of at least four hockey teams. Each hockey team is composed of six to twelve players. One player captains the team. A team has a number and a record. Players have a number and a position. Hockey teams play games against each other. Each game has a score and location. Teams are sometimes lead by a coach. A coach has a level of accreditation and a number of years of experience. One coach can couch multiple teams. Coaches and players have names and addresses.",
+    "marks": 20,
+    "topic": "Domain and class modelling",
+    "source_images": [
+      "sem7/Software Design and Analysis/Taimoor Khan/Finals/Final Taimoor Khan 2019 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2019-Final-TaimoorKhan-Q2",
+    "course": "CS3004",
+    "teacher": "Taimoor Khan",
+    "exam_type": "Final",
+    "year": 2019,
+    "question_no": "2",
+    "text": "Draw system sequence diagram for the following scenario. Write operation contracts and draw operation contract diagram for the system event ‘selecting ingredients’. [10 + 5 + 10 Marks]\n\nThis cooking App will advise the recipe of cooking food, but, not tell you the ingredients. In fact, it will first ask the users about the available ingredients and will come up with a dish that can be made with those ingredients on its own, so that the user won’t have to rush for other additives.",
+    "marks": 25,
+    "topic": "System sequence diagrams and contracts",
+    "source_images": [
+      "sem7/Software Design and Analysis/Taimoor Khan/Finals/Final Taimoor Khan 2019 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2019-Final-TaimoorKhan-Q3",
+    "course": "CS3004",
+    "teacher": "Taimoor Khan",
+    "exam_type": "Final",
+    "year": 2019,
+    "question_no": "3",
+    "text": "Draw use case diagram having all requirements and the associated actors. [10 Marks]\n\nFind a tutor in your locality App helps to find tutors in a given city. Within a city the tutors may be searched for specific skills and experience. A list of relevant tutors is returned. Students can visit tutor profiles and read their reviews. A student can request for the services of a tutor mentioning location and timing. The tutor may accept, reject or respond with a query. Students are allowed to review tutors after completing the course from them.",
+    "marks": 10,
+    "topic": "Use case diagrams",
+    "source_images": [
+      "sem7/Software Design and Analysis/Taimoor Khan/Finals/Final Taimoor Khan 2019 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2019-Final-TaimoorKhan-Q4",
+    "course": "CS3004",
+    "teacher": "Taimoor Khan",
+    "exam_type": "Final",
+    "year": 2019,
+    "question_no": "4",
+    "text": "Draw sequence diagram for the following scenario. Draw partitioned activity diagram as well. [10 + 10 Marks]\n\nPromotion is being offered on items that are relatively steady in sale. The items on promotion have their prices cut down by a given percentage when purchased in bulk. The system should check whether the items purchased are on promotion and is more than the quantity required for promotion, the amount is deducted by the given percentage to lower the price. Other items are sold normally.\nNote: Possible classes can be Item, Sale, Promotion.",
+    "marks": 20,
+    "topic": "Sequence and activity diagrams",
+    "source_images": [
+      "sem7/Software Design and Analysis/Taimoor Khan/Finals/Final Taimoor Khan 2019 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2019-Final-TaimoorKhan-Q5",
+    "course": "CS3004",
+    "teacher": "Taimoor Khan",
+    "exam_type": "Final",
+    "year": 2019,
+    "question_no": "5",
+    "text": "Briefly answer the following. [5 + 5 + 5 + 5 + 5 Marks]\n(a) Considering GRASP patterns, what is the impact of information expert on cohesion and coupling.\n(b) What classes can create objects of other classes following the creator pattern.\n(c) Differentiate between the types of requirements.\n(d) Differentiate between strict and relaxed layered logical architecture of a software.\n(e) What are the advantages of agile process models.",
+    "marks": 25,
+    "topic": "GRASP, requirements and architecture",
+    "source_images": [
+      "sem7/Software Design and Analysis/Taimoor Khan/Finals/Final Taimoor Khan 2019 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2019-Sessional1-TaimoorKhan-Q1",
+    "course": "CS3004",
+    "teacher": "Taimoor Khan",
+    "exam_type": "Sessional 1",
+    "year": 2019,
+    "question_no": "1",
+    "text": "Scenario: In order to publish a story book, the writer drafts a story that is reviewed by the proofreader. Then the editor suggest changes to the story. The changes are incorporated by the writer. The revisions may undergo multiple cycles. Finally, the editor proceeds with the publication process.\n\nWrite Use case for publishing a story book using the above scenario. It should have the following information: Title; Primary actor; Secondary actor(s); Stakeholders; Precondition; Main success scenario; Post-condition.",
+    "marks": 10,
+    "topic": "Use cases",
+    "source_images": [
+      "sem7/Software Design and Analysis/Taimoor Khan/Sessional 1 (S1)/Sessional 1 (S1) Taimoor Khan 2019 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2019-Sessional1-TaimoorKhan-Q2",
+    "course": "CS3004",
+    "teacher": "Taimoor Khan",
+    "exam_type": "Sessional 1",
+    "year": 2019,
+    "question_no": "2",
+    "text": "Scenario: In order to publish a story book, the writer drafts a story that is reviewed by the proofreader. Then the editor suggest changes to the story. The changes are incorporated by the writer. The revisions may undergo multiple cycles. Finally, the editor proceeds with the publication process.\n\nIdentify entities and their attributes from the above scenario.",
+    "marks": 5,
+    "topic": "Domain modelling",
+    "source_images": [
+      "sem7/Software Design and Analysis/Taimoor Khan/Sessional 1 (S1)/Sessional 1 (S1) Taimoor Khan 2019 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2019-Sessional1-TaimoorKhan-Q3",
+    "course": "CS3004",
+    "teacher": "Taimoor Khan",
+    "exam_type": "Sessional 1",
+    "year": 2019,
+    "question_no": "3",
+    "text": "What are the specific properties of Rational Unified Process Model that distinguish it from other agile process models like Extreme programming. What are the RUP recommendations for the umbrella activities.",
+    "marks": 10,
+    "topic": "Software process models",
+    "source_images": [
+      "sem7/Software Design and Analysis/Taimoor Khan/Sessional 1 (S1)/Sessional 1 (S1) Taimoor Khan 2019 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS3004-2019-Sessional1-TaimoorKhan-Q4",
+    "course": "CS3004",
+    "teacher": "Taimoor Khan",
+    "exam_type": "Sessional 1",
+    "year": 2019,
+    "question_no": "4",
+    "text": "Which problem of waterfall model is addressed by rapid prototyping model.",
+    "marks": 5,
+    "topic": "Software process models",
+    "source_images": [
+      "sem7/Software Design and Analysis/Taimoor Khan/Sessional 1 (S1)/Sessional 1 (S1) Taimoor Khan 2019 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2019-Sessional2-TaimoorKhan-Q1",
+    "course": "CS3004",
+    "teacher": "Taimoor Khan",
+    "exam_type": "Sessional 2",
+    "year": 2019,
+    "question_no": "1",
+    "text": "Briefly answer the following. [5 + 5 + 5 Marks]\n(a) What is the objective of having an inception phase.\n(b) Which practices are to avoid while at inception phase.\n(c) Reason how the elaboration phase of RUP is different from Requirements gathering phase of the waterfall model.",
+    "marks": 15,
+    "topic": "RUP process phases",
+    "source_images": [
+      "sem7/Software Design and Analysis/Taimoor Khan/Sessional2/Sessional 2 Taimoor Khan 2019 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3004-2019-Sessional2-TaimoorKhan-Q2",
+    "course": "CS3004",
+    "teacher": "Taimoor Khan",
+    "exam_type": "Sessional 2",
+    "year": 2019,
+    "question_no": "2",
+    "text": "Draw the following diagrams for the given scenario. [5 + 5 + 5 Marks]\n(a) Use case diagram\n(b) Activity diagram\n(c) Domain model\n\nThe eChat system should allow logged in users to send messages to each other which requires the sender to know the userID of the receiver. Sharing files need to pass the size constraint and require approval from admin. The message time of both the sender and receiver’s location is shown, where the time information is received from a third-party software by providing the location.",
+    "marks": 15,
+    "topic": "Use case, activity and domain modelling",
+    "source_images": [
+      "sem7/Software Design and Analysis/Taimoor Khan/Sessional2/Sessional 2 Taimoor Khan 2019 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2025-Fall-Sessional1-MaqsoodArshiAbbasi-Q1",
+    "course": "EE2003",
+    "teacher": "Maqsood M. Khan, Arshi Parvez and M. Usman Abbasi",
+    "exam_type": "Sessional 1",
+    "year": 2025,
+    "question_no": "1",
+    "text": "(a) Compute the address lines, if the memory size is 512 Megabytes and each slot is byte addressable.\n(b) What will be the starting and the ending address (in Hex)?\n(c) What if the number of addresses are increased by 10, how many further address lines need to be added?\n[Marks: 5+2+3]",
+    "marks": 10,
+    "topic": "Memory addressing",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Dr. Maqsood M. Khan, Ms. Arshi Parvez & Dr. M. Usman Abbasi/Sessional 1 (S1)/Sessional 1 (S1) Dr. Maqsood M. Khan, Ms. Arshi Parvez & Dr. M. Usman Abbasi 2025 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2025-Fall-Sessional1-MaqsoodArshiAbbasi-Q2",
+    "course": "EE2003",
+    "teacher": "Maqsood M. Khan, Arshi Parvez and M. Usman Abbasi",
+    "exam_type": "Sessional 1",
+    "year": 2025,
+    "question_no": "2",
+    "text": "Write an 8088-assembly program to multiply two numbers (num1 × num2) using repeated addition. Keep a loop where num1 is added num2 times. Use JNZ to check if loop counter is finished. [Marks: 10]",
+    "marks": 10,
+    "topic": "Assembly loops and arithmetic",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Dr. Maqsood M. Khan, Ms. Arshi Parvez & Dr. M. Usman Abbasi/Sessional 1 (S1)/Sessional 1 (S1) Dr. Maqsood M. Khan, Ms. Arshi Parvez & Dr. M. Usman Abbasi 2025 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2025-Fall-Sessional1-MaqsoodArshiAbbasi-Q3",
+    "course": "EE2003",
+    "teacher": "Maqsood M. Khan, Arshi Parvez and M. Usman Abbasi",
+    "exam_type": "Sessional 1",
+    "year": 2025,
+    "question_no": "3",
+    "text": "Consider the following code fragment for the iAPX-88 architecture: [Marks: 2+2+2+2+2]\n```asm\nMOV AL, 7FH\nADD AL, 01H\nSUB AL, 80H\nADD AL, 7FH\n```\nAfter the execution of this sequence, determine the status (set = 1 or cleared = 0) of the following flags:\n1. Zero Flag (ZF)\n2. Sign Flag (SF)\n3. Carry Flag (CF)\n4. Auxiliary Carry Flag (AF)\n5. Overflow Flag (OF)",
+    "marks": 10,
+    "topic": "Assembly flags",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Dr. Maqsood M. Khan, Ms. Arshi Parvez & Dr. M. Usman Abbasi/Sessional 1 (S1)/Sessional 1 (S1) Dr. Maqsood M. Khan, Ms. Arshi Parvez & Dr. M. Usman Abbasi 2025 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2025-Fall-Sessional1-MaqsoodArshiAbbasi-Q4",
+    "course": "EE2003",
+    "teacher": "Maqsood M. Khan, Arshi Parvez and M. Usman Abbasi",
+    "exam_type": "Sessional 1",
+    "year": 2025,
+    "question_no": "4",
+    "text": "What is the value of the following after the execution of the code? [Marks: 10]\n(a) AX register (before the interrupt value 0x4c00 is inserted in AX).\n(b) Value at address location num3 (1-byte) and num3+1 (1-byte).\nInstructions: The answer must be in Hex and neatly written in a square box.\n```asm\nORG 0x0100\nMOV AX, [NUM1]\nMOV BL, [NUM1+1]\nMOV BH, [NUM2]\nADD BX, AX\nMOV CL, [NUM2+1]\nMOV AX, CX\nADD AX, BX\nMOV [NUM3], AX\nMOV AX, 0x4C00\nINT 0x21\nNUM1: DB 0x64, 0xC8, 0x96\nNUM2: DW 0x0BB8, 0x0FA0\nNUM3: DB 0, 0, 0, 0\n```",
+    "marks": 10,
+    "topic": "Assembly addressing and register tracing",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Dr. Maqsood M. Khan, Ms. Arshi Parvez & Dr. M. Usman Abbasi/Sessional 1 (S1)/Sessional 1 (S1) Dr. Maqsood M. Khan, Ms. Arshi Parvez & Dr. M. Usman Abbasi 2025 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3002-2026-Fall-S1-AminJeehan-Q2(firstoccurrence)",
+    "course": "CS3002",
+    "teacher": "Dr. Muhammad Amin, Ms. Sanaa Jeehan",
+    "exam_type": "Sessional 1",
+    "year": 2026,
+    "question_no": "2 (first occurrence)",
+    "text": "a) An attacker has obtained approximately 85% of the bits of a 128-bit AES key, while the remaining key bits are unknown. Discuss whether this partial knowledge allows the attacker to recover a corresponding portion of the plaintext. Support your reasoning by explaining how the AES key expansion propagates the original key into the round keys and how these round keys are used during AES encryption. [5]\nb) Assume an extended ceaser cipher that uses an input alphabet of 36 characters: the 26 lowercase English letters, followed by the 10 digits (0 to 9). The general Caesar cipher takes a plaintext letter p and a key k as input and produces a ciphertext letter C as output. Give the decryption equation for this extended cipher. Declare and define each variable you use. [5]\nc) What is Blum Blum Shub? [bonus]",
+    "marks": 10,
+    "topic": "Symmetric encryption",
+    "source_images": [
+      "sem7/Information Security/Dr. Muhammad Amin & Ms. Sanaa Jeehan/Sessional 1 (S1)/Sessional 1 (S1) Dr. Muhammad Amin & Ms. Sanaa Jeehan 2026 Page 01.jpg",
+      "sem7/Information Security/Muhammad Amin and Sana Jehan/Sessional 1 (S1)/Facebook Sessional 1 Muhammad Amin and Sana Jehan 2026 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS3002-2026-Fall-S1-AminJeehan-Q2(secondoccurrence)",
+    "course": "CS3002",
+    "teacher": "Dr. Muhammad Amin, Ms. Sanaa Jeehan",
+    "exam_type": "Sessional 1",
+    "year": 2026,
+    "question_no": "2 (second occurrence)",
+    "text": "Consider the following 16-bit plaintext and 16-bit key for S-AES:\n16-bit Plaintext, P: 1101 0111 0010 1000\n16-bit Key, K: 0100 1010 1111 0100\na) Perform Key Expansion to generate the round keys.\nb) Encrypt the plain text using S-AES. Show the steps for:\n- AddRoundKey - SubNibble - ShiftRows - MixColumns\nc) Give the final ciphertext. Show complete calculations for each step for full marks. Use the following S-AES S-box for substitution:\n\n```\nnibble  S-box(nibble)  nibble  S-box(nibble)\n0000    1001           1000    0110\n0001    0100           1001    0010\n0010    1010           1010    0000\n0011    1011           1011    0011\n0100    1101           1100    1100\n0101    0001           1101    1110\n0110    1000           1110    1111\n0111    0101           1111    0111\n```\n\nUse the standard S-AES MixColumns matrix:\n```\n[ [1 4]\n[4 1] ]\nRCON1: 10000000\nRCON2: 00110000\nmodulo irreducible polynomial:\nm(x)=x⁴+x+1\n```",
+    "marks": 20,
+    "topic": "S-AES",
+    "source_images": [
+      "sem7/Information Security/Dr. Muhammad Amin & Ms. Sanaa Jeehan/Sessional 1 (S1)/Sessional 1 (S1) Dr. Muhammad Amin & Ms. Sanaa Jeehan 2026 Page 01.jpg",
+      "sem7/Information Security/Dr. Muhammad Amin & Ms. Sanaa Jeehan/Sessional 1 (S1)/Sessional 1 (S1) Dr. Muhammad Amin & Ms. Sanaa Jeehan 2026 Page 02.jpg",
+      "sem7/Information Security/Muhammad Amin and Sana Jehan/Sessional 1 (S1)/Facebook Sessional 1 Muhammad Amin and Sana Jehan 2026 Page 01.jpg",
+      "sem7/Information Security/Muhammad Amin and Sana Jehan/Sessional 1 (S1)/Facebook Sessional 1 Muhammad Amin and Sana Jehan 2026 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2021-Spring-Final-Amin-Q1",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2021,
+    "question_no": "1",
+    "text": "In context of laws, attempt the following three parts:\na) Distinguish between criminal and civil laws\nb) Discuss one ethical issue related to criminal law\nc) Give an example each from the field of IT and software engineering where criminal law and civil law can be applied.",
+    "marks": null,
+    "topic": "Civil and criminal law",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Finals/Final Muhammad Amin Spring 2021 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2021-Spring-Final-Amin-Q2",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2021,
+    "question_no": "2",
+    "text": "Discuss some procedures and elements which help in making an individual a “professional”.",
+    "marks": null,
+    "topic": "Professionalism",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Finals/Final Muhammad Amin Spring 2021 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2021-Spring-Final-Amin-Q3",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2021,
+    "question_no": "3",
+    "text": "When registering a limited company, what are the purposes of the two documents “Article of Association” and “Memorandum of Association”. What kind of information is required in both these documents?",
+    "marks": null,
+    "topic": "Company registration",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Finals/Final Muhammad Amin Spring 2021 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2021-Spring-Final-Amin-Q4",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2021,
+    "question_no": "4",
+    "text": "Attempt the following two scenario based questions related to “good faith/will”:\na) A technology based company provides web-based email facility to the general public. In order to generate alternate sources of revenue, the company is pushing towards starting targeted advertising based on the content of email messages. You are working as a marketing director in the company. What options will you consider?\nb) Your old college roommate and best friend recently completed a 3 year project related job at an IT company. Since he is now jobless, he has asked you to help him get a position in the IT organization where you work as director operations. You can make use of a trusted and experienced programmer in your team so decide to help him. You have already offered to review his CV and promised to make sure that it gets to the director HR. In addition, you have also promised to put in a positive recommendation for him but made it clear that you will not take part in any decision making concerning his appointment. Later, as you read the CV, it is obvious that your friend has greatly exaggerated his accomplishments at his former place of work and even added some CISCO certifications that you are sure he has never earned. What options will you consider?",
+    "marks": null,
+    "topic": "Professional ethics and conduct",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Finals/Final Muhammad Amin Spring 2021 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2021-Spring-Final-Amin-Q5",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2021,
+    "question_no": "5",
+    "text": "Software Engineering is an “Engineering” discipline. Why is there resistance to this claim? Are there any reasons to justify it?",
+    "marks": null,
+    "topic": "Professionalism",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Finals/Final Muhammad Amin Spring 2021 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2021-Spring-Final-Amin-Q6",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2021,
+    "question_no": "6",
+    "text": "In context of company finances, attempt the following, but make sure to give technically sound answers:\na) Distinguish in detail between short-term loans and long-term loans.\nb) Distinguish in detail between soft-loans and grants.\nc) Define the concept of security in context of loans.",
+    "marks": null,
+    "topic": "Company finances",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Finals/Final Muhammad Amin Spring 2021 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2021-Spring-Final-Amin-Q7",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2021,
+    "question_no": "7",
+    "text": "Attempt the following:\na) Draw and describe the conceptual framework for computer ethics.\nb) Identify one computer related ethical issue and draw it’s boundaries on the framework in part (a) of this question. Justify the boundary using a small argument. Note: You can use the same diagram for both part (a) and (b).\nc) Give an example of how this conceptual framework is being re-ontologized.",
+    "marks": null,
+    "topic": "Computer ethics",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Finals/Final Muhammad Amin Spring 2021 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2021-Spring-Final-Amin-Q8",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2021,
+    "question_no": "8",
+    "text": "Draw and describe the factors and processes that lead towards ethical or unethical decisions.",
+    "marks": null,
+    "topic": "Ethical decision-making",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Finals/Final Muhammad Amin Spring 2021 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2021-Spring-Final-Amin-Q9",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2021,
+    "question_no": "9",
+    "text": "Identify and briefly discuss four reasons why computer security incidents have become more prevalent?",
+    "marks": null,
+    "topic": "Computer security and society",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Finals/Final Muhammad Amin Spring 2021 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2021-Spring-Final-Amin-Q10",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2021,
+    "question_no": "10",
+    "text": "Discuss salient features of the DMCA and the reasons why it has created some controversy in the United States. Can the same controversy be observed in the amendment made in 2000 to Pakistan’s copyright ordinance? If so, how?",
+    "marks": null,
+    "topic": "Copyright law",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Finals/Final Muhammad Amin Spring 2021 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2021-Spring-Final-Amin-Q11",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2021,
+    "question_no": "11",
+    "text": "This question pertains to laws in Pakistan.\na) What is the process of passing a bill in Pakistan?\nb) Discuss why the National Cyber Security Act of 2014, and the Protection of Pakistan Ordinance of 2014 has raised concerns from some quarters who believe that privacy and freedoms guaranteed by the 1973 constitution will be compromised.",
+    "marks": null,
+    "topic": "Pakistan law and privacy",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Finals/Final Muhammad Amin Spring 2021 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2021-Fall-Final-Amin-Q1",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2021,
+    "question_no": "1",
+    "text": "In context of laws, attempt the following three parts:\na) Distinguish between criminal and civil laws\nb) Discuss one ethical issue related to criminal law\nc) Give an example each from the field of IT and software engineering where criminal law and civil law can be applied.",
+    "marks": null,
+    "topic": "Civil and criminal law",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Finals/Final Muhammad Amin Fall 2021 (Jan 2022) Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2021-Fall-Final-Amin-Q2",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2021,
+    "question_no": "2",
+    "text": "a) Discuss some procedures and elements which help in making an individual a “professional”.\nb) When registering a limited company, what are the purposes of the two documents: “Article of Association” and “Memorandum of Association”. What kind of information is required in both these documents?",
+    "marks": null,
+    "topic": "Professionalism and company registration",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Finals/Final Muhammad Amin Fall 2021 (Jan 2022) Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2021-Fall-Final-Amin-Q3",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2021,
+    "question_no": "3",
+    "text": "Explain the following:\na) State the Tradeoff between convenience and security with help of an example\nb) Distinguish in detail between soft-loans and grants.\nd) What are Information Agents? Define and explain their types?",
+    "marks": null,
+    "topic": "Security, finance and information agents",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Finals/Final Muhammad Amin Fall 2021 (Jan 2022) Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2021-Fall-Final-Amin-Q4",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2021,
+    "question_no": "4",
+    "text": "Attempt the following two scenario based questions related to “good faith”:\na) A technology based company provides web-based email facility to the general public. In order to generate alternate sources of revenue, the company is pushing towards starting targeted advertising based on the content of email messages. You are working as a marketing director in the company. What options will you consider?\nb) Your old college roommate and best friend recently completed a 3 year project related job at an IT company. Since he is now jobless, he has asked you to help him get a position in the IT organization where you work as director operations. You can make use of a trusted and experienced programmer in your team so decide to help him. You have already offered to review his CV and promised to make sure that it gets to the director HR. In addition, you have also promised to put in a positive recommendation for him but made it clear that you will not take part in any decision making concerning his appointment. Later, as you read the CV, it is obvious that your friend has greatly exaggerated his accomplishments at his former place of work and even added some CISCO certifications that you are sure he has never earned. What options will you consider?",
+    "marks": null,
+    "topic": "Professional ethics and conduct",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Finals/Final Muhammad Amin Fall 2021 (Jan 2022) Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2021-Fall-Final-Amin-Q5",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2021,
+    "question_no": "5",
+    "text": "Software Engineering is an “Engineering” discipline. Why is there resistance to this claim? Are there any reasons to justify it?",
+    "marks": null,
+    "topic": "Professionalism",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Finals/Final Muhammad Amin Fall 2021 (Jan 2022) Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2021-Fall-Final-Amin-Q6",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2021,
+    "question_no": "6",
+    "text": "In context of company finances, attempt the following, but make sure to give technically sound answers:\na) Distinguish in detail between short-term loans and long-term loans.\nb) Distinguish in detail between soft-loans and grants.\nc) Define the concept of security in context of loans.",
+    "marks": null,
+    "topic": "Company finances",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Finals/Final Muhammad Amin Fall 2021 (Jan 2022) Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2021-Fall-Final-Amin-Q7",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2021,
+    "question_no": "7",
+    "text": "Attempt the following:\na) Draw and describe the conceptual framework for computer ethics.\nb) Identify one computer related ethical issue and draw it’s boundaries on the framework in part (a) of this question. Justify the boundary using a small argument. Note: You can use the same diagram for both part (a) and (b).\nc) Give an example of how this conceptual framework is being re-ontologized.",
+    "marks": null,
+    "topic": "Computer ethics",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Finals/Final Muhammad Amin Fall 2021 (Jan 2022) Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2021-Fall-Final-Amin-Q8",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2021,
+    "question_no": "8",
+    "text": "Discuss ethical issues related to search engines & e-Democracy.",
+    "marks": null,
+    "topic": "Computer ethics",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Finals/Final Muhammad Amin Fall 2021 (Jan 2022) Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2021-Fall-Final-Amin-Q9",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2021,
+    "question_no": "9",
+    "text": "Explain how patents, copyrights, domain names, and trademarks can be used to protect the applications (computer programs) you develop.",
+    "marks": null,
+    "topic": "Intellectual property",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Finals/Final Muhammad Amin Fall 2021 (Jan 2022) Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2021-Fall-Final-Amin-Q10",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Final",
+    "year": 2021,
+    "question_no": "10",
+    "text": "a) Discuss how DRM can be applied through license-servers.\nb) Discuss how DRM can be applied through trusted computing.",
+    "marks": null,
+    "topic": "Digital rights management",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Finals/Final Muhammad Amin Fall 2021 (Jan 2022) Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2021-Fall-S1-Amin-Q1",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Sessional 1",
+    "year": 2021,
+    "question_no": "1",
+    "text": "Explain the effect of social stratification on professions and carrier selection.",
+    "marks": null,
+    "topic": "Professionalism",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Sessional 1 (S1)/Sessional 1 (S1) Muhammad Amin 2021 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2021-Fall-S1-Amin-Q2",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Sessional 1",
+    "year": 2021,
+    "question_no": "2",
+    "text": "Solve the case study:\nCase Study: Security Threat\n[Student] has chosen improvement of commercial systems and security threat as a research subject for his Informatics Ethics course. He develops an algorithm for the purpose of implementing his project in a practical process. He can the security vulnerabilities of some companies with this algorithm and he adds these vulnerabilities to his project as project grade. When one of the companies that [Student] has entered searches the source of the attack, they find university laboratory as a source of this attack and informs the chancellery of his university. Roles: 1. Company: They are in the opinion of giving punishment to the student because of creating security threat to their systems. 2. [Student]: He advocated that he has done a good project and he just found the security vulnerabilities of the company, he did not damage their system. 3. Professor: He stated that [Student] has done a great job and he did not damage network systems of the company 4. Chancellery: They are in the opinion of awakening student for executing project process in university laboratory. What in your opinion is the right decision? Justify what legal actions can be taken.",
+    "marks": null,
+    "topic": "Research ethics",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Sessional 1 (S1)/Sessional 1 (S1) Muhammad Amin 2021 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS4001-2021-Fall-S1-Amin-Q3",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Sessional 1",
+    "year": 2021,
+    "question_no": "3",
+    "text": "Explain:\n1. What is Law of Credibility, or 99 % Rule? With an example?\n2. Lurking on social media and original content generation with an example?",
+    "marks": null,
+    "topic": "Social media",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Sessional 1 (S1)/Sessional 1 (S1) Muhammad Amin 2021 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2021-Fall-S1-Amin-Q4",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Sessional 1",
+    "year": 2021,
+    "question_no": "4",
+    "text": "State the legislation process for a bill to become a law in Pakistan?",
+    "marks": null,
+    "topic": "Pakistan law and privacy",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Sessional 1 (S1)/Sessional 1 (S1) Muhammad Amin 2021 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2022-Fall-S1-Amin-Q1",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Sessional 1",
+    "year": 2022,
+    "question_no": "1",
+    "text": "Explain the effect of social stratification on professions and carrier selection.",
+    "marks": null,
+    "topic": "Professionalism",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Sessional 1 (S1)/Sessional 1 (S1) Muhammad Amin 2022 Page 01.jpg",
+      "sem7/Professional Practices in IT/Muhammad Amin/Sessional 1 (S1)/Sessional 1 Amin Fall 2022 screenshot.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2022-Fall-S1-Amin-Q2",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Sessional 1",
+    "year": 2022,
+    "question_no": "2",
+    "text": "Solve the case study:\nCase Study: Security Threat\n[Student] has chosen improvement of commercial systems and security threat as a research subject for his Informatics Ethics course. He develops an algorithm for the purpose of implementing his project in a practical process. He can the security vulnerabilities of some companies with this algorithm and he adds these vulnerabilities to his project as project grade. When one of the companies that [Student] has entered searches the source of the attack, they find university laboratory as a source of this attack and informs the chancellery of his university. Roles: 1. Company: They are in the opinion of giving punishment to the student because of creating security threat to their systems. 2. [Student]: He advocated that he has done a good project and he just found the security vulnerabilities of the company, he did not damage their system. 3. Professor: He stated that [Student] has done a great job and he did not damage network systems of the company 4. Chancellery: They are in the opinion of awakening student for executing project process in university laboratory. What in your opinion is the right decision? Justify what legal actions can be taken.",
+    "marks": null,
+    "topic": "Research ethics",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Sessional 1 (S1)/Sessional 1 (S1) Muhammad Amin 2022 Page 01.jpg",
+      "sem7/Professional Practices in IT/Muhammad Amin/Sessional 1 (S1)/Sessional 1 Amin Fall 2022 screenshot.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS4001-2022-Fall-S1-Amin-Q3",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Sessional 1",
+    "year": 2022,
+    "question_no": "3",
+    "text": "Explain:\n1. What is Law of Credibility, or 99 % Rule? With an example?\n2. Lurking on social media and original content generation with an example?",
+    "marks": null,
+    "topic": "Social media",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Sessional 1 (S1)/Sessional 1 (S1) Muhammad Amin 2022 Page 01.jpg",
+      "sem7/Professional Practices in IT/Muhammad Amin/Sessional 1 (S1)/Sessional 1 Amin Fall 2022 screenshot.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2022-Fall-S1-Amin-Q4",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Sessional 1",
+    "year": 2022,
+    "question_no": "4",
+    "text": "State the legislation process for a bill to become a law in Pakistan?",
+    "marks": null,
+    "topic": "Pakistan law and privacy",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Sessional 1 (S1)/Sessional 1 (S1) Muhammad Amin 2022 Page 01.jpg",
+      "sem7/Professional Practices in IT/Muhammad Amin/Sessional 1 (S1)/Sessional 1 Amin Fall 2022 screenshot.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2017-Spring-S1-Amin-Q1",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Sessional 1",
+    "year": 2017,
+    "question_no": "1",
+    "text": "[Case Study] Is There a Place for Ethics in IT?\n\nOn March 15, 2005, Michael Schrage published an article in CIO magazine entitled “Ethics, Schematics,” which stirred up a great deal of controversy in the IT community. In the article, Schrage proposed that CIOs (chief information officers) “should stop trying to do the ‘right thing’ when implementing IT and focus instead on getting their implementations right.” Schrage argued that ethics had become a buzzword, just like quality in the 1980s; he asserted that the demand for ethical behavior interferes with business efficiency.\n\nIn the article, Schrage provided a few scenarios to back up his opinion. In one such example, a company is developing a customer relationship management (CRM) system, and the staff is working very hard to meet the deadline. The company plans to outsource the maintenance and support of the CRM system once it is developed, meaning that there is a good chance that two-thirds of the IT staff will be laid off. Would you disclose this information? Schrage answered, “I don’t think so.”\n\nIn another scenario, Schrage asked readers if they would consider deliberately withholding important information from their boss if they knew that its disclosure would provoke his or her immediate counterproductive intervention in an important project. Schrage said he would withhold it. Business involves competing values, he argued, and trade-offs must be made to keep business operations from becoming paralyzed.\n\nSchrage was hit with a barrage of responses accusing him of being dishonorable, shortsighted, and lazy. Other feedback provided new perspectives on his scenarios that Schrage had not considered in his article. For example, an IT manager at Boise State University argued that doing the right thing is good for business. Not disclosing layoffs, she argued, is a trick that only works once. Remaining employees will no longer trust the company and may pursue jobs where they can feel more secure. New job applicants will think twice before joining a company with a reputation for exploiting employees. Other readers responded to that scenario by suggesting that the company could try to maintain loyalty by offering incentives for those who stayed or by providing job placement services to departing employees.\n\nAddressing the second scenario, another reader, Dewey, suggested that not giving the boss important information could backfire on the employee: “What if your boss finds out the truth? What if you were wrong and the boss could have helped? Once your boss knows that you lied once, will he believe you the next time?” Another reader had actually worked under an unproductive, reactive, meddling boss. Based on his experience, he suggested speaking to the boss about the problem at an appropriate time and place. In addition, the reader explained that as situations arose that required him to convey important information that might elicit interference, he developed action plans and made firm presentations to his boss. The boss, the reader assured Schrage, will adapt.\n\nSome readers argued that CIOs must consider the company’s long-term needs rather than just the current needs of a specific project. Others argued that engaging in unethical behavior, even for the best of purposes, crosses a line that eventually leads to more serious transgressions. Some readers suspected that Schrage had published the article to provoke outrage. Another reader agreed with Schrage, arguing that ethics has to “take a back seat to budgets and schedules” in a large organization. This reader explained, “At the end of the day, IT is business.”\n\nDiscussion Questions:\n1. Discuss how a CIO might handle Schrage’s scenarios using the suggested process for ethical decision-making presented in this chapter.\n2. Discuss the possible short-term losses and long-term gains in implementing ethical solutions for each of Schrage’s scenarios.\n3. Must businesses choose between good ethics and financial benefits? Explain your answer using Schrage’s scenarios as examples.",
+    "marks": null,
+    "topic": "Ethical decision-making",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Sessional 1 (S1)/Sessional 1 Amin Spring 2017 Page 01 screenshot.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS4001-2017-Spring-S1-Amin-Q2",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Sessional 1",
+    "year": 2017,
+    "question_no": "2",
+    "text": "a) State the Tradeoff between convenience and security with help of an example\nb) Distinguish in detail between soft-loans and grants.\nc) What does the [[unreadable]] “[[unreadable]]” do?",
+    "marks": null,
+    "topic": "Security and finance",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Sessional 1 (S1)/Sessional 1 Amin Spring 2017 Page 02 screenshot.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS4001-2017-Spring-S1-Amin-Q3",
+    "course": "CS4001",
+    "teacher": "Muhammad Amin",
+    "exam_type": "Sessional 1",
+    "year": 2017,
+    "question_no": "3",
+    "text": "What are Information Agents? Define and explain their types?",
+    "marks": null,
+    "topic": "Information agents",
+    "source_images": [
+      "sem7/Professional Practices in IT/Muhammad Amin/Sessional 1 (S1)/Sessional 1 Amin Spring 2017 Page 02 screenshot.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS4001-2025-Fall-S2-AminShahzeb-Q1",
+    "course": "CS4001",
+    "teacher": "Dr. Muhammad Amin, Mr. Shahzeb",
+    "exam_type": "Sessional 2",
+    "year": 2025,
+    "question_no": "1",
+    "text": "[Case Study] Is There a Place for Ethics in IT?\n\nOn March 15, 2005, Michael Schrage published an article in CIO magazine entitled “Ethics, Schematics,” which stirred up a great deal of controversy in the IT community. In the article, Schrage proposed that CIOs (chief information officers) “should stop trying to do the ‘right thing’ when implementing IT and focus instead on getting their implementations right.” Schrage argued that ethics had become a buzzword, just like quality in the 1980s; he asserted that the demand for ethical behavior interferes with business efficiency.\n\nIn the article, Schrage provided a few scenarios to back up his opinion. In one such example, a company is developing a customer relationship management (CRM) system, and the staff is working very hard to meet the deadline. The company plans to outsource the maintenance and support of the CRM system once it is developed, meaning that there is a good chance that two-thirds of the IT staff will be laid off. Would you disclose this information? Schrage answered, “I don’t think so.”\n\nIn another scenario, Schrage asked readers if they would consider deliberately withholding important information from their boss if they knew that its disclosure would provoke his or her immediate counterproductive intervention in an important project. Schrage said he would withhold it. Business involves competing values, he argued, and trade-offs must be made to keep business operations from becoming paralyzed.\n\nSchrage was hit with a barrage of responses accusing him of being dishonorable, shortsighted, and lazy. Other feedback provided new perspectives on his scenarios that Schrage had not considered in his article. For example, an IT manager at Boise State University argued that doing the right thing is good for business. Not disclosing layoffs, she argued, is a trick that only works once. Remaining employees will no longer trust the company and may pursue jobs where they can feel more secure. New job applicants will think twice before joining a company with a reputation for exploiting employees. Other readers responded to that scenario by suggesting that the company could try to maintain loyalty by offering incentives for those who stayed or by providing job placement services to departing employees.\n\nAddressing the second scenario, another reader, Dewey, suggested that not giving the boss important information could backfire on the employee: “What if your boss finds out the truth? What if you were wrong and the boss could have helped? Once your boss knows that you lied once, will he believe you the next time?” Another reader had actually worked under an unproductive, reactive, meddling boss. Based on his experience, he suggested speaking to the boss about the problem at an appropriate time and place. In addition, the reader explained that as situations arose that required him to convey important information that might elicit interference, he developed action plans and made firm presentations to his boss. The boss, the reader assured Schrage, will adapt.\n\nSome readers argued that CIOs must consider the company’s long-term needs rather than just the current needs of a specific project. Others argued that engaging in unethical behavior, even for the best of purposes, crosses a line that eventually leads to more serious transgressions. Some readers suspected that Schrage had published the article to provoke outrage. Another reader agreed with Schrage, arguing that ethics has to “take a back seat to budgets and schedules” in a large organization. This reader explained, “At the end of the day, IT is business.”\n\nDiscussion Questions:\n1. Discuss how a CIO might handle Schrage’s scenarios using the suggested process for ethical decision-making presented in this chapter.\n2. Discuss the possible short-term losses and long-term gains in implementing ethical solutions for each of Schrage’s scenarios.\n3. Must businesses choose between good ethics and financial benefits? Explain your answer using Schrage’s scenarios as examples.",
+    "marks": 15,
+    "topic": "Ethical decision-making",
+    "source_images": [
+      "sem7/Professional Practices in IT/Dr. Muhammad Amin & Mr. Shahzeb Khan/Sessional2/Sessional 2 Dr. Muhammad Amin & Mr. Shahzeb Khan 2025 Page 01.jpg",
+      "sem7/Professional Practices in IT/Muhammad Amin and Shahzeb Khan/Sessional2/Facebook Sessional2 Muhammad Amin and Shahzeb Khan 2025 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS4001-2025-Fall-S2-AminShahzeb-Q2",
+    "course": "CS4001",
+    "teacher": "Dr. Muhammad Amin, Mr. Shahzeb",
+    "exam_type": "Sessional 2",
+    "year": 2025,
+    "question_no": "2",
+    "text": "a) State the Tradeoff between copyrights © and copyleft 🄯 with help of an example.\nb) Distinguish in detail between Plagiarism and Conflict of Interest.\nc) What is leverage? Define its role and relationship to shareholders?",
+    "marks": 15,
+    "topic": "Copyright and professional ethics",
+    "source_images": [
+      "sem7/Professional Practices in IT/Dr. Muhammad Amin & Mr. Shahzeb Khan/Sessional2/Sessional 2 Dr. Muhammad Amin & Mr. Shahzeb Khan 2025 Page 02.jpg",
+      "sem7/Professional Practices in IT/Muhammad Amin and Shahzeb Khan/Sessional2/Facebook Sessional2 Muhammad Amin and Shahzeb Khan 2025 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2024-Spring-S1-Shahzeb-Q1",
+    "course": "CS4001",
+    "teacher": "Mr. Shahzeb Khan",
+    "exam_type": "Sessional 1",
+    "year": 2024,
+    "question_no": "1",
+    "text": "Elaborate the issue of Professional issues in IT in Pakistan. What steps are required to tackle these issues.",
+    "marks": 5,
+    "topic": "Professionalism",
+    "source_images": [
+      "sem7/Professional Practices in IT/Shahzeb Khan/Sessional 1 (S1)/Sessional 1 (S1) Shahzeb Khan 2025 Page 01.jpg",
+      "sem7/Professional Practices in IT/Shahzeb Khan/Sessional 1 (S1)/Facebook Sessional 1 Shahzeb Khan 2024 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS4001-2024-Spring-S1-Shahzeb-Q2",
+    "course": "CS4001",
+    "teacher": "Mr. Shahzeb Khan",
+    "exam_type": "Sessional 1",
+    "year": 2024,
+    "question_no": "2",
+    "text": "Why passing a law is difficult process? Explain your arguments via figures and examples",
+    "marks": 10,
+    "topic": "Pakistan law and privacy",
+    "source_images": [
+      "sem7/Professional Practices in IT/Shahzeb Khan/Sessional 1 (S1)/Sessional 1 (S1) Shahzeb Khan 2025 Page 01.jpg",
+      "sem7/Professional Practices in IT/Shahzeb Khan/Sessional 1 (S1)/Facebook Sessional 1 Shahzeb Khan 2024 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS4001-2024-Spring-S1-Shahzeb-Q3",
+    "course": "CS4001",
+    "teacher": "Mr. Shahzeb Khan",
+    "exam_type": "Sessional 1",
+    "year": 2024,
+    "question_no": "3",
+    "text": "Why not everyone is eligible to write Engr./Dr./ Adv with his name even if he/she is an expert in that field? Explain in the light of rules by Professional Bodies",
+    "marks": 5,
+    "topic": "Professional bodies",
+    "source_images": [
+      "sem7/Professional Practices in IT/Shahzeb Khan/Sessional 1 (S1)/Sessional 1 (S1) Shahzeb Khan 2025 Page 01.jpg",
+      "sem7/Professional Practices in IT/Shahzeb Khan/Sessional 1 (S1)/Facebook Sessional 1 Shahzeb Khan 2024 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS4001-2024-Spring-S1-Shahzeb-Q5",
+    "course": "CS4001",
+    "teacher": "Mr. Shahzeb Khan",
+    "exam_type": "Sessional 1",
+    "year": 2024,
+    "question_no": "5",
+    "text": "[Student], a final-year Computer Science student specializing in cybersecurity, decides to explore the security of IoT devices as part of his research project. To demonstrate practical skills, [Student] develops a scanning tool to identify common vulnerabilities in smart home devices. During testing, the tool detects unpatched firmware issues in several commercially available devices. [Student] includes these findings in his academic report. However, one IoT company detects unusual scanning activity and traces it to [Student]’s university network. Concerned about the potential risk to users, the company files a formal complaint with the university.\nRoles:\n1. Company: Argues that [Student]’s scanning activity violated security protocols and posed potential harm to their customers.\n2. [Student]: Claims the research was purely academic, no harm was done, and the vulnerabilities were reported responsibly in a project report.\n3. Professor: Appreciates [Student]’s technical skill but acknowledges that ethical guidance on responsible disclosure was insufficient.\n4. University Administration: Emphasizes that permission should be obtained and that ethical hacking guidelines should have been followed; recommends disciplinary action to educate students on legal and ethical research practices.\n\nQuestions:\na) Identify the ethical issues [Student] encountered. How could these have been mitigated?\nb) Analyze the perspectives of the company, [Student], the professor, and the university administration. How do their viewpoints differ and why?\nc) Explain the importance of obtaining prior authorization before testing the security of commercial devices.\nd) Should the university impose disciplinary action? If yes, what form would be appropriate and educational?",
+    "marks": 20,
+    "topic": "Research ethics",
+    "source_images": [
+      "sem7/Professional Practices in IT/Shahzeb Khan/Sessional 1 (S1)/Sessional 1 (S1) Shahzeb Khan 2025 Page 01.jpg",
+      "sem7/Professional Practices in IT/Shahzeb Khan/Sessional 1 (S1)/Sessional 1 (S1) Shahzeb Khan 2025 Page 02.jpg",
+      "sem7/Professional Practices in IT/Shahzeb Khan/Sessional 1 (S1)/Facebook Sessional 1 Shahzeb Khan 2024 Page 01.jpg",
+      "sem7/Professional Practices in IT/Shahzeb Khan/Sessional 1 (S1)/Facebook Sessional 1 Shahzeb Khan 2024 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS4001-2026-Fall-S1-Shahzeb-Q1",
+    "course": "CS4001",
+    "teacher": "Mr. Shahzeb Khan",
+    "exam_type": "Sessional 1",
+    "year": 2026,
+    "question_no": "1",
+    "text": "A group of three fresh computer science graduates none of whom are registered with the Pakistan Engineering Council (PEC) decide to register a new startup software development firm called \"Apex Software Engineering Solutions.\" They plan to bid on foreign software projects and local government IT contracts.\nAccording to the regulations set by the Pakistan Engineering Council (PEC), identify two legal violations this startup is committing regarding their company name and structure. What requirements must they meet to legally use that name?",
+    "marks": 5,
+    "topic": "Professional bodies",
+    "source_images": [
+      "sem7/Professional Practices in IT/Shahzeb Khan/Sessional 1 (S1)/Sessional 1 (S1) Shahzeb Khan 2026 Page 01.jpg",
+      "sem7/Professional Practices in IT/Shahzeb Khan/Sessional 1 (S1)/Facebook Sessional 1 Shahzeb Khan 2026 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2026-Fall-S1-Shahzeb-Q2",
+    "course": "CS4001",
+    "teacher": "Mr. Shahzeb Khan",
+    "exam_type": "Sessional 1",
+    "year": 2026,
+    "question_no": "2",
+    "text": "Sarah is managing a critical software development project for a telecommunications client. The project is already two months behind schedule, and the final deadline is approaching in four weeks. To speed things up, the client's executives instruct Sarah to add ten newly hired programmers to the team immediately.\nDrawing upon the specific software engineering principles discussed in class, what \"law\" applies to this scenario? Explain to the executives two reasons why their proposed solution will likely make the project even later rather than speeding it up.",
+    "marks": 5,
+    "topic": "Project and team practice",
+    "source_images": [
+      "sem7/Professional Practices in IT/Shahzeb Khan/Sessional 1 (S1)/Sessional 1 (S1) Shahzeb Khan 2026 Page 01.jpg",
+      "sem7/Professional Practices in IT/Shahzeb Khan/Sessional 1 (S1)/Facebook Sessional 1 Shahzeb Khan 2026 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS4001-2026-Fall-S1-Shahzeb-Q3",
+    "course": "CS4001",
+    "teacher": "Mr. Shahzeb Khan",
+    "exam_type": "Sessional 1",
+    "year": 2026,
+    "question_no": "3",
+    "text": "A disgruntled former employee of an e-commerce platform uses stolen credentials to access the company's servers and delete crucial financial databases. The state, via the Federal Investigation Agency (FIA), steps in to prosecute the employee under the Electronic Transactions Act (2002) for criminal access to data and system damage.\nClassify this legal case as either Criminal Law or Civil Law. Furthermore, explain who holds the \"burden of proof\" in this specific scenario and what standard they must demonstrate in court.",
+    "marks": 5,
+    "topic": "Civil and criminal law",
+    "source_images": [
+      "sem7/Professional Practices in IT/Shahzeb Khan/Sessional 1 (S1)/Sessional 1 (S1) Shahzeb Khan 2026 Page 01.jpg",
+      "sem7/Professional Practices in IT/Shahzeb Khan/Sessional 1 (S1)/Facebook Sessional 1 Shahzeb Khan 2026 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
   }
 ]

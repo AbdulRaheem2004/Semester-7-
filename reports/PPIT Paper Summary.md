@@ -1,9 +1,23 @@
-# Professional Practices in IT — paper summary
+# Professional Practices in IT
 
-The existing inventory lists 14 PPIT paper sets. The user confirmed that **Professional Issues in IT** and **Professional Practices in IT** are the same course, so the 2017 paper is included. The count remains provisional because some sets are partial or have low-resolution screenshots. A Facebook copy of the 2022 Sessional I was reconciled with the existing Dropbox paper and is not a second set.
+The 27 saved images represent 13 distinct sets with 72 numbered questions. Professional Issues in IT is included. The two 2021 finals have distinct headers and different questions, although much of the wording repeats.
 
-Four previously cataloged finals are attributed to Muhammad Amin (Spring 2021, Fall 2021 and Spring 2022) and Shahzeb Khan (2023). No 2025 or 2026 PPIT final has been identified in the available Dropbox PPIT folder or the Facebook searches so far. The group was not exhaustively checked, so this does not prove those finals do not exist.
+| Exam | Term and instructor |
+|---|---|
+| Final | Spring 2021, Fall 2021 (held January 2022), Spring 2022 — Muhammad Amin |
+| Final | Fall 2023 — Shahzeb Khan |
+| Sessional I | Spring 2017, Fall 2021, Fall 2022, Fall 2025 — Muhammad Amin |
+| Sessional I | Spring 2024, Fall 2026 — Shahzeb Khan |
+| Sessional II | Fall 2024 — Muhammad Amin |
+| Sessional II | Fall 2025 — Muhammad Amin and Shahzeb |
+| Sessional II | Spring 2026 — Muhammad Tahir |
 
-Recent archived sessional evidence includes Muhammad Amin's Fall 2024 Sessional II and Fall 2025 Sessional I, Muhammad Amin and Shahzeb Khan's Fall 2025 Sessional II, Shahzeb Khan's Fall 2025 and 2026 Sessional I papers, and Muhammad Tahir's Spring 2026 Sessional II. Teacher, year and course metadata still need to be checked from each header during the full re-extraction.
+The Shahzeb Khan files labeled 2025 and the Facebook copies show the same Spring 2024 footer, layout, folds and questions 1, 2, 3 and 5. The date field is empty. The year follows the printed footer and remains flagged. Other duplicate views cover S1 2022, S2 2025 and S1 2026.
 
-The manually transcribed questions in `data/questions.json` are an incomplete subset. For a questions-only view see [Visually Reviewed Questions - IN PROGRESS](Visually%20Reviewed%20Questions%20-%20IN%20PROGRESS.md). For source links and the paper-search history see [PPIT Source Check](PPIT%20Source%20Check.md). The older compendium is OCR-derived and has not been fully replaced.
+## Copies still needed
+
+- Finals for 2025 and 2026. No verified copy has been located in the checked sources. Group coverage remains partial.
+- Fall 2021 S1 page 2 if it exists. The first page says 1 of 2.
+- Clearer Spring 2017 S1 page 2, especially Q2(c). The case study on page 1 was checked against the Spring 2022 final and Fall 2025 S2.
+
+[Source history](PPIT%20Source%20Check.md) · [Review questions](../review.md)

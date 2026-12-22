@@ -287,3 +287,136 @@ In June 2009, Iran held its presidential election. Within hours of the polls clo
 Shortly after the election, the U.S. State Department contacted Twitter and asked the company to delay a scheduled software upgrade that would have cut off daytime service to Iran. “We highlighted to them that this was an important form of communication,” according to an unidentified State Department official. Throughout the period of intense protests immediately following the election, there were numerous rumors that Iranian authorities were trying to disrupt Twitter traffic. Because Internet communications in and out of Iran flow through a very small number of servers, the government could fairly easily monitor these servers and block IP addresses delivering tweets. Messages sent out via the Twitter network can be blocked in a similar fashion. (One extra point which has nothing to do with this passage is for bonus marks: write the name of the current head of CS dept. on the end of the answer sheet.) In response to the rumors, supporters outside Iran set up proxy servers to relay Twitter Internet content through unblocked network addresses. It was reported that in addition to attempting to block Twitter traffic, the Iranian government began to make use of Twitter to communicate its own message. While Twitter was not responsible for the protest movement in Iran, some observers felt that Twitter “emboldened the protesters, reinforced their conviction that they [were] not alone, and engaged populations outside Iran in an emotional, immediate way that was never possible before.”
 
 ![Original source scan](sem7/Professional%20Practices%20in%20IT/Shahzeb%20Khan/Finals/Final%20Shahzeb%20Khan%202023%20Page%2002.jpg)
+
+## CS3004-2019-Sessional1-TaimoorKhan-Q3
+
+What are the specific properties of Rational Unified Process Model that distinguish it from other agile process models like Extreme programming. What are the RUP recommendations for the umbrella activities.
+
+![Original source scan](sem7/Software%20Design%20and%20Analysis/Taimoor%20Khan/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Taimoor%20Khan%202019%20Page%2001.jpg)
+
+## CS4001-2021-Fall-S1-Amin-Q2
+
+Solve the case study:
+Case Study: Security Threat
+[Student] has chosen improvement of commercial systems and security threat as a research subject for his Informatics Ethics course. He develops an algorithm for the purpose of implementing his project in a practical process. He can the security vulnerabilities of some companies with this algorithm and he adds these vulnerabilities to his project as project grade. When one of the companies that [Student] has entered searches the source of the attack, they find university laboratory as a source of this attack and informs the chancellery of his university. Roles: 1. Company: They are in the opinion of giving punishment to the student because of creating security threat to their systems. 2. [Student]: He advocated that he has done a good project and he just found the security vulnerabilities of the company, he did not damage their system. 3. Professor: He stated that [Student] has done a great job and he did not damage network systems of the company 4. Chancellery: They are in the opinion of awakening student for executing project process in university laboratory. What in your opinion is the right decision? Justify what legal actions can be taken.
+
+![Original source scan](sem7/Professional%20Practices%20in%20IT/Muhammad%20Amin/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Muhammad%20Amin%202021%20Page%2001.jpg)
+
+## CS4001-2022-Fall-S1-Amin-Q2
+
+Solve the case study:
+Case Study: Security Threat
+[Student] has chosen improvement of commercial systems and security threat as a research subject for his Informatics Ethics course. He develops an algorithm for the purpose of implementing his project in a practical process. He can the security vulnerabilities of some companies with this algorithm and he adds these vulnerabilities to his project as project grade. When one of the companies that [Student] has entered searches the source of the attack, they find university laboratory as a source of this attack and informs the chancellery of his university. Roles: 1. Company: They are in the opinion of giving punishment to the student because of creating security threat to their systems. 2. [Student]: He advocated that he has done a good project and he just found the security vulnerabilities of the company, he did not damage their system. 3. Professor: He stated that [Student] has done a great job and he did not damage network systems of the company 4. Chancellery: They are in the opinion of awakening student for executing project process in university laboratory. What in your opinion is the right decision? Justify what legal actions can be taken.
+
+![Original source scan](sem7/Professional%20Practices%20in%20IT/Muhammad%20Amin/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Muhammad%20Amin%202022%20Page%2001.jpg)
+
+![Original source scan](sem7/Professional%20Practices%20in%20IT/Muhammad%20Amin/Sessional%201%20%28S1%29/Sessional%201%20Amin%20Fall%202022%20screenshot.jpg)
+
+## CS4001-2017-Spring-S1-Amin-Q1
+
+[Case Study] Is There a Place for Ethics in IT?
+
+On March 15, 2005, Michael Schrage published an article in CIO magazine entitled “Ethics, Schematics,” which stirred up a great deal of controversy in the IT community. In the article, Schrage proposed that CIOs (chief information officers) “should stop trying to do the ‘right thing’ when implementing IT and focus instead on getting their implementations right.” Schrage argued that ethics had become a buzzword, just like quality in the 1980s; he asserted that the demand for ethical behavior interferes with business efficiency.
+
+In the article, Schrage provided a few scenarios to back up his opinion. In one such example, a company is developing a customer relationship management (CRM) system, and the staff is working very hard to meet the deadline. The company plans to outsource the maintenance and support of the CRM system once it is developed, meaning that there is a good chance that two-thirds of the IT staff will be laid off. Would you disclose this information? Schrage answered, “I don’t think so.”
+
+In another scenario, Schrage asked readers if they would consider deliberately withholding important information from their boss if they knew that its disclosure would provoke his or her immediate counterproductive intervention in an important project. Schrage said he would withhold it. Business involves competing values, he argued, and trade-offs must be made to keep business operations from becoming paralyzed.
+
+Schrage was hit with a barrage of responses accusing him of being dishonorable, shortsighted, and lazy. Other feedback provided new perspectives on his scenarios that Schrage had not considered in his article. For example, an IT manager at Boise State University argued that doing the right thing is good for business. Not disclosing layoffs, she argued, is a trick that only works once. Remaining employees will no longer trust the company and may pursue jobs where they can feel more secure. New job applicants will think twice before joining a company with a reputation for exploiting employees. Other readers responded to that scenario by suggesting that the company could try to maintain loyalty by offering incentives for those who stayed or by providing job placement services to departing employees.
+
+Addressing the second scenario, another reader, Dewey, suggested that not giving the boss important information could backfire on the employee: “What if your boss finds out the truth? What if you were wrong and the boss could have helped? Once your boss knows that you lied once, will he believe you the next time?” Another reader had actually worked under an unproductive, reactive, meddling boss. Based on his experience, he suggested speaking to the boss about the problem at an appropriate time and place. In addition, the reader explained that as situations arose that required him to convey important information that might elicit interference, he developed action plans and made firm presentations to his boss. The boss, the reader assured Schrage, will adapt.
+
+Some readers argued that CIOs must consider the company’s long-term needs rather than just the current needs of a specific project. Others argued that engaging in unethical behavior, even for the best of purposes, crosses a line that eventually leads to more serious transgressions. Some readers suspected that Schrage had published the article to provoke outrage. Another reader agreed with Schrage, arguing that ethics has to “take a back seat to budgets and schedules” in a large organization. This reader explained, “At the end of the day, IT is business.”
+
+Discussion Questions:
+1. Discuss how a CIO might handle Schrage’s scenarios using the suggested process for ethical decision-making presented in this chapter.
+2. Discuss the possible short-term losses and long-term gains in implementing ethical solutions for each of Schrage’s scenarios.
+3. Must businesses choose between good ethics and financial benefits? Explain your answer using Schrage’s scenarios as examples.
+
+![Original source scan](sem7/Professional%20Practices%20in%20IT/Muhammad%20Amin/Sessional%201%20%28S1%29/Sessional%201%20Amin%20Spring%202017%20Page%2001%20screenshot.jpg)
+
+## CS4001-2017-Spring-S1-Amin-Q2
+
+a) State the Tradeoff between convenience and security with help of an example
+b) Distinguish in detail between soft-loans and grants.
+c) What does the [[unreadable]] “[[unreadable]]” do?
+
+![Original source scan](sem7/Professional%20Practices%20in%20IT/Muhammad%20Amin/Sessional%201%20%28S1%29/Sessional%201%20Amin%20Spring%202017%20Page%2002%20screenshot.jpg)
+
+## CS4001-2017-Spring-S1-Amin-Q3
+
+What are Information Agents? Define and explain their types?
+
+![Original source scan](sem7/Professional%20Practices%20in%20IT/Muhammad%20Amin/Sessional%201%20%28S1%29/Sessional%201%20Amin%20Spring%202017%20Page%2002%20screenshot.jpg)
+
+## CS4001-2025-Fall-S2-AminShahzeb-Q1
+
+[Case Study] Is There a Place for Ethics in IT?
+
+On March 15, 2005, Michael Schrage published an article in CIO magazine entitled “Ethics, Schematics,” which stirred up a great deal of controversy in the IT community. In the article, Schrage proposed that CIOs (chief information officers) “should stop trying to do the ‘right thing’ when implementing IT and focus instead on getting their implementations right.” Schrage argued that ethics had become a buzzword, just like quality in the 1980s; he asserted that the demand for ethical behavior interferes with business efficiency.
+
+In the article, Schrage provided a few scenarios to back up his opinion. In one such example, a company is developing a customer relationship management (CRM) system, and the staff is working very hard to meet the deadline. The company plans to outsource the maintenance and support of the CRM system once it is developed, meaning that there is a good chance that two-thirds of the IT staff will be laid off. Would you disclose this information? Schrage answered, “I don’t think so.”
+
+In another scenario, Schrage asked readers if they would consider deliberately withholding important information from their boss if they knew that its disclosure would provoke his or her immediate counterproductive intervention in an important project. Schrage said he would withhold it. Business involves competing values, he argued, and trade-offs must be made to keep business operations from becoming paralyzed.
+
+Schrage was hit with a barrage of responses accusing him of being dishonorable, shortsighted, and lazy. Other feedback provided new perspectives on his scenarios that Schrage had not considered in his article. For example, an IT manager at Boise State University argued that doing the right thing is good for business. Not disclosing layoffs, she argued, is a trick that only works once. Remaining employees will no longer trust the company and may pursue jobs where they can feel more secure. New job applicants will think twice before joining a company with a reputation for exploiting employees. Other readers responded to that scenario by suggesting that the company could try to maintain loyalty by offering incentives for those who stayed or by providing job placement services to departing employees.
+
+Addressing the second scenario, another reader, Dewey, suggested that not giving the boss important information could backfire on the employee: “What if your boss finds out the truth? What if you were wrong and the boss could have helped? Once your boss knows that you lied once, will he believe you the next time?” Another reader had actually worked under an unproductive, reactive, meddling boss. Based on his experience, he suggested speaking to the boss about the problem at an appropriate time and place. In addition, the reader explained that as situations arose that required him to convey important information that might elicit interference, he developed action plans and made firm presentations to his boss. The boss, the reader assured Schrage, will adapt.
+
+Some readers argued that CIOs must consider the company’s long-term needs rather than just the current needs of a specific project. Others argued that engaging in unethical behavior, even for the best of purposes, crosses a line that eventually leads to more serious transgressions. Some readers suspected that Schrage had published the article to provoke outrage. Another reader agreed with Schrage, arguing that ethics has to “take a back seat to budgets and schedules” in a large organization. This reader explained, “At the end of the day, IT is business.”
+
+Discussion Questions:
+1. Discuss how a CIO might handle Schrage’s scenarios using the suggested process for ethical decision-making presented in this chapter.
+2. Discuss the possible short-term losses and long-term gains in implementing ethical solutions for each of Schrage’s scenarios.
+3. Must businesses choose between good ethics and financial benefits? Explain your answer using Schrage’s scenarios as examples.
+
+![Original source scan](sem7/Professional%20Practices%20in%20IT/Dr.%20Muhammad%20Amin%20%26%20Mr.%20Shahzeb%20Khan/Sessional2/Sessional%202%20Dr.%20Muhammad%20Amin%20%26%20Mr.%20Shahzeb%20Khan%202025%20Page%2001.jpg)
+
+![Original source scan](sem7/Professional%20Practices%20in%20IT/Muhammad%20Amin%20and%20Shahzeb%20Khan/Sessional2/Facebook%20Sessional2%20Muhammad%20Amin%20and%20Shahzeb%20Khan%202025%20Page%2001.jpg)
+
+## CS4001-2024-Spring-S1-Shahzeb-Q1
+
+Elaborate the issue of Professional issues in IT in Pakistan. What steps are required to tackle these issues.
+
+![Original source scan](sem7/Professional%20Practices%20in%20IT/Shahzeb%20Khan/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Shahzeb%20Khan%202025%20Page%2001.jpg)
+
+![Original source scan](sem7/Professional%20Practices%20in%20IT/Shahzeb%20Khan/Sessional%201%20%28S1%29/Facebook%20Sessional%201%20Shahzeb%20Khan%202024%20Page%2001.jpg)
+
+## CS4001-2024-Spring-S1-Shahzeb-Q2
+
+Why passing a law is difficult process? Explain your arguments via figures and examples
+
+![Original source scan](sem7/Professional%20Practices%20in%20IT/Shahzeb%20Khan/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Shahzeb%20Khan%202025%20Page%2001.jpg)
+
+![Original source scan](sem7/Professional%20Practices%20in%20IT/Shahzeb%20Khan/Sessional%201%20%28S1%29/Facebook%20Sessional%201%20Shahzeb%20Khan%202024%20Page%2001.jpg)
+
+## CS4001-2024-Spring-S1-Shahzeb-Q3
+
+Why not everyone is eligible to write Engr./Dr./ Adv with his name even if he/she is an expert in that field? Explain in the light of rules by Professional Bodies
+
+![Original source scan](sem7/Professional%20Practices%20in%20IT/Shahzeb%20Khan/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Shahzeb%20Khan%202025%20Page%2001.jpg)
+
+![Original source scan](sem7/Professional%20Practices%20in%20IT/Shahzeb%20Khan/Sessional%201%20%28S1%29/Facebook%20Sessional%201%20Shahzeb%20Khan%202024%20Page%2001.jpg)
+
+## CS4001-2024-Spring-S1-Shahzeb-Q5
+
+[Student], a final-year Computer Science student specializing in cybersecurity, decides to explore the security of IoT devices as part of his research project. To demonstrate practical skills, [Student] develops a scanning tool to identify common vulnerabilities in smart home devices. During testing, the tool detects unpatched firmware issues in several commercially available devices. [Student] includes these findings in his academic report. However, one IoT company detects unusual scanning activity and traces it to [Student]’s university network. Concerned about the potential risk to users, the company files a formal complaint with the university.
+Roles:
+1. Company: Argues that [Student]’s scanning activity violated security protocols and posed potential harm to their customers.
+2. [Student]: Claims the research was purely academic, no harm was done, and the vulnerabilities were reported responsibly in a project report.
+3. Professor: Appreciates [Student]’s technical skill but acknowledges that ethical guidance on responsible disclosure was insufficient.
+4. University Administration: Emphasizes that permission should be obtained and that ethical hacking guidelines should have been followed; recommends disciplinary action to educate students on legal and ethical research practices.
+
+Questions:
+a) Identify the ethical issues [Student] encountered. How could these have been mitigated?
+b) Analyze the perspectives of the company, [Student], the professor, and the university administration. How do their viewpoints differ and why?
+c) Explain the importance of obtaining prior authorization before testing the security of commercial devices.
+d) Should the university impose disciplinary action? If yes, what form would be appropriate and educational?
+
+![Original source scan](sem7/Professional%20Practices%20in%20IT/Shahzeb%20Khan/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Shahzeb%20Khan%202025%20Page%2001.jpg)
+
+![Original source scan](sem7/Professional%20Practices%20in%20IT/Shahzeb%20Khan/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Shahzeb%20Khan%202025%20Page%2002.jpg)
+
+![Original source scan](sem7/Professional%20Practices%20in%20IT/Shahzeb%20Khan/Sessional%201%20%28S1%29/Facebook%20Sessional%201%20Shahzeb%20Khan%202024%20Page%2001.jpg)
+
+![Original source scan](sem7/Professional%20Practices%20in%20IT/Shahzeb%20Khan/Sessional%201%20%28S1%29/Facebook%20Sessional%201%20Shahzeb%20Khan%202024%20Page%2002.jpg)
