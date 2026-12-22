@@ -58,3 +58,9 @@ Prioritize Usama Musharaf finals (the same spelling used in the source labels) a
 FAST Peshawar question compendium and paper-set count report; Local course-material review and account status are recorded above.
 
 Paper-set totals exclude unresolved scan bundles and reconcile duplicate Facebook/Dropbox copies. Topic rankings are qualitative: they combine final-paper evidence, the requested teacher priority, and the materials currently available. They are not predicted exam percentages. Topic rankings are qualitative, built from the local course content and available past-paper sample; they are not predicted exam percentages. The folder inventory describes files saved at review time, not a guarantee that every historical Classroom post had an attachment.
+
+## Latest paper review
+
+Identified sets: **9**, including **6 finals**. The paper inventory and topic charts were rebuilt across all six courses. No additional identified set was added to this course in the latest PPIT search; the priorities above remain based on its existing course materials and archived papers. OCR and topic assignments remain approximate.
+
+See the updated Question Compendium and Topic Share by Teacher report in the root reports folder. Final weighting remains 50% for this study plan; older course outlines may differ.

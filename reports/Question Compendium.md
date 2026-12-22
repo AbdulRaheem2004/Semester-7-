@@ -3954,7 +3954,12 @@ Paper-set inventory note: 9 identified sets; unresolved source material is liste
 
 ### Professionalism, society and career
 
-1. Question 1: Explain the effect of social Stratification on Professions and carrier Selection. **(Repeated in 2 paper sets.)**
+1. Question 1: Explain how social stratification affects career opportunities and professional choices. Provide examples.  
+   [Inferred / normalized: Wording normalized from a low-resolution screenshot; consult the source.] *(Text restored from a clearer matching scan; see source filenames.)*
+
+   Sources: `[Muhammad Amin | Sessional 1 (S1) | 2025 (Fall 2025)]` - `Sessional 1 Amin Fall 2025 screenshot.jpg`
+
+2. Question 1: Explain the effect of social Stratification on Professions and carrier Selection. **(Repeated in 2 paper sets.)**
 
    Sources: `[Muhammad Amin | Sessional 1 (S1) | 2021]` - `Sessional 1 (S1) Muhammad Amin 2021 Page 01.jpg`; `[Muhammad Amin | Sessional 1 (S1) | 2022]` - `Sessional 1 (S1) Muhammad Amin 2022 Page 01.jpg`
 
@@ -4017,7 +4022,17 @@ Paper-set inventory note: 9 identified sets; unresolved source material is liste
 
    Sources: `[Dr. Muhammad Amin & Mr. Shahzeb Khan | Sessional 2 | 2025 (Fall 2025)]` - `Sessional 2 Dr. Muhammad Amin & Mr. Shahzeb Khan 2025 Page 01.jpg`, `Sessional 2 Dr. Muhammad Amin & Mr. Shahzeb Khan 2025 Page 02.jpg`
 
-2. Question 1: In context of laws, attempt the following three parts:  
+2. Question 1: A banking application has a critical security vulnerability. A manager chooses to delay release and fix it despite financial loss and a potential lost contract. Using act utilitarianism, evaluate whether the decision is morally right and justify it by identifying benefits and harms.  
+   [Inferred / normalized: Wording normalized from a low-resolution screenshot; consult the source.] *(Text restored from a clearer matching scan; see source filenames.)*
+
+   Sources: `[Muhammad Tahir | Sessional 2 | 2026 (Spring 2026)]` - `Sessional 2 Tahir Spring 2026 Page 01 screenshot.jpg`
+
+3. Question 1: Describe conflict of interest in the context of a board director and provide a solution.  
+   [Inferred / normalized: Wording normalized from a low-resolution screenshot; consult the source.] *(Text restored from a clearer matching scan; see source filenames.)*
+
+   Sources: `[Muhammad Amin | Sessional 2 | 2024 (Fall 2024)]` - `Sessional 2 Muhammad Amin Fall 2024 Page 01 screenshot.jpg`
+
+4. Question 1: In context of laws, attempt the following three parts:  
      
    af Distinguish between criminal and civil laws  
    by Discuss one ethical issue related to criminal law  
@@ -4036,7 +4051,17 @@ Paper-set inventory note: 9 identified sets; unresolved source material is liste
 
    Sources: `[Muhammad Amin | Final | 2021 (Spring 2021)]` - `Final Muhammad Amin Spring 2021 Page 01.jpg`
 
-3. Question 2: Solve the case study:  
+5. Question 2: A developer discovers a vulnerability that may expose user data; the manager says to ignore it because fixing it would delay release. Using Kantian ethics, evaluate whether the developer should report it.  
+   [Inferred / normalized: Wording normalized from a low-resolution screenshot; consult the source.] *(Text restored from a clearer matching scan; see source filenames.)*
+
+   Sources: `[Muhammad Tahir | Sessional 2 | 2026 (Spring 2026)]` - `Sessional 2 Tahir Spring 2026 Page 01 screenshot.jpg`
+
+6. Question 2: A director faces a supplier owned by a close relative, and an offer of a personal incentive from a potential purchaser of proprietary software. Explain how to handle each situation ethically, including consequences and effects on reputation and integrity.  
+   [Inferred / normalized: Wording normalized from a low-resolution screenshot; consult the source.] *(Text restored from a clearer matching scan; see source filenames.)*
+
+   Sources: `[Muhammad Amin | Sessional 2 | 2024 (Fall 2024)]` - `Sessional 2 Muhammad Amin Fall 2024 Page 01 screenshot.jpg`
+
+7. Question 2: Solve the case study:  
    Case Study: Security Threat  
      
    security threat as a research subject for his :  
@@ -4061,7 +4086,7 @@ Paper-set inventory note: 9 identified sets; unresolved source material is liste
 
    Sources: `[Muhammad Amin | Sessional 1 (S1) | 2022]` - `Sessional 1 (S1) Muhammad Amin 2022 Page 01.jpg`
 
-4. Question 2: Why passing a law is difficult proces:  
+8. Question 2: Why passing a law is difficult proces:  
    CLO #:2 Demonstrate familiarity with an existing code of ethics in software engineering and apply  
      
    it ase studies. f  
@@ -4072,7 +4097,7 @@ Paper-set inventory note: 9 identified sets; unresolved source material is liste
 
    Sources: `[Shahzeb Khan | Sessional 1 (S1) | 2025]` - `Sessional 1 (S1) Shahzeb Khan 2025 Page 01.jpg`
 
-5. Question 2: {15 marks]  
+9. Question 2: {15 marks]  
    a) State the Tradeolf between Copyrights © and copyleft © with help of an example.  
      
    b) Distinguish in detail between Plagiarism and Conflict of Interest.  
@@ -4081,7 +4106,17 @@ Paper-set inventory note: 9 identified sets; unresolved source material is liste
 
    Sources: `[Dr. Muhammad Amin & Mr. Shahzeb Khan | Sessional 2 | 2025 (Fall 2025)]` - `Sessional 2 Dr. Muhammad Amin & Mr. Shahzeb Khan 2025 Page 02.jpg`
 
-6. Question 3: Explain: f  
+10. Question 3: A system administrator releases a worm that removes malware from infected computers but accesses users’ systems without permission. Evaluate the action using rule utilitarianism.  
+   [Inferred / normalized: Wording normalized from a low-resolution screenshot; consult the source.] *(OCR uncertain; consult the listed scan. Unreadable wording is not presented as certain.)*
+
+   Sources: `[Muhammad Tahir | Sessional 2 | 2026 (Spring 2026)]` - `Sessional 2 Tahir Spring 2026 Page 01 screenshot.jpg`
+
+11. Question 3: Case study: A student researching IoT security scans commercially available smart-home devices, finds unpatched firmware vulnerabilities, and includes findings in an academic report. The company complains after tracing unusual activity to the university. Identify the ethical issues and mitigations; analyze the views of the company, student, professor and administration; explain prior authorization; and discuss appropriate disciplinary action.  
+   [Inferred / normalized: Wording normalized from a low-resolution screenshot; consult the source.] *(Text restored from a clearer matching scan; see source filenames.)*
+
+   Sources: `[Muhammad Amin | Sessional 1 (S1) | 2025 (Fall 2025)]` - `Sessional 1 Amin Fall 2025 screenshot.jpg`
+
+12. Question 3: Explain: f  
    1. What is Law of Credibility, or  
    2. Lurking on social media and o}  
      
@@ -4094,7 +4129,17 @@ Paper-set inventory note: 9 identified sets; unresolved source material is liste
 
    Sources: `[Muhammad Amin | Sessional 1 (S1) | 2021]` - `Sessional 1 (S1) Muhammad Amin 2021 Page 01.jpg`; `[Muhammad Amin | Sessional 1 (S1) | 2022]` - `Sessional 1 (S1) Muhammad Amin 2022 Page 01.jpg`
 
-7. Question 5: Ali, 2 final-year Computer Science student specializing in cybersecurity, decides to explore the  
+13. Question 4: A pharmaceutical company offers branded gifts to medical professionals to encourage prescriptions. Analyze the line between gifts and bribes and develop guidelines for ethically permissible promotional activities.  
+   [Inferred / normalized: Wording normalized from a low-resolution screenshot; consult the source.] *(OCR uncertain; consult the listed scan. Unreadable wording is not presented as certain.)*
+
+   Sources: `[Muhammad Amin | Sessional 2 | 2024 (Fall 2024)]` - `Sessional 2 Muhammad Amin Fall 2024 Page 01 screenshot.jpg`
+
+14. Question 5: A technology company wrongly fires an employee because of a false accusation; two years later the error is discovered, after loss of income and reputation. How should it respond under retributive and compensatory justice? If only one can be chosen, which matters more and why?  
+   [Inferred / normalized: Wording normalized from a low-resolution screenshot; consult the source.] *(Text restored from a clearer matching scan; see source filenames.)*
+
+   Sources: `[Muhammad Tahir | Sessional 2 | 2026 (Spring 2026)]` - `Sessional 2 Tahir Spring 2026 Page 02 screenshot.jpg`
+
+15. Question 5: Ali, 2 final-year Computer Science student specializing in cybersecurity, decides to explore the  
    security of loT devices as part of his research project. To demonstrate practical skills, Ali develops  
    scanning tool to identify common vulnerabilities in smart home devices. During testing, the tool  
    detects unpatched firmware issues in several commercially available devices. Ali includes these  
@@ -4157,7 +4202,7 @@ Paper-set inventory note: 9 identified sets; unresolved source material is liste
 
    Sources: `[Shahzeb Khan | Sessional 1 (S1) | 2025]` - `Sessional 1 (S1) Shahzeb Khan 2025 Page 01.jpg`, `Sessional 1 (S1) Shahzeb Khan 2025 Page 02.jpg`
 
-8. Question 5: Discuss salient features of the DMCA and the reasons why it has created some controversy in the United  
+16. Question 5: Discuss salient features of the DMCA and the reasons why it has created some controversy in the United  
    States. Can the same controversy be observed in the amendment made in 2000 to Pakistan's copyright  
    ordinance? Ifso, how? (CLO-IN)  
      
@@ -4243,7 +4288,7 @@ Paper-set inventory note: 9 identified sets; unresolved source material is liste
 
    Sources: `[Shahzeb Khan | Final | 2023]` - `Final Shahzeb Khan 2023 Page 01.jpg`, `Final Shahzeb Khan 2023 Page 02.jpg`
 
-9. Question 7: Attempt the following:  
+17. Question 7: Attempt the following:  
      
    a) Draw and describe the conceptual framework for computer ethics.  
      
@@ -4255,7 +4300,7 @@ Paper-set inventory note: 9 identified sets; unresolved source material is liste
 
    Sources: `[Muhammad Amin | Final | 2021 (Fall 2021)]` - `Final Muhammad Amin Fall 2021 (Jan 2022) Page 02.jpg`
 
-10. Question 7: Attempt the following:  
+18. Question 7: Attempt the following:  
      
    ve and describe the conceptual framework for computer ethics.  
      
@@ -4279,7 +4324,7 @@ Paper-set inventory note: 9 identified sets; unresolved source material is liste
 
    Sources: `[Muhammad Amin | Final | 2021 (Spring 2021)]` - `Final Muhammad Amin Spring 2021 Page 02.jpg`
 
-11. Question 8: Discuss ethical issues related to search engines & e-Democracy.
+19. Question 8: Discuss ethical issues related to search engines & e-Democracy.
 
    Sources: `[Muhammad Amin | Final | 2021 (Fall 2021)]` - `Final Muhammad Amin Fall 2021 (Jan 2022) Page 02.jpg`
 
@@ -4451,7 +4496,12 @@ Paper-set inventory note: 9 identified sets; unresolved source material is liste
 
    Sources: `[Muhammad Amin | Final | 2021 (Fall 2021)]` - `Final Muhammad Amin Fall 2021 (Jan 2022) Page 01.jpg`, `Final Muhammad Amin Fall 2021 (Jan 2022) Page 02.jpg`
 
-3. Question 6: In context of company finances, attempt the following, but make sure to give technically sound  
+3. Question 4: A developer writes a program that secretly collects user behavior data without their knowledge. Identify the moral rights being violated.  
+   [Inferred / normalized: Wording normalized from a low-resolution screenshot; consult the source.] *(Text restored from a clearer matching scan; see source filenames.)*
+
+   Sources: `[Muhammad Tahir | Sessional 2 | 2026 (Spring 2026)]` - `Sessional 2 Tahir Spring 2026 Page 02 screenshot.jpg`
+
+4. Question 6: In context of company finances, attempt the following, but make sure to give technically sound  
    answers:  
      
    a) Distinguish in detail between short-term loans and long-term loans.  
@@ -4462,9 +4512,21 @@ Paper-set inventory note: 9 identified sets; unresolved source material is liste
 
    Sources: `[Muhammad Amin | Final | 2021 (Fall 2021)]` - `Final Muhammad Amin Fall 2021 (Jan 2022) Page 02.jpg`; `[Muhammad Amin | Final | 2021 (Spring 2021)]` - `Final Muhammad Amin Spring 2021 Page 02.jpg`
 
+### Digital conduct and communication
+
+1. Question 2: Define Pareto's Principle and illustrate it with a real-world example. Differentiate passive consumption (lurking) on social media from actively creating original content, with an example for each.  
+   [Inferred / normalized: Wording normalized from a low-resolution screenshot; consult the source.] *(Text restored from a clearer matching scan; see source filenames.)*
+
+   Sources: `[Muhammad Amin | Sessional 1 (S1) | 2025 (Fall 2025)]` - `Sessional 1 Amin Fall 2025 screenshot.jpg`
+
 ### Project and team practice
 
-1. Question 4: Attempt the following two scenario based questions related to “good faith/will”:  
+1. Question 3: TechWave faces cash-flow problems because different clients pay on different schedules. How can it manage cash flow, use financial instruments such as short-term loans or factoring, and prioritize client engagement on payment terms?  
+   [Inferred / normalized: Wording normalized from a low-resolution screenshot; consult the source.] *(Text restored from a clearer matching scan; see source filenames.)*
+
+   Sources: `[Muhammad Amin | Sessional 2 | 2024 (Fall 2024)]` - `Sessional 2 Muhammad Amin Fall 2024 Page 01 screenshot.jpg`
+
+2. Question 4: Attempt the following two scenario based questions related to “good faith/will”:  
      
    3,’ technology based company provides web-based email faclity to the general public. In  
    Corder to generate alternate sources of revenue, the company is pushing towards starting  
@@ -4593,7 +4655,11 @@ Paper-set inventory note: 9 identified sets; unresolved source material is liste
 
    Sources: `[Muhammad Amin | Final | 2022 (Spring 2022)]` - `Final Muhammad Amin Spring 2022 Page 01.jpg`, `Final Muhammad Amin Spring 2022 Page 02.jpg`
 
-Paper-set inventory note: 10 identified sets; unresolved source material is listed above and excluded from that confirmed total.
+26. Question number not discernible: [Unreadable in the retained scan.] [Inferred / normalized: Wording normalized from a low-resolution screenshot; consult the source.] *(Question boundaries unclear - excluded from repeat counts.)*
+
+   Sources: `[Muhammad Amin | Sessional 1 (S1) | 2017 (Spring 2017)]` - `Sessional 1 Amin Spring 2017 Page 01 screenshot.jpg`, `Sessional 1 Amin Spring 2017 Page 02 screenshot.jpg`
+
+Paper-set inventory note: 14 identified sets; unresolved source material is listed above and excluded from that confirmed total.
 
 ## Computer Organization and Assembly Language (EE2003)
 

@@ -75,3 +75,8 @@ Trace `PUSH` and `POP`, stack-pointer changes, and subroutine calls and returns.
 
 This guide uses the saved `COAL_Outline.docx`, the six assignment sheets and slide decks in this course folder, the three confirmed EL2003 paper sets, the local Question Compendium, and the Paper Set Count Report. The 2015 scan and several other question lines are unreadable or normalized from small text. The topic order combines the readable Finals with Sessional-I and syllabus coverage; it is qualitative, not predicted percentages.
 
+## Latest paper review
+
+Identified sets: **3**, including **2 finals**. The paper inventory and topic charts were rebuilt across all six courses. No additional identified set was added to this course in the latest PPIT search; the priorities above remain based on its existing course materials and archived papers. OCR and topic assignments remain approximate.
+
+See the updated Question Compendium and Topic Share by Teacher report in the root reports folder. Final weighting remains 50% for this study plan; older course outlines may differ.
