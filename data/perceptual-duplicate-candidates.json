@@ -1,6 +1,6 @@
 {
   "method": "64-bit DCT perceptual hash; distance <=4 is a candidate only, not proof of a duplicate. Rotations and screenshots may be missed. No originals changed.",
-  "image_count": 263,
+  "image_count": 266,
   "candidate_pairs": [
     {
       "image_a": "sem7/Computer Organization and Assembly Language/Unknowns/Computer Architecture 230 S1-Spring_15-1.jpg",

@@ -2,12 +2,16 @@
 
 FAST-NUCES Peshawar Semester 7 past papers and course resources, collected for exam preparation.
 
+## Questions only
+
+Use [questions.json](data/questions.json) for study agents, the [question compendium](reports/Question%20Compendium.md) for reading and the [review list](review.md) for corrections. The [scan inventory](data/coverage.md) accounts for the saved images. The older OCR files in reports/Paper Text and the pilot comparisons are excluded from the compendium.
+
 ## Where to find things
 
 - `sem7/` — past papers organized by course, teacher, paper type, and year where identified. Unidentified scans are retained in the relevant course's `Unknowns` folder.
 - `sem7/Course Contenets/` — course materials and one Markdown/PDF study guide per course. The folder name matches the local archive.
-- `reports/Question Compendium.md` and `.pdf` — questions grouped by topic, with teacher, paper type, and year metadata; uncertain OCR is marked in the report.
-- `reports/Paper Set Count Report.md` and `.pdf` — confirmed paper-set counts by course.
+- `reports/Question Compendium.md` and `.pdf` — questions grouped by topic with teacher, exam type, year and review flags.
+- `reports/Paper Set Count Report.md` and `.pdf` — dated exam counts by course, with quizzes and undated fragments separate.
 - `reports/Topic Share by Teacher.pdf` — topic-share charts by teacher.
 
 ## Courses
