@@ -1,5 +1,7 @@
 # FAST Peshawar - Downloaded Paper-Set Count Report
 
+> PPIT update: The table below is the earlier baseline. A later Facebook search added four distinct sessional sets (Spring 2017 S1, Fall 2024 S2, Fall 2025 S1 and Spring 2026 S2), bringing the provisional PPIT total to 14 and the overall total to 61. A Fall 2022 image is another copy of an existing set. The PDF and question/topic statistics have not yet been regenerated for these additions. See `PPIT Source Check.md`.
+
 Counts below are paper sets. A set is a distinct course + teacher + paper type + year/term record; Facebook/Dropbox copies with matching metadata and overlapping OCR were reconciled into one set.
 Scans whose paper boundaries or metadata cannot be established are excluded from the confirmed total. Their question OCR remains in the compendium under the best-fit topic and is marked unresolved; it is not counted as a separate paper per image.
 

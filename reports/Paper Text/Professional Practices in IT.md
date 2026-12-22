@@ -579,6 +579,65 @@ jaw in Pakistan?
 Professional
 ```
 
+## Sessional 1 Amin Fall 2022 screenshot.jpg
+
+Source: [sem7/Professional Practices in IT/Muhammad Amin/Sessional 1 (S1)/Sessional 1 Amin Fall 2022 screenshot.jpg](../../sem7/Professional%20Practices%20in%20IT/Muhammad%20Amin/Sessional%201%20%28S1%29/Sessional%201%20Amin%20Fall%202022%20screenshot.jpg)
+
+```text
+[No text extracted; consult the image.]
+```
+
+## Sessional 1 Amin Fall 2025 screenshot.jpg
+
+Source: [sem7/Professional Practices in IT/Muhammad Amin/Sessional 1 (S1)/Sessional 1 Amin Fall 2025 screenshot.jpg](../../sem7/Professional%20Practices%20in%20IT/Muhammad%20Amin/Sessional%201%20%28S1%29/Sessional%201%20Amin%20Fall%202025%20screenshot.jpg)
+
+```text
+Sessional-1
+Total Time (hrs)
+Total Marks:
+
+Total Questions:
+
+2 eer aaa
+
+ow ‘
+Bains yo
+is rai ity mpose isciplinay
+```
+
+## Sessional 1 Amin Spring 2017 Page 01 screenshot.jpg
+
+Source: [sem7/Professional Practices in IT/Muhammad Amin/Sessional 1 (S1)/Sessional 1 Amin Spring 2017 Page 01 screenshot.jpg](../../sem7/Professional%20Practices%20in%20IT/Muhammad%20Amin/Sessional%201%20%28S1%29/Sessional%201%20Amin%20Spring%202017%20Page%2001%20screenshot.jpg)
+
+```text
+[No text extracted; consult the image.]
+```
+
+## Sessional 1 Amin Spring 2017 Page 02 screenshot.jpg
+
+Source: [sem7/Professional Practices in IT/Muhammad Amin/Sessional 1 (S1)/Sessional 1 Amin Spring 2017 Page 02 screenshot.jpg](../../sem7/Professional%20Practices%20in%20IT/Muhammad%20Amin/Sessional%201%20%28S1%29/Sessional%201%20Amin%20Spring%202017%20Page%2002%20screenshot.jpg)
+
+```text
+[No text extracted; consult the image.]
+```
+
+## Sessional 2 Muhammad Amin Fall 2024 Page 01 screenshot.jpg
+
+Source: [sem7/Professional Practices in IT/Muhammad Amin/Sessional2/Sessional 2 Muhammad Amin Fall 2024 Page 01 screenshot.jpg](../../sem7/Professional%20Practices%20in%20IT/Muhammad%20Amin/Sessional2/Sessional%202%20Muhammad%20Amin%20Fall%202024%20Page%2001%20screenshot.jpg)
+
+```text
+ie
+
+National University of Computer and Emerging Sciences (
+Peshawar Campus
+
+i AN
+Professional Practices in IT Sessional-Il 2.
+Date October 2008 Total Time (Hrs)
+Course strc) Total Marks:
+Dr. Muhammad Amin Total Questions:
+```
+
 ## Facebook Sessional2 Muhammad Amin and Shahzeb Khan 2025 Page 01.jpg
 
 Source: [sem7/Professional Practices in IT/Muhammad Amin and Shahzeb Khan/Sessional2/Facebook Sessional2 Muhammad Amin and Shahzeb Khan 2025 Page 01.jpg](../../sem7/Professional%20Practices%20in%20IT/Muhammad%20Amin%20and%20Shahzeb%20Khan/Sessional2/Facebook%20Sessional2%20Muhammad%20Amin%20and%20Shahzeb%20Khan%202025%20Page%2001.jpg)
@@ -660,6 +719,23 @@ Q2. {15 marks|
 a) State the Tradeoff between copyrights © and copyleft © with help of an example.
 b) Distinguish in detail between Plagiarism and Conflict of Interest.
 c) What is leverage? Define its role and relationship to shareholders?
+```
+
+## Sessional 2 Tahir Spring 2026 Page 01 screenshot.jpg
+
+Source: [sem7/Professional Practices in IT/Muhammad Tahir/Sessional2/Sessional 2 Tahir Spring 2026 Page 01 screenshot.jpg](../../sem7/Professional%20Practices%20in%20IT/Muhammad%20Tahir/Sessional2/Sessional%202%20Tahir%20Spring%202026%20Page%2001%20screenshot.jpg)
+
+```text
+wractlces in yy
+$4001)
+```
+
+## Sessional 2 Tahir Spring 2026 Page 02 screenshot.jpg
+
+Source: [sem7/Professional Practices in IT/Muhammad Tahir/Sessional2/Sessional 2 Tahir Spring 2026 Page 02 screenshot.jpg](../../sem7/Professional%20Practices%20in%20IT/Muhammad%20Tahir/Sessional2/Sessional%202%20Tahir%20Spring%202026%20Page%2002%20screenshot.jpg)
+
+```text
+National University of Comput and energine SETS
 ```
 
 ## Final Shahzeb Khan 2023 Page 01.jpg
