@@ -467,14 +467,15 @@
     "id": "CS2009-2022-Final-Basit-Q1",
     "course": "CS2009",
     "teacher": "Fazl-e-Basit",
-    "exam_type": "Final Exam",
+    "exam_type": "Final (Fall 2022)",
     "year": 2022,
     "question_no": "1",
     "text": "(a) Design a recursive algorithm in C++ to print all the elements of Singly Link List. On every recursive call, only one node value must be printed. No credit will be given if you use any kind of loop. [3+2+3]\n(b) Extract the recurrence relation from the recursive algorithm you wrote in part (a).\n(c) Solve the recurrence found in part (b).",
     "marks": 8,
     "topic": "Recurrences and recurrence solving",
     "source_images": [
-      "sem7/Design and Analysis of Algorithms/Fazl-e-Basit/Finals/Facebook Final Exam Fazl-e-Basit 2022 Page 01.jpg"
+      "sem7/Design and Analysis of Algorithms/Fazl-e-Basit/Finals/Facebook Final Exam Fazl-e-Basit 2022 Page 01.jpg",
+      "sem7/Design and Analysis of Algorithms/Fazl-e-Basit/Finals/Facebook Final Exam Fazl-e-Basit 2022 Page 02.jpg"
     ],
     "has_prediction": false,
     "needs_review": true
@@ -988,7 +989,8 @@
     "marks": 6,
     "topic": "Asymptotic notation",
     "source_images": [
-      "sem7/Design and Analysis of Algorithms/Qasim Jan & Bilal Khan/Sessional 1 (S1)/Sessional 1 (S1) Qasim Jan & Bilal Khan 2026 Page 01.jpg"
+      "sem7/Design and Analysis of Algorithms/Qasim Jan & Bilal Khan/Sessional 1 (S1)/Sessional 1 (S1) Qasim Jan & Bilal Khan 2026 Page 01.jpg",
+      "sem7/Design and Analysis of Algorithms/Qasim Jan and Bilal Khan/Sessional 1 (S1)/Facebook Sessional 1 Qasim Jan and Bilal Khan 2026 Page 01.jpg"
     ],
     "has_prediction": false,
     "needs_review": false
@@ -1004,7 +1006,8 @@
     "marks": 6,
     "topic": "Asymptotic notation",
     "source_images": [
-      "sem7/Design and Analysis of Algorithms/Qasim Jan & Bilal Khan/Sessional 1 (S1)/Sessional 1 (S1) Qasim Jan & Bilal Khan 2026 Page 01.jpg"
+      "sem7/Design and Analysis of Algorithms/Qasim Jan & Bilal Khan/Sessional 1 (S1)/Sessional 1 (S1) Qasim Jan & Bilal Khan 2026 Page 01.jpg",
+      "sem7/Design and Analysis of Algorithms/Qasim Jan and Bilal Khan/Sessional 1 (S1)/Facebook Sessional 1 Qasim Jan and Bilal Khan 2026 Page 01.jpg"
     ],
     "has_prediction": false,
     "needs_review": true
@@ -1020,23 +1023,25 @@
     "marks": 6,
     "topic": "Loop complexity analysis",
     "source_images": [
-      "sem7/Design and Analysis of Algorithms/Qasim Jan & Bilal Khan/Sessional 1 (S1)/Sessional 1 (S1) Qasim Jan & Bilal Khan 2026 Page 01.jpg"
+      "sem7/Design and Analysis of Algorithms/Qasim Jan & Bilal Khan/Sessional 1 (S1)/Sessional 1 (S1) Qasim Jan & Bilal Khan 2026 Page 01.jpg",
+      "sem7/Design and Analysis of Algorithms/Qasim Jan and Bilal Khan/Sessional 1 (S1)/Facebook Sessional 1 Qasim Jan and Bilal Khan 2026 Page 01.jpg"
     ],
     "has_prediction": false,
     "needs_review": false
   },
   {
-    "id": "CS2009-2026-Fall-Sessional1-QasimJanBilalKhan-Q4",
+    "id": "CS2009-2026-Fall-Sessional1-QasimJanBilalKhan-Q4a",
     "course": "CS2009",
     "teacher": "Qasim Jan and Bilal Khan",
     "exam_type": "Sessional 1",
     "year": 2026,
-    "question_no": "4",
+    "question_no": "4 (first occurrence)",
     "text": "Use the substitution or recursion tree method to prove a tight asymptotic Big bound (O-notation) on the solution to the recurrence:\nT(n) = 7T(3n/22.5) + n²",
     "marks": 6,
     "topic": "Recurrence relations",
     "source_images": [
-      "sem7/Design and Analysis of Algorithms/Qasim Jan & Bilal Khan/Sessional 1 (S1)/Sessional 1 (S1) Qasim Jan & Bilal Khan 2026 Page 01.jpg"
+      "sem7/Design and Analysis of Algorithms/Qasim Jan & Bilal Khan/Sessional 1 (S1)/Sessional 1 (S1) Qasim Jan & Bilal Khan 2026 Page 01.jpg",
+      "sem7/Design and Analysis of Algorithms/Qasim Jan and Bilal Khan/Sessional 1 (S1)/Facebook Sessional 1 Qasim Jan and Bilal Khan 2026 Page 01.jpg"
     ],
     "has_prediction": false,
     "needs_review": false
@@ -1052,7 +1057,8 @@
     "marks": 6,
     "topic": "Recursion",
     "source_images": [
-      "sem7/Design and Analysis of Algorithms/Qasim Jan & Bilal Khan/Sessional 1 (S1)/Sessional 1 (S1) Qasim Jan & Bilal Khan 2026 Page 01.jpg"
+      "sem7/Design and Analysis of Algorithms/Qasim Jan & Bilal Khan/Sessional 1 (S1)/Sessional 1 (S1) Qasim Jan & Bilal Khan 2026 Page 01.jpg",
+      "sem7/Design and Analysis of Algorithms/Qasim Jan and Bilal Khan/Sessional 1 (S1)/Facebook Sessional 1 Qasim Jan and Bilal Khan 2026 Page 01.jpg"
     ],
     "has_prediction": false,
     "needs_review": true
@@ -3375,5 +3381,896 @@
     ],
     "has_prediction": false,
     "needs_review": false
+  },
+  {
+    "id": "EE2003-2024-Fall-S1-Abbasi-Q1",
+    "course": "EE2003",
+    "teacher": "Dr. M. Usman Abbasi",
+    "exam_type": "Sessional 1",
+    "year": 2024,
+    "question_no": "1",
+    "text": "a) If the size of the memory is 32Mbytes where each memory unit (memory slot) is of two-bytes (word).\nHow many address lines are required to address/traverse whole memory? [5 marks]\nb) If a memory is equally divided into segments. One of the segments has a range of 0xFD00 0000 to FDFF FFFF.\nWhat is the size of each segment? [5 marks]\nWhat if the last address of the memory is 0x FFFF FFFF, how much is the memory? [5 marks]",
+    "marks": 15,
+    "topic": "Memory addressing",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Dr. M. Usman Abbasi/Sessional 1 (S1)/Sessional 1 (S1) Dr. M. Usman Abbasi 2024 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2024-Fall-S1-Abbasi-Q2",
+    "course": "EE2003",
+    "teacher": "Dr. M. Usman Abbasi",
+    "exam_type": "Sessional 1",
+    "year": 2024,
+    "question_no": "2",
+    "text": "a) Draw a byte-wise memory of opcodes only for the .lst given in Table 1. Your table on the answer sheet should look like Table 2.\nb) What is the total size of the memory consumed by the whole code?\nTable 1\n1             [org 0x0100]\n2   00000000  A1[1900]      mov ax, [num1]\n3   00000003  A3[1F00]      mov [result], ax\n4   00000006  A1[1B00]      mov ax, [num1 + 2]\n5   00000009  0106[1F00]    add [result], ax\n6   0000000D  A1[1D00]      mov ax, [num1 + 4]\n7   00000010  0106[1F00]    add [result], ax\n8   00000014  B8004C        mov ax, 0x4c00\n9   00000017  CD21          int 0x21\n10  00000019  05000A000F00  num1: dw 5, 10, 15\n11  0000001F  0000          result: dw 0\nTable 2: Example table\nMemory Content (Opcode) | Memory Address in Hex\n... | ...\n    | 0x XXXX\n    | 0x XXXX\n    | 0x XXXX\n    | 0x XXXX\n    | 0x XXXX\n    | 0x XXXX\n    | 0x XXXX\n    | 0x XXXX\n    | 0x XXXX\n    | 0x XXXX\n    | 0x XXXX\n    | 0x XXXX",
+    "marks": 10,
+    "topic": "Opcodes and memory layout",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Dr. M. Usman Abbasi/Sessional 1 (S1)/Sessional 1 (S1) Dr. M. Usman Abbasi 2024 Page 01.jpg",
+      "sem7/Computer Organization and Assembly Language/Dr. M. Usman Abbasi/Sessional 1 (S1)/Sessional 1 (S1) Dr. M. Usman Abbasi 2024 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "EE2003-2024-Fall-S1-Abbasi-Q3",
+    "course": "EE2003",
+    "teacher": "Dr. M. Usman Abbasi",
+    "exam_type": "Sessional 1",
+    "year": 2024,
+    "question_no": "3",
+    "text": "Give the value of the zero flag, the carry flag, the auxiliary carry flag and parity flag after each of the following instructions if AX is initialized with 0x1254 and BX is initialized with 0x0FFF.\na. add ax, 0xEDAB\nb. add ax, bx\nc. add bx, 0xF001\n[0.5 * 12 marks]",
+    "marks": 6,
+    "topic": "Flags",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Dr. M. Usman Abbasi/Sessional 1 (S1)/Sessional 1 (S1) Dr. M. Usman Abbasi 2024 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2024-Fall-S1-Abbasi-Q4",
+    "course": "EE2003",
+    "teacher": "Dr. M. Usman Abbasi",
+    "exam_type": "Sessional 1",
+    "year": 2024,
+    "question_no": "4",
+    "text": "Develop a program to add ten numbers using register + offset addressing.",
+    "marks": 10,
+    "topic": "Addressing modes",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Dr. M. Usman Abbasi/Sessional 1 (S1)/Sessional 1 (S1) Dr. M. Usman Abbasi 2024 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2026-Fall-S1-AbbasiKhanMalik-Q1",
+    "course": "EE2003",
+    "teacher": "Dr. M. Usman Abbasi | Dr. Maqsood M. Khan | Engr. M Usman Malik",
+    "exam_type": "Sessional 1",
+    "year": 2026,
+    "question_no": "1",
+    "text": "[CLO 2; Marks: 6+2+2]\na) Calculate the 20-bit physical address generated for each of the following segment pairs. (6 marks)\ni. 2500H : 0080H\nii. 1B40H : 0A20H\niii. 3200H : 1200H\nb) Determine whether the logical addresses 2500H:0030H and 2501H:0020H refer to the same physical memory location. Show the calculations to justify your answer.\nc) Explain why the starting address of a segment in the 8088 must always be aligned to a 16-byte boundary (paragraph boundary). Mathematical answer is required over here.",
+    "marks": 10,
+    "topic": "Memory addressing",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Dr. M. Usman Abbasi, Dr. Maqsood M. Khan & Engr. M. Usman Malik/Sessional 1 (S1)/Sessional 1 (S1) Dr. M. Usman Abbasi, Dr. Maqsood M. Khan & Engr. M. Usman Malik 2026 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2026-Fall-S1-AbbasiKhanMalik-Q2",
+    "course": "EE2003",
+    "teacher": "Dr. M. Usman Abbasi | Dr. Maqsood M. Khan | Engr. M Usman Malik",
+    "exam_type": "Sessional 1",
+    "year": 2026,
+    "question_no": "2",
+    "text": "[CLO 1; Marks: 2+1+1+1]\nA memory chip has a capacity of 512 MB, and each memory location stores 16 bits. Calculate:\n(a) The number of memory locations.\n(b) The organization of the memory chip.\n(c) The number of address pins required.\n(d) The number of data pins required.",
+    "marks": 5,
+    "topic": "Memory organization",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Dr. M. Usman Abbasi, Dr. Maqsood M. Khan & Engr. M. Usman Malik/Sessional 1 (S1)/Sessional 1 (S1) Dr. M. Usman Abbasi, Dr. Maqsood M. Khan & Engr. M. Usman Malik 2026 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2026-Fall-S1-AbbasiKhanMalik-Q3",
+    "course": "EE2003",
+    "teacher": "Dr. M. Usman Abbasi | Dr. Maqsood M. Khan | Engr. M Usman Malik",
+    "exam_type": "Sessional 1",
+    "year": 2026,
+    "question_no": "3",
+    "text": "Give the address and byte stored at every location from 0110 onward, then determine the final contents of AX, BX, and the bytes written by mov [num1+6], bx.\n[org 0x0100]\nmov al, [num1+1]\nmov ah, [num1+4]\nmov bx, [num1+1]\nadd bx, ax\nmov [num1+6], bx\nmov ax, 0x4c00\nint 0x21\nnum1: dw 0x1234\n      db 0x56\n      dw 0x789A\n      db 0xBC",
+    "marks": 10,
+    "topic": "Register tracing",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Dr. M. Usman Abbasi, Dr. Maqsood M. Khan & Engr. M. Usman Malik/Sessional 1 (S1)/Sessional 1 (S1) Dr. M. Usman Abbasi, Dr. Maqsood M. Khan & Engr. M. Usman Malik 2026 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2026-Fall-S1-AbbasiKhanMalik-Q4",
+    "course": "EE2003",
+    "teacher": "Dr. M. Usman Abbasi | Dr. Maqsood M. Khan | Engr. M Usman Malik",
+    "exam_type": "Sessional 1",
+    "year": 2026,
+    "question_no": "4",
+    "text": "[CLO 3; Marks: 3+3+4]\nDetermine the final values of the registers and memory locations after execution.\norg 0x0100\nmov ax, [num1]\nmov bx, [num1+2]\nadd ax, bx\nmov bx, [num1+4]\nadd ax, bx\nmov [num1+6], ax\nmov bx, num1\nadd bx, 6\nmov ax, [bx]\nadd ax, [num2]\nmov [num2+2], ax\nmov ax, 0x4c00\nint 0x21\nnum1: dw 0x0100, 0x0200, 0x0300, 0\nnum2: dw 0x0050, 0\nCalculate:\n(a) Calculate value of AX before the termination instruction.\n(b) Calculate value of BX before the termination instruction.\n(c) Show value at NUM1+6 (word at this location. Not byte).",
+    "marks": 10,
+    "topic": "Register tracing",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Dr. M. Usman Abbasi, Dr. Maqsood M. Khan & Engr. M. Usman Malik/Sessional 1 (S1)/Sessional 1 (S1) Dr. M. Usman Abbasi, Dr. Maqsood M. Khan & Engr. M. Usman Malik 2026 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2026-Fall-S2-KhanMalikAbbasi-Q1",
+    "course": "EE2003",
+    "teacher": "Dr. Maqsood M. Khan | Engr. M Usman Malik | Dr. M. Usman Abbasi",
+    "exam_type": "Sessional 2",
+    "year": 2026,
+    "question_no": "1",
+    "text": "You are developing a software program for a digital weighing system where two 16-bit values represent the measured weight and a calibration factor. Two 16-bit numbers are stored in memory locations NUM1 and NUM2. Write a complete assembly program that includes a subroutine named multiply16 to multiply these two values and store the 32-bit product in a memory location named RESULT. The main program must pass NUM1 through BX and NUM2 through CX as parameters before calling the subroutine using the CALL instruction. The subroutine multiply16 must perform the multiplication using shift and TEST operations, store the result in RESULT, and return using RET.",
+    "marks": 5,
+    "topic": "Multiplication and subroutines",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Dr. Maqsood M. Khan, Dr. M. Usman Abbasi & Engr. M. Usman Malik/Sessional2/Sessional 2 Dr. Maqsood M. Khan, Dr. M. Usman Abbasi & Engr. M. Usman Malik 2026 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2026-Fall-S2-KhanMalikAbbasi-Q2",
+    "course": "EE2003",
+    "teacher": "Dr. Maqsood M. Khan | Engr. M Usman Malik | Dr. M. Usman Abbasi",
+    "exam_type": "Sessional 2",
+    "year": 2026,
+    "question_no": "2",
+    "text": "The following program is supposed to count how many bits are set to 1 in AL = 0xB5. It checks each bit using a mask, counts the 1-bits, and stops after checking all 8 bits.\na) Identify ALL logical errors if any in this program. Name each one and explain why it is wrong.\nb) Rewrite the fully corrected program by placing the bit-counting logic inside a subroutine named countbits.\n[org 0x0100]\n    mov al, 0xB5\n    mov bl, 0\n    mov cl, 8\n    mov bh, 01h\ncheckbit:\n    and al, bh\n    jz skip\n    inc bl\nskip:\n    shl bh, 1\n    dec cl\n    jz checkbit\nmov ax, 0x4c00\nint 0x21",
+    "marks": 10,
+    "topic": "Bit manipulation",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Dr. Maqsood M. Khan, Dr. M. Usman Abbasi & Engr. M. Usman Malik/Sessional2/Sessional 2 Dr. Maqsood M. Khan, Dr. M. Usman Abbasi & Engr. M. Usman Malik 2026 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2026-Fall-S2-KhanMalikAbbasi-Q3",
+    "course": "EE2003",
+    "teacher": "Dr. Maqsood M. Khan | Engr. M Usman Malik | Dr. M. Usman Abbasi",
+    "exam_type": "Sessional 2",
+    "year": 2026,
+    "question_no": "3",
+    "text": "Trace the following program and complete the given Table 1.\n[org 0x0100]\nmov al, 0x[[unreadable]]\nmov bl, 0x4F\nshl bl, 1\nand al, bl\nor al, 0x08\nxor al, 0xF0\nnot al\nand al, 0x7F\ntest al, 0x0F\nmov ax, 0x4c00\nint 0x21\nTable 1\nInstruction | Binary result in destination Register | Hex Value | ZF\nshl bl, 1 | | |\nand al, bl | | |\nor al, 0x08 | | |\nxor al, 0xF0 | | |\nnot al | | |\nand al, 0x7F | | |\ntest al, 0x0F | | |",
+    "marks": 5,
+    "topic": "Bit manipulation",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Dr. Maqsood M. Khan, Dr. M. Usman Abbasi & Engr. M. Usman Malik/Sessional2/Sessional 2 Dr. Maqsood M. Khan, Dr. M. Usman Abbasi & Engr. M. Usman Malik 2026 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "EE2003-2026-Fall-S2-KhanMalikAbbasi-Q4",
+    "course": "EE2003",
+    "teacher": "Dr. Maqsood M. Khan | Engr. M Usman Malik | Dr. M. Usman Abbasi",
+    "exam_type": "Sessional 2",
+    "year": 2026,
+    "question_no": "4",
+    "text": "A computer network uses an 8088 microprocessor to encrypt an 8-bit data packet before transmission. The sender receives the data 5AH and uses an encryption key 3CH to encrypt it using XOR. Before transmission, the sender must set Bit 7 to indicate that the packet is encrypted and clear Bit 0 to indicate that the packet is ready for transmission. At the receiving end, the receiver first checks Bit 7 using the TEST instruction. If the packet is encrypted, it clears Bit 7, decrypts the data using the same XOR key, and finally uses the NOT instruction to generate the complemented version of the original data.\nDevelop an 8088 Assembly Language program to perform all the above operations.",
+    "marks": 10,
+    "topic": "Bit manipulation",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Dr. Maqsood M. Khan, Dr. M. Usman Abbasi & Engr. M. Usman Malik/Sessional2/Sessional 2 Dr. Maqsood M. Khan, Dr. M. Usman Abbasi & Engr. M. Usman Malik 2026 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2025-Fall-S2-KhanParvezAbbasi-Q1",
+    "course": "EE2003",
+    "teacher": "Dr. Maqsood M. Khan | Ms. Arshi Parvez | Dr. M. Usman Abbasi",
+    "exam_type": "Sessional 2",
+    "year": 2025,
+    "question_no": "1",
+    "text": "You are working as an embedded systems developer on a microcontroller-based control unit where sensor data readings are represented as 32-bit integers. For accurate computation of total energy consumption, your program must multiply two 32-bit sensor readings and store the 64-bit result in memory.\nDevelop an assembly program to multiply two 32-bit numbers and store the 64-bit product in a dedicated 64-bit memory location.\nRestriction: You just have four 32-bit General Purpose Registers (GPRs) in the architecture and their names are eax, ebx, ecx and edx.",
+    "marks": 10,
+    "topic": "Multiplication",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Dr. Maqsood M. Khan, Ms. Arshi Parvez & Dr. M. Usman Abbasi/Sessional2/Sessional 2 Dr. Maqsood M. Khan, Ms. Arshi Parvez & Dr. M. Usman Abbasi 2025 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2025-Fall-S2-KhanParvezAbbasi-Q2",
+    "course": "EE2003",
+    "teacher": "Dr. Maqsood M. Khan | Ms. Arshi Parvez | Dr. M. Usman Abbasi",
+    "exam_type": "Sessional 2",
+    "year": 2025,
+    "question_no": "2",
+    "text": "Write a subroutine ProcessTwosComplement that takes a 16-bit value as parameters passed via the stack. The subroutine should check whether the number is even or odd and then call the appropriate helper routine.\n1. HandleEvenNumber: Takes the parameter via the stack, toggle the upper byte of the number, and pushes the result onto the stack.\n2. HandleOddNumber: Takes the parameter via the stack, toggle the lower byte of the number, and pushes the result onto the stack.\n3. ProcessTwosComplement should:\nI. Call the helper routine HandleEvenNumber if the number is even or HandleOddNumber if the number is odd.\nII. Takes the 2’s complement of the processed parameter\nRequirements:\n1. ProcessTwosComplement should use local variable to store intermediate result for the HandleOddNumber / HandleEvenNumber.\n2. Draw the stack to properly demonstrate the memory manipulation.\n3. Use BP to access the parameters and follow proper register-saving conventions.\n4. Clear all parameters and temporary values from the stack before returning.",
+    "marks": 20,
+    "topic": "Stack and subroutines",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Dr. Maqsood M. Khan, Ms. Arshi Parvez & Dr. M. Usman Abbasi/Sessional2/Sessional 2 Dr. Maqsood M. Khan, Ms. Arshi Parvez & Dr. M. Usman Abbasi 2025 Page 01.jpg",
+      "sem7/Computer Organization and Assembly Language/Dr. Maqsood M. Khan, Ms. Arshi Parvez & Dr. M. Usman Abbasi/Sessional2/Sessional 2 Dr. Maqsood M. Khan, Ms. Arshi Parvez & Dr. M. Usman Abbasi 2025 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "EE2003-2025-Fall-S2-KhanParvezAbbasi-Q3",
+    "course": "EE2003",
+    "teacher": "Dr. Maqsood M. Khan | Ms. Arshi Parvez | Dr. M. Usman Abbasi",
+    "exam_type": "Sessional 2",
+    "year": 2025,
+    "question_no": "3",
+    "text": "Write an assembly program to find the second largest number in the array given below.\narray: 70, 13, 19, 89, 15, 45, 77, 60, 2, 96",
+    "marks": 10,
+    "topic": "Arrays",
+    "source_images": [
+      "sem7/Computer Organization and Assembly Language/Dr. Maqsood M. Khan, Ms. Arshi Parvez & Dr. M. Usman Abbasi/Sessional2/Sessional 2 Dr. Maqsood M. Khan, Ms. Arshi Parvez & Dr. M. Usman Abbasi 2025 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2025-Fall-S1-BilalKhan-Q1",
+    "course": "CS2009",
+    "teacher": "Bilal Khan",
+    "exam_type": "Sessional 1",
+    "year": 2025,
+    "question_no": "1",
+    "text": "consider the following pseudocode:\nLine 1: Algorithm CountPairs(A, n):\nLine 2:     count = 0\nLine 3:     for i = 1 to n do\nLine 4:         j = i\nLine 5:             while j ≤ n do\nLine 6:              count = count + 1\nLine 7:        j = j * 2\nLine 8:      return count\n(a) Identify the primitive operations in each line. (2 marks)\n(b) Derive the total number of primitive operations as a function of n. (2 marks)\n(c) State the asymptotic complexity of this algorithm. (1 mark)",
+    "marks": 5,
+    "topic": "Time complexity",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Bilal Khan/Sessional 1 (S1)/Sessional 1 (S1) Bilal Khan 2025 Page 01.jpg",
+      "sem7/Design and Analysis of Algorithms/Bilal Khan/Sessional 1 (S1)/Facebook S1 Bilal Khan 2025 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-2025-Fall-S1-BilalKhan-Q2",
+    "course": "CS2009",
+    "teacher": "Bilal Khan",
+    "exam_type": "Sessional 1",
+    "year": 2025,
+    "question_no": "2",
+    "text": "(a) Show that f(n) = n²logn + n√n + 500t is O(n²logn)\n(b) Show that f(n) = 4n³ + 4n²logn + 100 is Ω(n³logn)\n(c) Show that f(n) = 2n² + 10nlogn + 500 is Θ(n²)",
+    "marks": 6,
+    "topic": "Asymptotic notation",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Bilal Khan/Sessional 1 (S1)/Sessional 1 (S1) Bilal Khan 2025 Page 01.jpg",
+      "sem7/Design and Analysis of Algorithms/Bilal Khan/Sessional 1 (S1)/Facebook S1 Bilal Khan 2025 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-2025-Fall-S1-BilalKhan-Q3",
+    "course": "CS2009",
+    "teacher": "Bilal Khan",
+    "exam_type": "Sessional 1",
+    "year": 2025,
+    "question_no": "3",
+    "text": "Write only the recurrence relation (equation) for the following Algorithm statements:\n(a) Algorithm X solves problems by dividing them into 10 sub problems of half the size, recursively solving each sub problem, and then combining the solutions in O(n) time.\n(b) Algorithm Y solves problems of size n by dividing them into 5 sub problems of size n/4, recursively solving each sub problem, and then combining the solutions in constant time.",
+    "marks": 3,
+    "topic": "Recurrence relations",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Bilal Khan/Sessional 1 (S1)/Sessional 1 (S1) Bilal Khan 2025 Page 01.jpg",
+      "sem7/Design and Analysis of Algorithms/Bilal Khan/Sessional 1 (S1)/Facebook S1 Bilal Khan 2025 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2025-Fall-S1-BilalKhan-Q4",
+    "course": "CS2009",
+    "teacher": "Bilal Khan",
+    "exam_type": "Sessional 1",
+    "year": 2025,
+    "question_no": "4",
+    "text": "Apply Substitution Guess & Test method on given recurrence relation to identify if given guess is true (show the solution step by step):\nT(n) = T(n-1) + n is O(n²).",
+    "marks": 5,
+    "topic": "Recurrence relations",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Bilal Khan/Sessional 1 (S1)/Sessional 1 (S1) Bilal Khan 2025 Page 02.jpg",
+      "sem7/Design and Analysis of Algorithms/Bilal Khan/Sessional 1 (S1)/Facebook S1 Bilal Khan 2025 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2025-Fall-S1-BilalKhan-Q5",
+    "course": "CS2009",
+    "teacher": "Bilal Khan",
+    "exam_type": "Sessional 1",
+    "year": 2025,
+    "question_no": "5",
+    "text": "Use Master’s Method solve the following recurrence. State explicitly if the recurrence cannot be solved using Master’s method:\n(a) T(n) = 4T(n/4) + √n\n(b) T(n) = T(n/4) + T(n/2) + √n",
+    "marks": 5,
+    "topic": "Master theorem",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Bilal Khan/Sessional 1 (S1)/Sessional 1 (S1) Bilal Khan 2025 Page 02.jpg",
+      "sem7/Design and Analysis of Algorithms/Bilal Khan/Sessional 1 (S1)/Facebook S1 Bilal Khan 2025 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2026-Fall-S2-JanKhan-Q1",
+    "course": "CS2009",
+    "teacher": "Qasim Jan, Bilal Khan",
+    "exam_type": "Sessional 2",
+    "year": 2026,
+    "question_no": "1",
+    "text": "Consider the following function: [2 + 3]\nFunction (N, P, Q, R)\nIf N=1 then cout<<P <<\"→\"<< R\nIf N>1 then\n    Function (N-1, P, R, Q)\n    cout<<P <<\"→\"<< R\n    Function (N-1, Q, P, R)\n(a) Derive the Recurrence relation of above function\n(b) Using any method to solve the recurrence and find its time complexity",
+    "marks": 5,
+    "topic": "Recurrence relations",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Qasim Jan & Bilal Khan/Sessional2/Sessional 2 Qasim Jan & Bilal Khan 2026 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2026-Fall-S2-JanKhan-Q2",
+    "course": "CS2009",
+    "teacher": "Qasim Jan, Bilal Khan",
+    "exam_type": "Sessional 2",
+    "year": 2026,
+    "question_no": "2",
+    "text": "Provide the following: a) General form of Recurrence Relation of Quicksort. [1+3+2+2]\nb) How the general form of recurrence will be solved for worst case situation and give final version of Recurrence Relation of Quicksort in worst case.\nc) Provide the Recurrence Relation of Quicksort in Average case. Give brief reason.\nd) Provide the Recurrence Relation of Quicksort in Best case. Give brief reason.\nNote: You do not need to solve recurrences to find its time complexity.",
+    "marks": 8,
+    "topic": "Quicksort",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Qasim Jan & Bilal Khan/Sessional2/Sessional 2 Qasim Jan & Bilal Khan 2026 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2026-Fall-S2-JanKhan-Q3",
+    "course": "CS2009",
+    "teacher": "Qasim Jan, Bilal Khan",
+    "exam_type": "Sessional 2",
+    "year": 2026,
+    "question_no": "3",
+    "text": "Write down the Pseudo code for recursive version of Binary Search Algorithm. Find its recurrence relation and solve it to find its time complexity. [4+2+2]",
+    "marks": 8,
+    "topic": "Binary search",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Qasim Jan & Bilal Khan/Sessional2/Sessional 2 Qasim Jan & Bilal Khan 2026 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2026-Fall-S2-JanKhan-Q4",
+    "course": "CS2009",
+    "teacher": "Qasim Jan, Bilal Khan",
+    "exam_type": "Sessional 2",
+    "year": 2026,
+    "question_no": "4",
+    "text": "What is the maximum height of a Red-Black Tree with 15 nodes? Draw an example of a tree with 15 nodes that achieves this maximum height.",
+    "marks": 5,
+    "topic": "Red-black trees",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Qasim Jan & Bilal Khan/Sessional2/Sessional 2 Qasim Jan & Bilal Khan 2026 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2026-Fall-S2-JanKhan-Q5",
+    "course": "CS2009",
+    "teacher": "Qasim Jan, Bilal Khan",
+    "exam_type": "Sessional 2",
+    "year": 2026,
+    "question_no": "5",
+    "text": "Suppose an array having ‘n’ locations is filled with two integers i.e. 9 and 87 at all locations. We want to sort this array. Write names of two asymptotically efficient algorithms/techniques for this problem with running time.",
+    "marks": 4,
+    "topic": "Sorting",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Qasim Jan & Bilal Khan/Sessional2/Sessional 2 Qasim Jan & Bilal Khan 2026 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2022-Spring-Final-Basit-Q1",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final (Spring 2022)",
+    "year": 2022,
+    "question_no": "1",
+    "text": "(a) Design a recursive algorithm to print a given Table. For example, if the input for X = 3 and for N = 10, then code should print the Table of 3 till 10 for Kids on screen. No credit will be given if you use any kind of loop. [3+2+3]\n(b) Extract the recurrence relation from the recursive algorithm you wrote in part (a).\n(c) Solve the recurrence found in part(b).",
+    "marks": 8,
+    "topic": "Recurrence relations",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Finals/Final Mr. Fazl-e-Basit 2022 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2022-Spring-Final-Basit-Q2",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final (Spring 2022)",
+    "year": 2022,
+    "question_no": "2",
+    "text": "If f(n) = ∑ₖ₌₁ⁿ(2k − 1) is found from any algorithm what would be its running time. Conclude in step by step fashion.",
+    "marks": 6,
+    "topic": "Time complexity",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Finals/Final Mr. Fazl-e-Basit 2022 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2022-Spring-Final-Basit-Q3",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final (Spring 2022)",
+    "year": 2022,
+    "question_no": "3",
+    "text": "NP-Complete problems are hard to solve? How we can handle them.",
+    "marks": 4,
+    "topic": "NP-completeness",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Finals/Final Mr. Fazl-e-Basit 2022 Page 02.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2022-Spring-Final-Basit-Q4",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final (Spring 2022)",
+    "year": 2022,
+    "question_no": "4",
+    "text": "Give an analysis of following program segment in Asymptotic Notation.\na = 0;\nfor (i=1; i < n; i++)\n  for (j=1; j < i * i; j++)\n    for (k=1; k < j; k++)\n    { cin>>a;\n      if ( a % 2 == 0)\n        break;\n    }",
+    "marks": 9,
+    "topic": "Asymptotic notation",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Finals/Final Mr. Fazl-e-Basit 2022 Page 03.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2022-Spring-Final-Basit-Q5",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final (Spring 2022)",
+    "year": 2022,
+    "question_no": "5",
+    "text": "We have two input arrays, an array A with m elements and an array B with n elements, where m ≤ n. There may be duplicate elements. We want to decide if every element of B is an element of A. Describe an algorithm/Pseudo code etc. to solve this problem in O(n.logm) worst-case time.",
+    "marks": 9,
+    "topic": "Arrays",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Finals/Final Mr. Fazl-e-Basit 2022 Page 04.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2022-Spring-Final-Basit-Q6",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final (Spring 2022)",
+    "year": 2022,
+    "question_no": "6",
+    "text": "Indicate for each of the following statements if it is true or false. You must justify your answers to get credit. (a) The sub tree of the root of a red-black tree is always itself a red-black tree. (Use carefully the definition of red-black tree from literature) (b) The sibling (Brother/Sister) of a null child reference in a red-black tree is either another null child reference or a red node. [3+3]",
+    "marks": 6,
+    "topic": "Red-black trees",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Finals/Final Mr. Fazl-e-Basit 2022 Page 04.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2022-Spring-Final-Basit-Q7",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final (Spring 2022)",
+    "year": 2022,
+    "question_no": "7",
+    "text": "Worst case of Insertion Sort & Quick Sort is same. Under what situations it will be faster to use Insertion Sort to sort an array over Quick Sort?",
+    "marks": 5,
+    "topic": "Sorting",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Finals/Final Mr. Fazl-e-Basit 2022 Page 05.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2022-Spring-Final-Basit-Q8",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final (Spring 2022)",
+    "year": 2022,
+    "question_no": "8",
+    "text": "We have an array ‘A’ that contains n integers. Another value is inputted in variable T. We need to find whether or not the array ‘A’ contains any two elements A[i] and A[j] such that A[i]+A[j]= T. Try to design a greedy algorithm in plain English/Pseudo code etc whose time should not exceed θ(n lg n).",
+    "marks": 9,
+    "topic": "Greedy algorithms",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Finals/Final Mr. Fazl-e-Basit 2022 Page 05.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2022-Spring-Final-Basit-Q9",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final (Spring 2022)",
+    "year": 2022,
+    "question_no": "9",
+    "text": "For Topological Sort why the graph must be Acyclic? Prove your argument.",
+    "marks": 5,
+    "topic": "Topological sort",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Finals/Final Mr. Fazl-e-Basit 2022 Page 06.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2022-Spring-Final-Basit-Q10",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final (Spring 2022)",
+    "year": 2022,
+    "question_no": "10",
+    "text": "In how much time one can determine that undirected graph G = (V, E) contains a cycle or not? Give an efficient solution in plain English or pseudo code.",
+    "marks": 9,
+    "topic": "Cycle detection",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Finals/Final Mr. Fazl-e-Basit 2022 Page 06.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2022-Spring-Final-Basit-Q11",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final (Spring 2022)",
+    "year": 2022,
+    "question_no": "11",
+    "text": "Prove mathematically that f(n) = n.logn -12n + 13 = Ω(n.logn)",
+    "marks": 5,
+    "topic": "Asymptotic notation",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Finals/Final Mr. Fazl-e-Basit 2022 Page 07.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2022-Spring-Final-Basit-Q12",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final (Spring 2022)",
+    "year": 2022,
+    "question_no": "12",
+    "text": "Prove Mathematically (Not Theoretically) that what is the height of Heap in any one of the asymptotic notations. [1+3]",
+    "marks": 4,
+    "topic": "Heaps",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Finals/Final Mr. Fazl-e-Basit 2022 Page 07.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2022-Spring-Final-Basit-Q13",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final (Spring 2022)",
+    "year": 2022,
+    "question_no": "13",
+    "text": "Use the substitution method to prove a tight asymptotic lower bound (Ω - notation) on the solution to the recurrence :T(n) = 4T(n/2) + n²",
+    "marks": 5,
+    "topic": "Recurrence relations",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Finals/Final Mr. Fazl-e-Basit 2022 Page 08.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2022-Spring-Final-Basit-Q14",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final (Spring 2022)",
+    "year": 2022,
+    "question_no": "14",
+    "text": "Mention following statements are True or False. Justify your answer by giving logical reason. [4+4+3]\n(i) Let T be a complete binary tree with n nodes. Finding a path from the root of T to a given vertex v ∈ T using breadth-first search takes O(lg n) time.\n(ii) Given an unsorted array A[1 . . n] of n integers, building a max-heap out of the elements of A can be performed asymptotically faster than building a red-black tree out of the elements of A.\n(iii) If a dynamic-programming problem satisfies the optimal-substructure property, then a locally optimal solution is globally optimal.",
+    "marks": 11,
+    "topic": "Trees and dynamic programming",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Mr. Fazl-e-Basit/Finals/Final Mr. Fazl-e-Basit 2022 Page 09.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2022-Final-Basit-Q2",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final (Fall 2022)",
+    "year": 2022,
+    "question_no": "2",
+    "text": "[[unreadable]]",
+    "marks": null,
+    "topic": "Unknown",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Fazl-e-Basit/Finals/Facebook Final Exam Fazl-e-Basit 2022 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true,
+    "review_note": "The header lists this question. Its page is missing from the saved Facebook set. Check the December 27, 2022 final."
+  },
+  {
+    "id": "CS2009-2022-Final-Basit-Q3",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final (Fall 2022)",
+    "year": 2022,
+    "question_no": "3",
+    "text": "[[unreadable]]",
+    "marks": null,
+    "topic": "Unknown",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Fazl-e-Basit/Finals/Facebook Final Exam Fazl-e-Basit 2022 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true,
+    "review_note": "The header lists this question. Its page is missing from the saved Facebook set. Check the December 27, 2022 final."
+  },
+  {
+    "id": "CS2009-2022-Final-Basit-Q4",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final (Fall 2022)",
+    "year": 2022,
+    "question_no": "4",
+    "text": "Discuss the situation(s) where counting sort algorithm is not an ideal solution of sorting. [CLO 1]",
+    "marks": 4,
+    "topic": "Counting sort",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Fazl-e-Basit/Finals/Facebook Final Exam Fazl-e-Basit 2022 Page 03.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-2022-Final-Basit-Q5",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final (Fall 2022)",
+    "year": 2022,
+    "question_no": "5",
+    "text": "Worst case of Insertion Sort & Quick Sort is same. Under what situations it will be faster to use Insertion Sort to sort an array over Quick Sort?",
+    "marks": 5,
+    "topic": "Sorting",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Fazl-e-Basit/Finals/Facebook Final Exam Fazl-e-Basit 2022 Page 03.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": false
+  },
+  {
+    "id": "CS2009-2022-Final-Basit-Q6",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final (Fall 2022)",
+    "year": 2022,
+    "question_no": "6",
+    "text": "You are asked to implement a Database for a new Telephone company. The database will contain the names and phone numbers of all its clients. For the following operations the company wants the average running time to be as small as possible: (i) Insert a new entry (ii) Search for a person’s phone number and (iii) Remove an entry from a database. What Algorithm/Data Structure will you use? Suggest efficient most solution with running time of above mentioned three functions. [CLO 4] [3+3]",
+    "marks": 6,
+    "topic": "Data structures",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Fazl-e-Basit/Finals/Facebook Final Exam Fazl-e-Basit 2022 Page 04.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-2022-Final-Basit-Q7",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final (Fall 2022)",
+    "year": 2022,
+    "question_no": "7",
+    "text": "Insertion sort can be expressed as a recursive procedure as follows. In order to sort A[1 ... n], we recursively sort A[1 ... n-1] and then insert A[n] into the sorted array A[1 ... n-1].\nWrite a recurrence of this recursive version of insertion sort & solve that recurrence. [CLO 1] [1+4]",
+    "marks": 5,
+    "topic": "Recurrence relations",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Fazl-e-Basit/Finals/Facebook Final Exam Fazl-e-Basit 2022 Page 04.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-2022-Final-Basit-Q8",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final (Fall 2022)",
+    "year": 2022,
+    "question_no": "8",
+    "text": "Use the definition of Big Oh notation (O) to prove that: 13* n.lg(n) - 200n + 6 is O(n.lg(n)). [CLO 2]",
+    "marks": 5,
+    "topic": "Asymptotic notation",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Fazl-e-Basit/Finals/Facebook Final Exam Fazl-e-Basit 2022 Page 05.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-2022-Final-Basit-Q9",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final (Fall 2022)",
+    "year": 2022,
+    "question_no": "9",
+    "text": "Give asymptotic upper and lower bounds for the recurrence T(n) = 2T(n − 1) + Θ(1). Assume [[unreadable]] is constant for n ≤ 1. Make your bounds as tight as possible, and justify your answers. [CLO 2]",
+    "marks": null,
+    "topic": "Recurrence relations",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Fazl-e-Basit/Finals/Facebook Final Exam Fazl-e-Basit 2022 Page 05.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-2022-Final-Basit-Q10",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final (Fall 2022)",
+    "year": 2022,
+    "question_no": "10",
+    "text": "What is the running time of the following code? Justify your argument. [CLO 2]\nfor (i=1, [[unreadable]]) do\nbegin\n    [[unreadable]]\n    while y > 1 do\n        y = y / 2;\nend",
+    "marks": null,
+    "topic": "Time complexity",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Fazl-e-Basit/Finals/Facebook Final Exam Fazl-e-Basit 2022 Page 08.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-2022-Final-Basit-Q11",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final (Fall 2022)",
+    "year": 2022,
+    "question_no": "11",
+    "text": "Under what circumstances will it be faster to use Insertion Sort to sort an array than to use Quicksort?",
+    "marks": 5,
+    "topic": "Sorting",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Fazl-e-Basit/Finals/Facebook Final Exam Fazl-e-Basit 2022 Page 08.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-2022-Final-Basit-Q12",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final (Fall 2022)",
+    "year": 2022,
+    "question_no": "12",
+    "text": "Discuss the positive & negative role of Binary Search Tree used in Quick Sort Algorithm ? [CLO 1]",
+    "marks": 6,
+    "topic": "Quicksort",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Fazl-e-Basit/Finals/Facebook Final Exam Fazl-e-Basit 2022 Page 06.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-2022-Final-Basit-Q13",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final (Fall 2022)",
+    "year": 2022,
+    "question_no": "13",
+    "text": "What are the disadvantages of greedy algorithms? [CLO 1]",
+    "marks": 4,
+    "topic": "Greedy algorithms",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Fazl-e-Basit/Finals/Facebook Final Exam Fazl-e-Basit 2022 Page 06.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-2022-Final-Basit-Q14",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final (Fall 2022)",
+    "year": 2022,
+    "question_no": "14",
+    "text": "Prim’s algorithm is a Greedy algorithm. [[unreadable]] Dijkstra’s algorithm for shortest path. Prim’s algorithm finds a minimum spanning tree for a connected weighted undirected graph. What Data Structure could be used at the back end of Prim’s algorithm and how to achieve its [[unreadable]] through it? [CLO 1]",
+    "marks": 5,
+    "topic": "Minimum spanning trees",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Fazl-e-Basit/Finals/Facebook Final Exam Fazl-e-Basit 2022 Page 06.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
+  },
+  {
+    "id": "CS2009-2022-Final-Basit-Q15",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final (Fall 2022)",
+    "year": 2022,
+    "question_no": "15",
+    "text": "[[unreadable]]",
+    "marks": null,
+    "topic": "Unknown",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Fazl-e-Basit/Finals/Facebook Final Exam Fazl-e-Basit 2022 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true,
+    "review_note": "The header lists this question. Its page is missing from the saved Facebook set. Check the December 27, 2022 final."
+  },
+  {
+    "id": "CS2009-2022-Final-Basit-Q16",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final (Fall 2022)",
+    "year": 2022,
+    "question_no": "16",
+    "text": "[[unreadable]]",
+    "marks": null,
+    "topic": "Unknown",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Fazl-e-Basit/Finals/Facebook Final Exam Fazl-e-Basit 2022 Page 01.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true,
+    "review_note": "The header lists this question. Its page is missing from the saved Facebook set. Check the December 27, 2022 final."
+  },
+  {
+    "id": "CS2009-2022-Final-Basit-Q17",
+    "course": "CS2009",
+    "teacher": "Mr. Fazl-e-Basit",
+    "exam_type": "Final (Fall 2022)",
+    "year": 2022,
+    "question_no": "17",
+    "text": "Mention following statements are True or False. Justify your answer by giving logical reason. [4+4+3]\n(i) Let T be a complete binary tree with n nodes. Finding a path from the root of T to a given vertex v ∈ T using breadth-first search takes O(lg n) time.\n(ii) Given an unsorted array A[1 . . n] of n integers, building a max-heap out of the elements of A can be performed asymptotically faster than building a red-black tree out of the elements of A.\n(iii) If a dynamic-programming problem satisfies the optimal-substructure property, then a locally optimal solution is globally optimal.",
+    "marks": 11,
+    "topic": "Trees and dynamic programming",
+    "source_images": [
+      "sem7/Design and Analysis of Algorithms/Fazl-e-Basit/Finals/Facebook Final Exam Fazl-e-Basit 2022 Page 07.jpg"
+    ],
+    "has_prediction": false,
+    "needs_review": true
   }
 ]

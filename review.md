@@ -92,6 +92,8 @@ Create a code to print your roll number right in the middle of the screen that h
 
 ![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Fazl-e-Basit/Finals/Facebook%20Final%20Exam%20Fazl-e-Basit%202022%20Page%2001.jpg)
 
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Fazl-e-Basit/Finals/Facebook%20Final%20Exam%20Fazl-e-Basit%202022%20Page%2002.jpg)
+
 ## CS3004-2022-Final-Taimoor-Q5
 
 Read the following description carefully and draw the following diagrams.
@@ -244,6 +246,8 @@ Briefly write the Time Complexity of following f(n) and give brief reason.
 
 ![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Qasim%20Jan%20%26%20Bilal%20Khan/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Qasim%20Jan%20%26%20Bilal%20Khan%202026%20Page%2001.jpg)
 
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Qasim%20Jan%20and%20Bilal%20Khan/Sessional%201%20%28S1%29/Facebook%20Sessional%201%20Qasim%20Jan%20and%20Bilal%20Khan%202026%20Page%2001.jpg)
+
 ## CS2009-2026-Fall-Sessional1-QasimJanBilalKhan-Q5
 
 Write down the recursive Pseudo Code for finding the Xᴺ. Assuming the value of X and N is specified as an argument to a recursive function. Write down its recurrence and finally find its time complexity.
@@ -251,6 +255,8 @@ Write down the recursive Pseudo Code for finding the Xᴺ. Assuming the value of
 [The source labels this question 4 a second time; the header says there are five questions.]
 
 ![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Qasim%20Jan%20%26%20Bilal%20Khan/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Qasim%20Jan%20%26%20Bilal%20Khan%202026%20Page%2001.jpg)
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Qasim%20Jan%20and%20Bilal%20Khan/Sessional%201%20%28S1%29/Facebook%20Sessional%201%20Qasim%20Jan%20and%20Bilal%20Khan%202026%20Page%2001.jpg)
 
 ## CS4001-2022-Final-MuhammadAmin-Q1
 
@@ -785,3 +791,203 @@ a. To refactor the design and code to convert strong coupling to weak coupling b
 ![Original source scan](sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202022%20Page%2003.jpg)
 
 ![Original source scan](sem7/Software%20Design%20and%20Analysis/Usama%20Musharaf/Finals/Final%20Usama%20Musharaf%202022%20Page%2004.jpg)
+
+## EE2003-2024-Fall-S1-Abbasi-Q2
+
+a) Draw a byte-wise memory of opcodes only for the .lst given in Table 1. Your table on the answer sheet should look like Table 2.
+b) What is the total size of the memory consumed by the whole code?
+Table 1
+1             [org 0x0100]
+2   00000000  A1[1900]      mov ax, [num1]
+3   00000003  A3[1F00]      mov [result], ax
+4   00000006  A1[1B00]      mov ax, [num1 + 2]
+5   00000009  0106[1F00]    add [result], ax
+6   0000000D  A1[1D00]      mov ax, [num1 + 4]
+7   00000010  0106[1F00]    add [result], ax
+8   00000014  B8004C        mov ax, 0x4c00
+9   00000017  CD21          int 0x21
+10  00000019  05000A000F00  num1: dw 5, 10, 15
+11  0000001F  0000          result: dw 0
+Table 2: Example table
+Memory Content (Opcode) | Memory Address in Hex
+... | ...
+    | 0x XXXX
+    | 0x XXXX
+    | 0x XXXX
+    | 0x XXXX
+    | 0x XXXX
+    | 0x XXXX
+    | 0x XXXX
+    | 0x XXXX
+    | 0x XXXX
+    | 0x XXXX
+    | 0x XXXX
+    | 0x XXXX
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/Dr.%20M.%20Usman%20Abbasi/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Dr.%20M.%20Usman%20Abbasi%202024%20Page%2001.jpg)
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/Dr.%20M.%20Usman%20Abbasi/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Dr.%20M.%20Usman%20Abbasi%202024%20Page%2002.jpg)
+
+## EE2003-2026-Fall-S2-KhanMalikAbbasi-Q3
+
+Trace the following program and complete the given Table 1.
+[org 0x0100]
+mov al, 0x[[unreadable]]
+mov bl, 0x4F
+shl bl, 1
+and al, bl
+or al, 0x08
+xor al, 0xF0
+not al
+and al, 0x7F
+test al, 0x0F
+mov ax, 0x4c00
+int 0x21
+Table 1
+Instruction | Binary result in destination Register | Hex Value | ZF
+shl bl, 1 | | |
+and al, bl | | |
+or al, 0x08 | | |
+xor al, 0xF0 | | |
+not al | | |
+and al, 0x7F | | |
+test al, 0x0F | | |
+
+![Original source scan](sem7/Computer%20Organization%20and%20Assembly%20Language/Dr.%20Maqsood%20M.%20Khan%2C%20Dr.%20M.%20Usman%20Abbasi%20%26%20Engr.%20M.%20Usman%20Malik/Sessional2/Sessional%202%20Dr.%20Maqsood%20M.%20Khan%2C%20Dr.%20M.%20Usman%20Abbasi%20%26%20Engr.%20M.%20Usman%20Malik%202026%20Page%2002.jpg)
+
+## CS2009-2025-Fall-S1-BilalKhan-Q1
+
+consider the following pseudocode:
+Line 1: Algorithm CountPairs(A, n):
+Line 2:     count = 0
+Line 3:     for i = 1 to n do
+Line 4:         j = i
+Line 5:             while j ≤ n do
+Line 6:              count = count + 1
+Line 7:        j = j * 2
+Line 8:      return count
+(a) Identify the primitive operations in each line. (2 marks)
+(b) Derive the total number of primitive operations as a function of n. (2 marks)
+(c) State the asymptotic complexity of this algorithm. (1 mark)
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Bilal%20Khan/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Bilal%20Khan%202025%20Page%2001.jpg)
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Bilal%20Khan/Sessional%201%20%28S1%29/Facebook%20S1%20Bilal%20Khan%202025%20Page%2001.jpg)
+
+## CS2009-2025-Fall-S1-BilalKhan-Q2
+
+(a) Show that f(n) = n²logn + n√n + 500t is O(n²logn)
+(b) Show that f(n) = 4n³ + 4n²logn + 100 is Ω(n³logn)
+(c) Show that f(n) = 2n² + 10nlogn + 500 is Θ(n²)
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Bilal%20Khan/Sessional%201%20%28S1%29/Sessional%201%20%28S1%29%20Bilal%20Khan%202025%20Page%2001.jpg)
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Bilal%20Khan/Sessional%201%20%28S1%29/Facebook%20S1%20Bilal%20Khan%202025%20Page%2001.jpg)
+
+## CS2009-2022-Final-Basit-Q2
+
+[[unreadable]]
+
+The header lists this question. Its page is missing from the saved Facebook set. Check the December 27, 2022 final.
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Fazl-e-Basit/Finals/Facebook%20Final%20Exam%20Fazl-e-Basit%202022%20Page%2001.jpg)
+
+## CS2009-2022-Final-Basit-Q3
+
+[[unreadable]]
+
+The header lists this question. Its page is missing from the saved Facebook set. Check the December 27, 2022 final.
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Fazl-e-Basit/Finals/Facebook%20Final%20Exam%20Fazl-e-Basit%202022%20Page%2001.jpg)
+
+## CS2009-2022-Final-Basit-Q4
+
+Discuss the situation(s) where counting sort algorithm is not an ideal solution of sorting. [CLO 1]
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Fazl-e-Basit/Finals/Facebook%20Final%20Exam%20Fazl-e-Basit%202022%20Page%2003.jpg)
+
+## CS2009-2022-Final-Basit-Q6
+
+You are asked to implement a Database for a new Telephone company. The database will contain the names and phone numbers of all its clients. For the following operations the company wants the average running time to be as small as possible: (i) Insert a new entry (ii) Search for a person’s phone number and (iii) Remove an entry from a database. What Algorithm/Data Structure will you use? Suggest efficient most solution with running time of above mentioned three functions. [CLO 4] [3+3]
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Fazl-e-Basit/Finals/Facebook%20Final%20Exam%20Fazl-e-Basit%202022%20Page%2004.jpg)
+
+## CS2009-2022-Final-Basit-Q7
+
+Insertion sort can be expressed as a recursive procedure as follows. In order to sort A[1 ... n], we recursively sort A[1 ... n-1] and then insert A[n] into the sorted array A[1 ... n-1].
+Write a recurrence of this recursive version of insertion sort & solve that recurrence. [CLO 1] [1+4]
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Fazl-e-Basit/Finals/Facebook%20Final%20Exam%20Fazl-e-Basit%202022%20Page%2004.jpg)
+
+## CS2009-2022-Final-Basit-Q8
+
+Use the definition of Big Oh notation (O) to prove that: 13* n.lg(n) - 200n + 6 is O(n.lg(n)). [CLO 2]
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Fazl-e-Basit/Finals/Facebook%20Final%20Exam%20Fazl-e-Basit%202022%20Page%2005.jpg)
+
+## CS2009-2022-Final-Basit-Q9
+
+Give asymptotic upper and lower bounds for the recurrence T(n) = 2T(n − 1) + Θ(1). Assume [[unreadable]] is constant for n ≤ 1. Make your bounds as tight as possible, and justify your answers. [CLO 2]
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Fazl-e-Basit/Finals/Facebook%20Final%20Exam%20Fazl-e-Basit%202022%20Page%2005.jpg)
+
+## CS2009-2022-Final-Basit-Q10
+
+What is the running time of the following code? Justify your argument. [CLO 2]
+for (i=1, [[unreadable]]) do
+begin
+    [[unreadable]]
+    while y > 1 do
+        y = y / 2;
+end
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Fazl-e-Basit/Finals/Facebook%20Final%20Exam%20Fazl-e-Basit%202022%20Page%2008.jpg)
+
+## CS2009-2022-Final-Basit-Q11
+
+Under what circumstances will it be faster to use Insertion Sort to sort an array than to use Quicksort?
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Fazl-e-Basit/Finals/Facebook%20Final%20Exam%20Fazl-e-Basit%202022%20Page%2008.jpg)
+
+## CS2009-2022-Final-Basit-Q12
+
+Discuss the positive & negative role of Binary Search Tree used in Quick Sort Algorithm ? [CLO 1]
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Fazl-e-Basit/Finals/Facebook%20Final%20Exam%20Fazl-e-Basit%202022%20Page%2006.jpg)
+
+## CS2009-2022-Final-Basit-Q13
+
+What are the disadvantages of greedy algorithms? [CLO 1]
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Fazl-e-Basit/Finals/Facebook%20Final%20Exam%20Fazl-e-Basit%202022%20Page%2006.jpg)
+
+## CS2009-2022-Final-Basit-Q14
+
+Prim’s algorithm is a Greedy algorithm. [[unreadable]] Dijkstra’s algorithm for shortest path. Prim’s algorithm finds a minimum spanning tree for a connected weighted undirected graph. What Data Structure could be used at the back end of Prim’s algorithm and how to achieve its [[unreadable]] through it? [CLO 1]
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Fazl-e-Basit/Finals/Facebook%20Final%20Exam%20Fazl-e-Basit%202022%20Page%2006.jpg)
+
+## CS2009-2022-Final-Basit-Q15
+
+[[unreadable]]
+
+The header lists this question. Its page is missing from the saved Facebook set. Check the December 27, 2022 final.
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Fazl-e-Basit/Finals/Facebook%20Final%20Exam%20Fazl-e-Basit%202022%20Page%2001.jpg)
+
+## CS2009-2022-Final-Basit-Q16
+
+[[unreadable]]
+
+The header lists this question. Its page is missing from the saved Facebook set. Check the December 27, 2022 final.
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Fazl-e-Basit/Finals/Facebook%20Final%20Exam%20Fazl-e-Basit%202022%20Page%2001.jpg)
+
+## CS2009-2022-Final-Basit-Q17
+
+Mention following statements are True or False. Justify your answer by giving logical reason. [4+4+3]
+(i) Let T be a complete binary tree with n nodes. Finding a path from the root of T to a given vertex v ∈ T using breadth-first search takes O(lg n) time.
+(ii) Given an unsorted array A[1 . . n] of n integers, building a max-heap out of the elements of A can be performed asymptotically faster than building a red-black tree out of the elements of A.
+(iii) If a dynamic-programming problem satisfies the optimal-substructure property, then a locally optimal solution is globally optimal.
+
+![Original source scan](sem7/Design%20and%20Analysis%20of%20Algorithms/Fazl-e-Basit/Finals/Facebook%20Final%20Exam%20Fazl-e-Basit%202022%20Page%2007.jpg)
